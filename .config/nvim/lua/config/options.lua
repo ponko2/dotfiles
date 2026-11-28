@@ -157,14 +157,6 @@ if vim.fn.exists('+termguicolors') == 1 then
   vim.opt.termguicolors = true
 end
 
-if vim.fn.exists('&pumblend') == 1 then
-  vim.opt.pumblend = 20
-end
-
-if vim.fn.exists('&winblend') == 1 then
-  vim.opt.winblend = 20
-end
-
 --------------------------------------------------------------------------------
 -- Others:
 
