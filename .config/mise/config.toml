@@ -153,7 +153,6 @@ pkl-lsp = "latest"
 "brew-cask:karabiner-elements" = "latest"
 "brew-cask:monitorcontrol" = "latest"
 "brew-cask:omniwm" = "latest"
-"brew-cask:snapzy" = "latest"
 "brew-cask:zed" = "latest"
 # Fonts
 "brew-cask:font-udev-gothic" = "latest"
@@ -175,7 +174,6 @@ login_shell = "zsh"
 "~/.config/process-compose" = {}
 "~/.config/rex" = {}
 "~/.config/sheldon" = {}
-"~/.config/snapzy" = {}
 "~/.config/starship.toml" = {}
 "~/.config/tuicr" = {}
 "~/.config/yazi" = {}
