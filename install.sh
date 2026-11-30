@@ -14,6 +14,4 @@ if ! "$MISE" exec gh@latest -- gh auth status --active --hostname github.com >/d
   "$MISE" exec gh@latest -- gh auth login --hostname github.com --git-protocol https --web
 fi
 
-"$MISE" exec gh@latest -- gh auth setup-git --hostname github.com
-
 "$MISE" bootstrap --from https://github.com/ponko2/dotfiles.git --from-dir ~/.dotfiles --config-dir .config/mise --yes

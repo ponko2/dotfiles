@@ -90,6 +90,9 @@ apps = [
   "/Applications/1Password.app",
 ]
 
+[bootstrap.macos]
+command_line_tools = true
+
 # あらゆるSSHクライアントから1PasswordのSSHエージェントを使えるようにする
 [bootstrap.macos.launchd.agents.SSH_AUTH_SOCK]
 program = "/bin/sh"
