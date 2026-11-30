@@ -5,14 +5,6 @@
 
 ## Install
 
-### Step 1: Install [Xcode Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools)
-
-```sh
-xcode-select --install
-```
-
-### Step 2: Run the dotfiles installer
-
 ```sh
 curl -fsSL https://raw.githubusercontent.com/ponko2/dotfiles/HEAD/install.sh | /bin/bash
 ```
