@@ -344,8 +344,8 @@ backend = "npm:@commitlint/cli"
 specifiers = ["latest"]
 
 [[tools.oxfmt]]
-version = "0.80.0"
-aube = { path = ".mise/locks/oxfmt/0.80.0", digest = "sha256:fa6a6ae0fbf529982a681ada265799f34785c81627f2d3671cd17bfd44c11d9e" }
+version = "0.81.0"
+aube = { path = ".mise/locks/oxfmt/0.81.0", digest = "sha256:f5ce8443939e5c8ac1b4a53f915abd71d5b5703321dba9269e363616ccffcc10" }
 backend = "npm:oxfmt"
 specifiers = ["latest"]
 
