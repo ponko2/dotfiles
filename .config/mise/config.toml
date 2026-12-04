@@ -199,6 +199,9 @@ sync = "manual"
 [settings.self_update]
 auto = true
 
+[settings.shims]
+untrusted_config = "skip"
+
 [tasks.bootstrap]
 depends = ["bootstrap:**"]
 
