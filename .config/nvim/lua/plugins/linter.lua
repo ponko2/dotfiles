@@ -5,7 +5,9 @@ return {
     config = function()
       local lint = require('lint')
       local patcher = require('ponko2.lint.patcher')
+      lint.linters.luacheck = patcher.apply_for_root(lint.linters.luacheck, { '.luacheckrc' })
       lint.linters.mypy = patcher.apply_for_venv(lint.linters.mypy)
+      lint.linters.selene = patcher.apply_for_root(lint.linters.selene, { 'selene.toml' })
       lint.linters.textlint = require('ponko2.lint.linters.textlint')
       lint.linters_by_ft = {
         go = { 'golangcilint' },

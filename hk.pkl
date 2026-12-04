@@ -5,9 +5,14 @@ import "hk:/Builtins.pkl"
 steps {
   ["editorconfig_checker"] = Builtins.editorconfig_checker
   ["jactionlint"] = Builtins.jactionlint
-  ["luacheck"] = Builtins.luacheck
+  ["luacheck"] = (Builtins.luacheck) {
+    dir = "{{workspace}}"
+    workspace_indicator = ".luacheckrc"
+  }
   ["luals"] {
     types = List("lua")
+    dir = "{{workspace}}"
+    workspace_indicator = ".luarc.json"
     check = new CommandSpec {
       command = new Command { argv = List("lua-language-server", "--check", ".") }
       effect = "read"
@@ -17,7 +22,10 @@ steps {
   ["oxfmt"] = Builtins.oxfmt
   ["ryl"] = Builtins.ryl
   ["ryl_format"] = Builtins.ryl_format
-  ["selene"] = Builtins.selene
+  ["selene"] = (Builtins.selene) {
+    dir = "{{workspace}}"
+    workspace_indicator = "selene.toml"
+  }
   ["shellcheck"] = Builtins.shellcheck
   ["shfmt"] = Builtins.shfmt
   ["stylua"] = Builtins.stylua

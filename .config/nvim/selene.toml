@@ -1,5 +1,4 @@
 std = 'lua51+nvim'
-exclude = ['.config/yazi/plugins/**']
 
 [lints]
 mixed_table = "allow"

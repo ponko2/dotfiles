@@ -59,6 +59,7 @@ jobs:
           files_yaml: |
             common: &common
               - .github/workflows/ci.yml
+              - hk.pkl
             dependencies: &dependencies
               - mise.lock
               - mise.toml
@@ -73,13 +74,13 @@ jobs:
               - *common
               - *dependencies
               - *lua
-              - .luacheckrc
+              - "**/.luacheckrc"
             luals:
               - *common
               - *dependencies
               - *lua
               - .config/nvim/lazy-lock.json
-              - .luarc.json
+              - "**/.luarc.json"
             ryl:
               - *common
               - *dependencies
@@ -89,13 +90,14 @@ jobs:
               - *common
               - *dependencies
               - *lua
-              - nvim.yml
-              - selene.toml
+              - "**/selene.toml"
+              - .config/nvim/nvim.yml
+              - .config/rex/rex.yml
             stylua:
               - *common
               - *dependencies
               - *lua
-              - .stylua.toml
+              - "**/.stylua.toml"
   jactionlint:
     name: jactionlint
     if: ${{ always() && !failure() && !cancelled() &&
@@ -178,7 +180,7 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@v5.4.0
       - name: Run Luacheck
-        run: luacheck .
+        run: hk check --all --step luacheck
         shell: bash
   luals:
     name: LuaLS
@@ -210,7 +212,7 @@ jobs:
         run: nvim --headless "+Lazy! restore" +qa
         shell: bash
       - name: Run LuaLS
-        run: lua-language-server --check .
+        run: hk check --all --step luals
         shell: bash
   oxfmt:
     name: Oxfmt
@@ -267,7 +269,7 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@v5.4.0
       - name: Run selene
-        run: selene .
+        run: hk check --all --step selene
         shell: bash
   stylua:
     name: StyLua

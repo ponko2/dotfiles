@@ -21,7 +21,3 @@ globals = {
   'vim.w',
   'vim.wo',
 }
-
-exclude_files = {
-  '.config/yazi/plugins/**',
-}

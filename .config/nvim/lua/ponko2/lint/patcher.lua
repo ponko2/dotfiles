@@ -2,6 +2,17 @@ local fs = require('ponko2.fs')
 
 local M = {}
 
+--- Wraps a linter to run in the root that `vim.fs.root()` finds for `markers`.
+---@param linter lint.Linter | fun(): lint.Linter
+---@param markers string[]
+---@return fun(): lint.Linter
+function M.apply_for_root(linter, markers)
+  return function()
+    local resolved = type(linter) == 'function' and linter() or linter --[[@as lint.Linter]]
+    return vim.tbl_extend('force', resolved, { cwd = vim.fs.root(0, markers) })
+  end
+end
+
 --- Wraps a linter to prefer the local .venv binary, using `uv run -m` if available.
 ---@param linter lint.Linter | fun(): lint.Linter
 ---@return fun(): lint.Linter

@@ -16,7 +16,6 @@
   },
   "workspace": {
     "checkThirdParty": false,
-    "ignoreDir": [".config/yazi/plugins"],
     "library": [
       "${env:VIMRUNTIME}/lua",
       "${3rd}/busted/library",
