@@ -84,7 +84,7 @@ NSGlobalDomain = {
 [bootstrap.settings.macos.dock]
 apps = [
   "/Applications/Google Chrome.app",
-  "/Applications/Rex Beta.app",
+  "/Applications/Rex.app",
   "/Applications/Zed.app",
   "/Applications/DevToys.app",
   "/Applications/1Password.app",
@@ -152,10 +152,10 @@ pkl-lsp = "latest"
 "brew-cask:docker-desktop" = "latest"
 "brew-cask:ghostty" = "latest"
 "brew-cask:google-chrome" = "latest"
-"brew-cask:herdr-app" = "latest"
 "brew-cask:karabiner-elements" = "latest"
 "brew-cask:monitorcontrol" = "latest"
 "brew-cask:omniwm" = "latest"
+"brew-cask:rex-app" = "latest"
 "brew-cask:zed" = "latest"
 # Fonts
 "brew-cask:font-udev-gothic" = "latest"
@@ -168,7 +168,6 @@ login_shell = "zsh"
 "~/.config/bat" = {}
 "~/.config/ghostty" = {}
 "~/.config/git" = {}
-"~/.config/herdr-app" = {}
 "~/.config/homebrew" = {}
 "~/.config/jj" = {}
 "~/.config/karabiner" = {}
