@@ -167,37 +167,37 @@ url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.2/lua
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/635856461"
 
 [[tools.neovim]]
-version = "0.12.6"
+version = "0.12.7"
 backend = "vfox:jdx/vfox-neovim"
 specifiers = ["latest"]
 
 [tools.neovim."platforms.linux-arm64"]
-checksum = "sha256:8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
+checksum = "sha256:30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz"
 
 [tools.neovim."platforms.linux-arm64-musl"]
-checksum = "sha256:8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
+checksum = "sha256:30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz"
 
 [tools.neovim."platforms.linux-x64"]
-checksum = "sha256:474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
+checksum = "sha256:bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz"
 
 [tools.neovim."platforms.linux-x64-musl"]
-checksum = "sha256:474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
+checksum = "sha256:bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz"
 
 [tools.neovim."platforms.macos-arm64"]
-checksum = "sha256:1dbd148222b051ba6c307c4d17a318ed083df018a4f6a5a0ce46955ffc9ab87b"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz"
+checksum = "sha256:465d836c7a5bf950f026c4f2debc4764f5699a26e56f431da098bcbbfeab2c70"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz"
 
 [tools.neovim."platforms.macos-x64"]
-checksum = "sha256:481424f1dbc85f637d57e47d27d042aa9c883e5a4fe9ee64fc4ee9573b221998"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-x86_64.tar.gz"
+checksum = "sha256:1a50e1483158dd5a12e7ebdbdef194848950e25589e948ddfa00ec02fd49c7b5"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-x86_64.tar.gz"
 
 [tools.neovim."platforms.windows-x64"]
-checksum = "sha256:4e12b7103b601ffc8f25954b4da100f339faa73dccb69a5b135e897fa3d893ed"
-url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip"
+checksum = "sha256:c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip"
 
 [[tools.node]]
 version = "26.14.0"
@@ -245,7 +245,7 @@ repository = "github.com/yioneko/vtsls"
 
 [[tools."npm:@vue/language-server"]]
 version = "3.3.14"
-aube = { path = "locks/npm-vue-language-server/3.3.14~cae7b9de", digest = "sha256:d03bfdc4d77df827c4e5da3fd714a3c62c53a85ffbaa5a36975b1fe9f7af0ad9" }
+aube = { path = "locks/npm-vue-language-server/3.3.14~cae7b9de", digest = "sha256:e27cc2d1b5414d98a169957b43188815982b6ab6dc36667eb32cf1e85fd7e6d6" }
 backend = "npm:@vue/language-server"
 specifiers = ["latest"]
 
@@ -444,48 +444,48 @@ url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/
 provenance = "github-attestations"
 
 [[tools.ty]]
-version = "0.0.114"
+version = "1.1.0"
 backend = "aqua:astral-sh/ty"
 specifiers = ["latest"]
 
 [tools.ty."platforms.linux-arm64"]
-checksum = "sha256:36722450228b4ba8128711a1b925891de9b97cee65eea015fd227e139460ddcd"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810420"
+checksum = "sha256:ebd8c491a0eb784df65fe1d43fb0c1d111ea4d112e780c15b96bbe1edcc7a655"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833355"
 provenance = "github-attestations"
 
 [tools.ty."platforms.linux-arm64-musl"]
-checksum = "sha256:dfbffd1cf2d8b42bf8946a4a49a2365aab771dab5fc6ddc34f06c2335bfad503"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810439"
+checksum = "sha256:8e9a2c5d24f5b307cf147d27e395949b1763078963ccfda6184b6c53deb44dba"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833371"
 provenance = "github-attestations"
 
 [tools.ty."platforms.linux-x64"]
-checksum = "sha256:057ab374953bb3708421c6b0cf3087e40cbb6c224d6ffdb9fe8cce566590e8a4"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810663"
+checksum = "sha256:097a284d737e32e26cd7eed8b2677516edaa960a91a9dc961356af5cbc7bc4c1"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833700"
 provenance = "github-attestations"
 
 [tools.ty."platforms.linux-x64-musl"]
-checksum = "sha256:5a81725d467e381e13abbdf0dae4953296d04f6b377122177d73638d9bdb96ed"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810674"
+checksum = "sha256:8e509dbf97207fa1cf58641b7ab521e82d94c4577e64c2c2fab78001c5f85a70"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833731"
 provenance = "github-attestations"
 
 [tools.ty."platforms.macos-arm64"]
-checksum = "sha256:c4cf525450b187fad09093f21c69d65656d69fd32df5a3cb0e493e8850faf5ee"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810391"
+checksum = "sha256:851da936d2215a7337607d92bff755d54f31064c1aabd14493b09f520b00306b"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833295"
 provenance = "github-attestations"
 
 [tools.ty."platforms.macos-x64"]
-checksum = "sha256:edb9fba8b301cf0441f5284cbd98885e165028c6a97dfbad32bb4e7b6cf4312e"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810620"
+checksum = "sha256:ca55cda4d53fbc120570770d09533aca2bffe21a95f0ca4a0a6674fb09f08381"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833657"
 provenance = "github-attestations"
 
 [tools.ty."platforms.windows-x64"]
-checksum = "sha256:9bfe6c0a34c1462bd8f3ab51bdad6ba2c56ca0fec5c44a6cea188e7286906c53"
-url = "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/810810641"
+checksum = "sha256:cc813cf1a44aab0e331010712cb805837ea8c670f8e3123cc84a69902c2d401b"
+url = "https://github.com/astral-sh/ty/releases/download/1.1.0/ty-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/826833688"
 provenance = "github-attestations"
