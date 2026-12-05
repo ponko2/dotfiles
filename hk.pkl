@@ -23,12 +23,27 @@ steps {
   ["ryl"] = Builtins.ryl
   ["ryl_format"] = Builtins.ryl_format
   ["selene"] = (Builtins.selene) {
+    types = null
+    match_any =
+      List(
+        new FileSelector { types = Builtins.selene.types },
+        new FileSelector { glob = "**/*.luau" },
+      )
     dir = "{{workspace}}"
     workspace_indicator = "selene.toml"
   }
   ["shellcheck"] = Builtins.shellcheck
   ["shfmt"] = Builtins.shfmt
-  ["stylua"] = Builtins.stylua
+  ["stylua"] = (Builtins.stylua) {
+    types = null
+    match_any =
+      List(
+        new FileSelector { types = Builtins.stylua.types },
+        new FileSelector { glob = "**/*.luau" },
+      )
+    dir = "{{workspace}}"
+    workspace_indicator = ".stylua.toml"
+  }
 }
 
 hooks {

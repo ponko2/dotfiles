@@ -1,3 +1,5 @@
 *
 !.gitignore
+!.stylua.toml
+!selene.toml
 !settings.luau
