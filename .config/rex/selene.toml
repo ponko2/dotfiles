@@ -1,4 +1,1 @@
 std = 'lua51+rex'
-
-[lints]
-mixed_table = "allow"
