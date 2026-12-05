@@ -61,10 +61,13 @@ jobs:
               - .github/workflows/ci.yml
               - hk.pkl
             dependencies: &dependencies
+              - .mise/locks/**
               - mise.lock
               - mise.toml
             lua: &lua
               - "**/*.lua"
+            luau: &luau
+              - "**/*.luau"
             jactionlint:
               - *dependencies
               - "**/action.{yaml,yml}"
@@ -90,6 +93,7 @@ jobs:
               - *common
               - *dependencies
               - *lua
+              - *luau
               - "**/selene.toml"
               - .config/nvim/nvim.yml
               - .config/rex/rex.yml
@@ -97,6 +101,7 @@ jobs:
               - *common
               - *dependencies
               - *lua
+              - *luau
               - "**/.stylua.toml"
   jactionlint:
     name: jactionlint
@@ -288,5 +293,5 @@ jobs:
       - name: Set up mise
         uses: jdx/mise-action@v5.4.0
       - name: Run StyLua
-        run: stylua --allow-hidden --check .
+        run: hk check --all --step stylua
         shell: bash

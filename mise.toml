@@ -5,7 +5,7 @@ VIMRUNTIME = { value = "{{ tools.neovim.path }}/share/nvim/runtime", tools = tru
 luarocks = "https://github.com/ponko2/mise-luarocks"
 
 [tools]
-"aqua:Kampfkarren/selene/light" = "latest"
+"aqua:Kampfkarren/selene" = "latest"
 "aqua:owenlamont/ryl" = "latest"
 "npm:@commitlint/cli" = "latest"
 editorconfig-checker = "latest"
