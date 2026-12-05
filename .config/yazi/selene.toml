@@ -1,5 +1,2 @@
 std = 'lua51'
 exclude = ['plugins/**']
-
-[lints]
-mixed_table = "allow"
