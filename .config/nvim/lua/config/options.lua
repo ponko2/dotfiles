@@ -39,10 +39,6 @@ vim.opt.backspace = { 'indent', 'eol', 'nostop' }
 -- 対応する括弧の表示
 vim.opt.showmatch = true
 
-if vim.fn.exists('g:loaded_matchit') == 0 then
-  vim.cmd([[packadd! matchit]])
-end
-
 -- バックアップ設定
 vim.opt.backup = true
 vim.opt.backupdir:remove('.')
