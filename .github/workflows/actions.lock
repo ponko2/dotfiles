@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.5.0'
+        - 'jdx/mise-action@v5.6.0'
         - 'tj-actions/changed-files@v47.0.6'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -13,9 +13,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'jdx/mise-action@v5.5.0':
-        ref: 'v5.5.0'
-        commit: 'sha1-7e2b3c3d1450331892809a84e22e30e3f52c1e92'
+    'jdx/mise-action@v5.6.0':
+        ref: 'v5.6.0'
+        commit: 'sha1-138657d3802327733c2c415677eb495ff96a46ca'
         owner_id: 216188
         repo_id: 738284564
     'tj-actions/changed-files@v47.0.6':
