@@ -111,7 +111,7 @@ end
 vim.opt.autocomplete = true
 vim.opt.completeopt:remove('menu')
 vim.opt.completeopt:prepend('menu,menuone')
-vim.opt.completeopt:append('nearest,noselect,popup')
+vim.opt.completeopt:append('nearest,noselect')
 
 -- 補完のポップアップメニュー最大表示件数
 vim.opt.pumheight = 20
@@ -145,9 +145,6 @@ vim.opt.splitright = true
 -- ウィンドウを分割したり閉じたりした時、全てのウィンドウを自動的に同じサイズにしない
 vim.opt.equalalways = false
 
--- View setting.
-vim.cmd([[set viewoptions& viewoptions-=options viewoptions+=slash,unix]])
-
 -- Conceal表示
 vim.opt.concealcursor = 'nc'
 vim.opt.conceallevel = 2
@@ -156,9 +153,7 @@ vim.opt.conceallevel = 2
 vim.opt.colorcolumn = '119'
 
 -- Enable true color
-if vim.fn.exists('+termguicolors') == 1 then
-  vim.opt.termguicolors = true
-end
+vim.opt.termguicolors = true
 
 --------------------------------------------------------------------------------
 -- Others:

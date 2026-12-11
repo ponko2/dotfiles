@@ -5,14 +5,8 @@
 --------------------------------------------------------------------------------
 -- Normal mode keymappings:
 
--- 検索の強調表示を無効化
-vim.keymap.set('n', '<C-l>', [[<Cmd>nohlsearch<CR><C-l>]])
-
 -- Better x
 vim.keymap.set('n', 'x', [["_x]])
-
--- Better Y
-vim.keymap.set('n', 'Y', [[y$]])
 
 -- grep
 vim.keymap.set('n', '<Leader>/', [[:<C-u>Grep<Space>]], { desc = 'Grep' })
@@ -99,12 +93,6 @@ vim.keymap.set('i', '<S-Tab>', function()
   end
   return '<S-Tab>'
 end, { expr = true })
-
---------------------------------------------------------------------------------
--- Visual mode keymappings:
-
--- Disable dos-standard-mappings
-vim.cmd([[silent! vunmap <C-x>]])
 
 --------------------------------------------------------------------------------
 -- Terminal keymappings:

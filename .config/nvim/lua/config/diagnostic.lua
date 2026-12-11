@@ -23,7 +23,6 @@ vim.diagnostic.handlers.loclist = {
 
 vim.diagnostic.config({
   float = {
-    border = 'rounded',
     source = true,
   },
   jump = {

@@ -41,4 +41,3 @@ vim.cmd('packadd nvim.undotree')
 require('vim._core.ui2').enable()
 
 vim.opt.exrc = true
-vim.opt.secure = true
