@@ -12,11 +12,11 @@ bindkey "\\en" history-beginning-search-forward-end
 
 # history search
 if [[ "$(bindkey '^R')" == *' history-incremental-search-backward' &&
-  -n $widgets[history - incremental - pattern - search - backward] ]]; then
+  -n $widgets[history-incremental-pattern-search-backward] ]]; then
   bindkey '^R' history-incremental-pattern-search-backward
 fi
 if [[ "$(bindkey '^S')" == *' history-incremental-search-forward' &&
-  -n $widgets[history - incremental - pattern - search - forward] ]]; then
+  -n $widgets[history-incremental-pattern-search-forward] ]]; then
   bindkey '^S' history-incremental-pattern-search-forward
 fi
 

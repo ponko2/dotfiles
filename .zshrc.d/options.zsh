@@ -1,9 +1,6 @@
 # カーソル位置は保持したまま完候補補を順次その場で表示
 setopt always_last_prompt
 
-# ヒストリファイルを上書きするのではなく、追加するようにする
-setopt append_history
-
 # ディレクトリ名でcd
 setopt auto_cd
 
@@ -72,17 +69,11 @@ setopt no_flow_control
 # 明確なドットの指定なしで . から始まるファイルにマッチさせる
 setopt globdots
 
-# 履歴がいっぱいの時は最も古いものを先ず削除
-setopt hist_expire_dups_first
-
 # 履歴検索で重複しているものを表示しない
 setopt hist_find_no_dups
 
 # 同じコマンドが history に存在する場合は古い履歴を削除
 setopt hist_ignore_all_dups
-
-# 前のコマンドと同じなら履歴に残さない
-setopt hist_ignore_dups
 
 # 余分な空白は詰めて履歴に残す
 setopt hist_ignore_space
@@ -96,17 +87,11 @@ setopt hist_no_store
 # コマンドの余計な空白を取り除いてから履歴に残す
 setopt hist_reduce_blanks
 
-# 古いコマンドと同じものは履歴に残さない
-setopt hist_save_no_dups
-
 # 実行するまえに展開結果を確認できるようにする
 setopt hist_verify
 
 # Ctrl+D -> use exit or logout
 setopt ignore_eof
-
-# 履歴をインクリメンタルに追加
-setopt inc_append_history
 
 # コマンドラインでも # 以降をコメントと見なす
 setopt interactive_comments
