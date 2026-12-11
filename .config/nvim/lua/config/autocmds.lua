@@ -21,13 +21,6 @@ vim.api.nvim_create_autocmd('QuickFixCmdPost', {
   command = [[tab cwindow]],
 })
 
--- Disable paste.
-vim.api.nvim_create_autocmd('InsertLeave', {
-  group = id,
-  pattern = '*',
-  command = [[if &paste | setlocal nopaste | echo 'nopaste' | endif | if &l:diff | diffupdate | endif]],
-})
-
 -- Update diff.
 vim.api.nvim_create_autocmd('InsertLeave', {
   group = id,
@@ -119,7 +112,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
         'n',
         'gd',
         vim.lsp.buf.definition,
-        { buffer = ev.buf, desc = 'vim.lsp.buf.definition()' }
+        { buf = ev.buf, desc = 'vim.lsp.buf.definition()' }
       )
     end
 
@@ -142,16 +135,16 @@ vim.api.nvim_create_autocmd('LspAttach', {
           return '<C-n>'
         end
         return '<Tab>'
-      end, { buffer = ev.buf, desc = 'Accept inline completion', expr = true })
+      end, { buf = ev.buf, desc = 'Accept inline completion', expr = true })
       vim.keymap.set(
         'i',
         '<A-]>',
         vim.lsp.inline_completion.select,
-        { buffer = ev.buf, desc = 'Show next inline completion' }
+        { buf = ev.buf, desc = 'Show next inline completion' }
       )
       vim.keymap.set('i', '<A-[>', function()
         vim.lsp.inline_completion.select({ count = -1 })
-      end, { buffer = ev.buf, desc = 'Show previous inline completion' })
+      end, { buf = ev.buf, desc = 'Show previous inline completion' })
     end
   end,
 })
