@@ -1,0 +1,10 @@
+amends "pkl:Project"
+
+evaluatorSettings {
+  externalModuleReaders {
+    ["hk"] {
+      executable = "hk"
+      arguments { "read" }
+    }
+  }
+}
