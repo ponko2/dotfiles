@@ -87,9 +87,6 @@ vim.cmd([[set wildoptions& wildoptions+=fuzzy]])
 -- Display all the information of the tag by the supplement of the Insert mode.
 vim.opt.showfulltag = true
 
--- Disable menu
-vim.g.did_install_default_menus = 1
-
 if vim.opt.verbose:get() == 0 then
   -- US英語のスペルチェックを有効化
   vim.opt.spelllang:remove('en')
