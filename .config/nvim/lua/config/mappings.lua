@@ -103,6 +103,4 @@ end, { expr = true })
 --------------------------------------------------------------------------------
 -- Terminal keymappings:
 
-if vim.fn.exists(':tnoremap') == 2 then
-  vim.keymap.set('t', '<C-w>', [[<C-\><C-n><C-w>]])
-end
+vim.keymap.set('t', '<C-w>', [[<C-\><C-n><C-w>]])

@@ -54,11 +54,7 @@ vim.opt.virtualedit = 'block'
 
 -- 特殊文字を可視化
 vim.opt.list = true
-if vim.opt.encoding:get() == 'utf-8' then
-  vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '･', nbsp = '+' }
-else
-  vim.opt.listchars = { tab = '> ', multispace = '-', lead = '-', trail = '-', nbsp = '+' }
-end
+vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '･', nbsp = '+' }
 
 -- タイトルを表示する
 vim.opt.title = true
