@@ -13,11 +13,8 @@ fi
 HISTSIZE=10000
 SAVEHIST=10000
 HISTORY_IGNORE='(* --help|(bat|cat|cd|chmod|chown|cp|echo|ls|man|mv|rm|which)(| *)|git (add|blame|checkout|cherry-pick|commit|diff|log|rebase|reset|revert|show|status) *|{*)'
-if [[ -d "$XDG_STATE_HOME/zsh" ]]; then
-  HISTFILE="$XDG_STATE_HOME/zsh/history"
-else
-  HISTFILE=~/.zsh_history
-fi
+mkdir -p "$XDG_STATE_HOME/zsh"
+HISTFILE="$XDG_STATE_HOME/zsh/history"
 
 # Use emacs key bindings
 bindkey -e
