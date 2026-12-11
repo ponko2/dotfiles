@@ -1,6 +1,5 @@
 vim.opt_local.keywordprg = ':help'
 
-vim.opt_local.smarttab = false
 vim.opt_local.expandtab = false
 
 vim.opt_local.tabstop = 4

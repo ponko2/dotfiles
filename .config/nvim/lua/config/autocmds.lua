@@ -5,12 +5,7 @@
 -- Create augroup
 local id = vim.api.nvim_create_augroup('MyAutoCmd', { clear = true })
 
--- ファイルの変更を検知してバッファを再読み込み
-vim.api.nvim_create_autocmd({ 'FocusGained', 'WinEnter', 'CursorHold', 'CursorHoldI' }, {
-  group = id,
-  pattern = '*',
-  command = [[if mode() !~ '\v(c|r.?|!|t)' && getcmdwintype() == '' | checktime | endif]],
-})
+-- ファイルの変更を検知してバッファを再読み込みしたことを通知
 vim.api.nvim_create_autocmd('FileChangedShellPost', {
   group = id,
   pattern = '*',
@@ -26,18 +21,20 @@ vim.api.nvim_create_autocmd('QuickFixCmdPost', {
   command = [[tab cwindow]],
 })
 
--- Disable paste.
-vim.api.nvim_create_autocmd('InsertLeave', {
-  group = id,
-  pattern = '*',
-  command = [[if &paste | setlocal nopaste | echo 'nopaste' | endif | if &l:diff | diffupdate | endif]],
-})
-
 -- Update diff.
 vim.api.nvim_create_autocmd('InsertLeave', {
   group = id,
   pattern = '*',
   command = [[if &l:diff | diffupdate | endif]],
+})
+
+-- コピーや貼り付けをした範囲を強調する
+vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
+  group = id,
+  pattern = '*',
+  callback = function()
+    vim.hl.hl_op({ timeout = 300 })
+  end,
 })
 
 -- Make directory automatically.
@@ -59,7 +56,7 @@ vim.api.nvim_create_autocmd({ 'BufWritePre', 'FileWritePre' }, {
         .regex([[\c^y\%[es]$]])
         :match_str(vim.fn.input(('"%s" does not exist. Create? [y/N]: '):format(dir)))
     then
-      vim.fn.mkdir(dir, 'p')
+      vim.fs.mkdir(dir, { parents = true })
     end
   end,
 })
@@ -115,14 +112,14 @@ vim.api.nvim_create_autocmd('LspAttach', {
         'n',
         'gd',
         vim.lsp.buf.definition,
-        { buffer = ev.buf, desc = 'vim.lsp.buf.definition()' }
+        { buf = ev.buf, desc = 'vim.lsp.buf.definition()' }
       )
     end
 
     if client:supports_method('textDocument/inlayHint', ev.buf) then
       vim.keymap.set('n', 'grh', function()
         vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
-      end, { desc = 'Toggle inlay hints' })
+      end, { buf = ev.buf, desc = 'Toggle inlay hints' })
     end
 
     if client:supports_method('textDocument/inlineCompletion', ev.buf) then
@@ -138,16 +135,16 @@ vim.api.nvim_create_autocmd('LspAttach', {
           return '<C-n>'
         end
         return '<Tab>'
-      end, { buffer = ev.buf, desc = 'Accept inline completion', expr = true })
+      end, { buf = ev.buf, desc = 'Accept inline completion', expr = true })
       vim.keymap.set(
         'i',
         '<A-]>',
         vim.lsp.inline_completion.select,
-        { buffer = ev.buf, desc = 'Show next inline completion' }
+        { buf = ev.buf, desc = 'Show next inline completion' }
       )
       vim.keymap.set('i', '<A-[>', function()
         vim.lsp.inline_completion.select({ count = -1 })
-      end, { buffer = ev.buf, desc = 'Show previous inline completion' })
+      end, { buf = ev.buf, desc = 'Show previous inline completion' })
     end
   end,
 })

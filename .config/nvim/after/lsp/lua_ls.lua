@@ -31,7 +31,7 @@ return {
         library = vim.list_extend(
           vim
             .iter(vim.api.nvim_get_runtime_file('lua', true))
-            :filter(function(path)
+            :filter(function(path) ---@param path string
               return not vim.startswith(path, vim.fn.stdpath('config'))
             end)
             :totable(),

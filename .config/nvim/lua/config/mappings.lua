@@ -5,14 +5,8 @@
 --------------------------------------------------------------------------------
 -- Normal mode keymappings:
 
--- 検索の強調表示を無効化
-vim.keymap.set('n', '<C-l>', [[<Cmd>nohlsearch<CR><C-l>]])
-
 -- Better x
 vim.keymap.set('n', 'x', [["_x]])
-
--- Better Y
-vim.keymap.set('n', 'Y', [[y$]])
 
 -- grep
 vim.keymap.set('n', '<Leader>/', [[:<C-u>Grep<Space>]], { desc = 'Grep' })
@@ -36,6 +30,12 @@ vim.keymap.set('n', '<Leader>gt', '<Cmd>CdGitRoot<CR>', { desc = 'cd to git root
 
 -- undotree
 vim.keymap.set('n', '<Leader>u', '<Cmd>Undotree<CR>', { desc = 'undotree' })
+
+--------------------------------------------------------------------------------
+-- Visual mode keymappings:
+
+-- Replace the selection without changing the unnamed register
+vim.keymap.set('x', 'p', 'P')
 
 --------------------------------------------------------------------------------
 -- Command-line mode keymappings:
@@ -80,7 +80,7 @@ end, { expr = true })
 -- Insert mode keymappings:
 
 vim.keymap.set('i', '<CR>', function()
-  if vim.fn.pumvisible() == 1 then
+  if vim.fn.pumvisible() == 1 and vim.fn.complete_info({ 'selected' }).selected ~= -1 then
     return '<C-y>'
   end
   return '<CR>'
@@ -101,14 +101,6 @@ vim.keymap.set('i', '<S-Tab>', function()
 end, { expr = true })
 
 --------------------------------------------------------------------------------
--- Visual mode keymappings:
-
--- Disable dos-standard-mappings
-vim.cmd([[silent! vunmap <C-x>]])
-
---------------------------------------------------------------------------------
 -- Terminal keymappings:
 
-if vim.fn.exists(':tnoremap') == 2 then
-  vim.keymap.set('t', '<C-w>', [[<C-\><C-n><C-w>]])
-end
+vim.keymap.set('t', '<C-w>', [[<C-\><C-n><C-w>]])

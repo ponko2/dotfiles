@@ -39,10 +39,6 @@ vim.opt.backspace = { 'indent', 'eol', 'nostop' }
 -- 対応する括弧の表示
 vim.opt.showmatch = true
 
-if vim.fn.exists('g:loaded_matchit') == 0 then
-  vim.cmd([[packadd! matchit]])
-end
-
 -- バックアップ設定
 vim.opt.backup = true
 vim.opt.backupdir:remove('.')
@@ -58,11 +54,7 @@ vim.opt.virtualedit = 'block'
 
 -- 特殊文字を可視化
 vim.opt.list = true
-if vim.opt.encoding:get() == 'utf-8' then
-  vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '･', nbsp = '+' }
-else
-  vim.opt.listchars = { tab = '> ', multispace = '-', lead = '-', trail = '-', nbsp = '+' }
-end
+vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '･', nbsp = '+' }
 
 -- タイトルを表示する
 vim.opt.title = true
@@ -85,15 +77,15 @@ vim.cmd('set whichwrap& whichwrap+=b,s,h,l,<,>,~,[,]')
 vim.opt.wrap = false
 vim.opt.breakindent = true
 
+-- 折りたたみを閉じた状態でバッファを開かない
+vim.opt.foldlevelstart = 99
+
 -- コマンドライン補完
 vim.opt.wildignorecase = true
 vim.cmd([[set wildoptions& wildoptions+=fuzzy]])
 
 -- Display all the information of the tag by the supplement of the Insert mode.
 vim.opt.showfulltag = true
-
--- Disable menu
-vim.g.did_install_default_menus = 1
 
 if vim.opt.verbose:get() == 0 then
   -- US英語のスペルチェックを有効化
@@ -107,8 +99,8 @@ end
 -- 補完定設
 vim.opt.autocomplete = true
 vim.opt.completeopt:remove('menu')
-vim.opt.completeopt:prepend({ 'menu', 'menuone' })
-vim.opt.completeopt:append({ 'nearest', 'noselect', 'popup' })
+vim.opt.completeopt:prepend('menu,menuone')
+vim.opt.completeopt:append('nearest,noselect')
 
 -- 補完のポップアップメニュー最大表示件数
 vim.opt.pumheight = 20
@@ -142,9 +134,6 @@ vim.opt.splitright = true
 -- ウィンドウを分割したり閉じたりした時、全てのウィンドウを自動的に同じサイズにしない
 vim.opt.equalalways = false
 
--- View setting.
-vim.cmd([[set viewoptions& viewoptions-=options viewoptions+=slash,unix]])
-
 -- Conceal表示
 vim.opt.concealcursor = 'nc'
 vim.opt.conceallevel = 2
@@ -153,9 +142,7 @@ vim.opt.conceallevel = 2
 vim.opt.colorcolumn = '119'
 
 -- Enable true color
-if vim.fn.exists('+termguicolors') == 1 then
-  vim.opt.termguicolors = true
-end
+vim.opt.termguicolors = true
 
 --------------------------------------------------------------------------------
 -- Others:

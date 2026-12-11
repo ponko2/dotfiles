@@ -153,7 +153,7 @@ return {
       {
         '<Leader>f.',
         '<Cmd>Yazi<CR>',
-        mode = { 'n', 'v' },
+        mode = { 'n', 'x' },
         desc = 'Open yazi at the current file',
       },
     },
@@ -164,8 +164,5 @@ return {
       },
       open_for_directories = true,
     },
-    init = function()
-      vim.g.loaded_netrwPlugin = 1
-    end,
   },
 }

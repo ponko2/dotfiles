@@ -13,7 +13,6 @@ return {
         'mise',
         'oxfmt',
         'oxlint',
-        'pkl',
         'ruff',
         'rust_analyzer',
         'ryl',

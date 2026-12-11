@@ -11,19 +11,17 @@ vim.diagnostic.handlers.loclist = {
     end
     -- Generally don't want it to open on every update
     opts.loclist.open = opts.loclist.open or false
-    local winIds = vim.fn.win_findbuf(bufnr)
-    if #winIds > 0 then
-      local winid = vim.api.nvim_get_current_win()
-      vim.api.nvim_set_current_win(winIds[1])
-      vim.diagnostic.setloclist(opts.loclist)
-      vim.api.nvim_set_current_win(winid)
+    local winid = vim.fn.win_findbuf(bufnr)[1]
+    if winid then
+      vim.api.nvim_win_call(winid, function()
+        vim.diagnostic.setloclist(opts.loclist)
+      end)
     end
   end,
 }
 
 vim.diagnostic.config({
   float = {
-    border = 'rounded',
     source = true,
   },
   jump = {

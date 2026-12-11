@@ -14,7 +14,7 @@ return {
         local gitsigns = require('gitsigns')
         local function map(mode, l, r, opts)
           opts = opts or {}
-          opts.buffer = bufnr
+          opts.buf = bufnr
           vim.keymap.set(mode, l, r, opts)
         end
 
@@ -39,10 +39,10 @@ return {
         -- Actions
         map('n', '<Leader>hs', gitsigns.stage_hunk, { desc = 'Stage hunk' })
         map('n', '<Leader>hr', gitsigns.reset_hunk, { desc = 'Reset hunk' })
-        map('v', '<Leader>hs', function()
+        map('x', '<Leader>hs', function()
           gitsigns.stage_hunk({ vim.fn.line('.'), vim.fn.line('v') })
         end, { desc = 'Stage hunk' })
-        map('v', '<Leader>hr', function()
+        map('x', '<Leader>hr', function()
           gitsigns.reset_hunk({ vim.fn.line('.'), vim.fn.line('v') })
         end, { desc = 'Reset hunk' })
         map('n', '<Leader>hS', gitsigns.stage_buffer, { desc = 'Stage buffer' })
