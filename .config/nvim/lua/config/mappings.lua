@@ -32,6 +32,12 @@ vim.keymap.set('n', '<Leader>gt', '<Cmd>CdGitRoot<CR>', { desc = 'cd to git root
 vim.keymap.set('n', '<Leader>u', '<Cmd>Undotree<CR>', { desc = 'undotree' })
 
 --------------------------------------------------------------------------------
+-- Visual mode keymappings:
+
+-- Replace the selection without changing the unnamed register
+vim.keymap.set('x', 'p', 'P')
+
+--------------------------------------------------------------------------------
 -- Command-line mode keymappings:
 
 -- Next history.

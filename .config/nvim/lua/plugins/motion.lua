@@ -1,12 +1,5 @@
 return {
   {
-    'kana/vim-operator-replace',
-    dependencies = 'kana/vim-operator-user',
-    keys = {
-      { 'p', [[<Plug>(operator-replace)]], mode = 'x' },
-    },
-  },
-  {
     'kylechui/nvim-surround',
     dependencies = {
       {
