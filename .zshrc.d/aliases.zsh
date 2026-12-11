@@ -32,7 +32,7 @@ linux*)
       if [[ $# != 1 ]]; then
         explorer.exe .
       elif [[ -e $1 ]]; then
-        cmd.exe /c start $(wslpath -w $1) 2>/dev/null
+        cmd.exe /c start "$(wslpath -w "$1")" 2>/dev/null
       else
         echo "open: $1: No such file or directory."
       fi
