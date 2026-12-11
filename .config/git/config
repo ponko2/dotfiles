@@ -6,8 +6,6 @@
 	editor = nvim --clean -c 'set enc=utf-8 cb+=unnamed'
 	precomposeUnicode = true
 	quotePath = false
-[add.interactive]
-	useBuiltin = false
 [branch]
 	sort = -committerdate
 [commit]
@@ -23,7 +21,6 @@
 	algorithm = histogram
 	colorMoved = default
 	colorMovedWS = allow-indentation-change
-	indentHeuristic = true
 [fetch]
 	prune = true
 	pruneTags = true
