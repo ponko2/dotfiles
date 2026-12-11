@@ -29,7 +29,7 @@ function M.apply_for_venv(linter)
     if vim.fn.executable('uv') == 1 then
       return vim.tbl_extend('force', linter, {
         cmd = 'uv',
-        args = vim.list_extend({ 'run', '-m', linter.cmd }, linter.args or {}),
+        args = vim.list_extend({ 'run', '-m', '--no-sync', linter.cmd }, linter.args or {}),
       })
     end
     return vim.tbl_extend('force', linter, { cmd = cmd })
