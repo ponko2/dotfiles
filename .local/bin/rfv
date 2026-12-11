@@ -3,7 +3,9 @@
 set -euo pipefail
 
 # ripgrep->fzf->Neovim [QUERY]
-rm -f /tmp/rg-fzf-{r,f}
+STATE_DIR="$(mktemp -d)"
+export STATE_DIR
+trap 'rm -rf "$STATE_DIR"' EXIT
 RG_PREFIX="rg --column --line-number --no-heading --color=always --smart-case"
 # shellcheck disable=SC2016
 OPENER='if [[ $FZF_SELECT_COUNT -eq 0 ]]; then
@@ -14,13 +16,13 @@ OPENER='if [[ $FZF_SELECT_COUNT -eq 0 ]]; then
 INITIAL_QUERY="${*:-}"
 # shellcheck disable=SC2016
 fzf --disabled --multi --ansi --query "$INITIAL_QUERY" \
-  --bind "start:reload:$RG_PREFIX {q}" \
-  --bind "change:reload:sleep 0.1; $RG_PREFIX {q} || :" \
+  --bind "start:reload:$RG_PREFIX -- {q}" \
+  --bind "change:reload:sleep 0.1; $RG_PREFIX -- {q} || :" \
   --bind "enter:become:$OPENER" \
   --bind "ctrl-o:execute:$OPENER" \
   --bind 'alt-a:select-all,alt-d:deselect-all,ctrl-/:toggle-preview,ctrl-t:transform:[[ ! $FZF_PROMPT =~ ripgrep ]] &&
-    echo "rebind(change)+change-prompt(1. ripgrep> )+disable-search+transform-query:echo \{q} > /tmp/rg-fzf-f; cat /tmp/rg-fzf-r" ||
-    echo "unbind(change)+change-prompt(2. fzf> )+enable-search+transform-query:echo \{q} > /tmp/rg-fzf-r; cat /tmp/rg-fzf-f"' \
+    echo "rebind(change)+change-prompt(1. ripgrep> )+disable-search+transform-query:echo \{q} > $STATE_DIR/f; cat $STATE_DIR/r" ||
+    echo "unbind(change)+change-prompt(2. fzf> )+enable-search+transform-query:echo \{q} > $STATE_DIR/r; cat $STATE_DIR/f"' \
   --color "hl:-1:underline,hl+:-1:underline:reverse" \
   --prompt '1. ripgrep> ' \
   --delimiter : \
