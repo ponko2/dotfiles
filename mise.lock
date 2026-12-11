@@ -219,37 +219,37 @@ signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/rel
 repository_ids = { repository = "1404951382" }
 
 [[tools.lua]]
-version = "5.1"
+version = "5.1.5"
 backend = "vfox:jdx/vfox-lua"
-specifiers = ["5.1"]
+specifiers = ["5.1.5"]
 
 [tools.lua."platforms.linux-arm64"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.linux-arm64-musl"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.linux-x64"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.linux-x64-musl"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.macos-arm64"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.macos-x64"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [tools.lua."platforms.windows-x64"]
-checksum = "sha256:7f5bb9061eb3b9ba1e406a5aa68001a66cb82bac95748839dc02dd10048472c1"
-url = "https://www.lua.org/ftp/lua-5.1.tar.gz"
+checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333"
+url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [[tools.lua-language-server]]
 version = "3.19.2"
