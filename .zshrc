@@ -9,10 +9,6 @@ if [[ "$TERM" != 'dumb' ]]; then
   stty -ixon -ixoff
 fi
 
-# Correction
-CORRECT_IGNORE='_*'
-CORRECT_IGNORE_FILE='.*'
-
 # History
 HISTSIZE=10000
 SAVEHIST=10000
