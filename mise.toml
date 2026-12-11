@@ -25,6 +25,6 @@ lazy = true
 lazy_bins = ["luacheck"]
 
 [tools.lua]
-version = "5.1"
+version = "5.1.5"
 lazy = true
 lazy_bins = ["lua", "luac", "luarocks"]
