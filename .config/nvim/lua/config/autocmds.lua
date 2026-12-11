@@ -5,12 +5,7 @@
 -- Create augroup
 local id = vim.api.nvim_create_augroup('MyAutoCmd', { clear = true })
 
--- ファイルの変更を検知してバッファを再読み込み
-vim.api.nvim_create_autocmd({ 'FocusGained', 'WinEnter', 'CursorHold', 'CursorHoldI' }, {
-  group = id,
-  pattern = '*',
-  command = [[if mode() !~ '\v(c|r.?|!|t)' && getcmdwintype() == '' | checktime | endif]],
-})
+-- ファイルの変更を検知してバッファを再読み込みしたことを通知
 vim.api.nvim_create_autocmd('FileChangedShellPost', {
   group = id,
   pattern = '*',
@@ -40,6 +35,15 @@ vim.api.nvim_create_autocmd('InsertLeave', {
   command = [[if &l:diff | diffupdate | endif]],
 })
 
+-- コピーや貼り付けをした範囲を強調する
+vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
+  group = id,
+  pattern = '*',
+  callback = function()
+    vim.hl.hl_op({ timeout = 300 })
+  end,
+})
+
 -- Make directory automatically.
 -- refs: https://neovim.io/doc/user/editing/#%2B%2Bp
 vim.api.nvim_create_autocmd({ 'BufWritePre', 'FileWritePre' }, {
@@ -59,7 +63,7 @@ vim.api.nvim_create_autocmd({ 'BufWritePre', 'FileWritePre' }, {
         .regex([[\c^y\%[es]$]])
         :match_str(vim.fn.input(('"%s" does not exist. Create? [y/N]: '):format(dir)))
     then
-      vim.fn.mkdir(dir, 'p')
+      vim.fs.mkdir(dir, { parents = true })
     end
   end,
 })

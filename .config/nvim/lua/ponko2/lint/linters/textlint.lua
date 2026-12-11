@@ -77,27 +77,28 @@ return {
       [1] = vim.diagnostic.severity.WARN,
       [2] = vim.diagnostic.severity.ERROR,
     }
-    return vim
-      .iter(data or {})
-      :map(function(result) ---@param result ponko2.lint.linters.textlint.Result
-        return result.messages or {}
-      end)
-      :flatten()
-      :map(function(message) ---@param message ponko2.lint.linters.textlint.Message
-        ---@type vim.Diagnostic
-        local diagnostic = {
-          bufnr = bufnr,
-          lnum = message.loc.start.line - 1,
-          end_lnum = message.loc['end'].line - 1,
-          col = message.loc.start.column - 1,
-          end_col = message.loc['end'].column - 1,
-          message = message.message,
-          code = message.ruleId,
-          severity = severities[message.severity],
-          source = 'textlint',
-        }
-        return diagnostic_cmd_to_vim(diagnostic, bufnr)
-      end)
-      :totable()
+    ---@param result ponko2.lint.linters.textlint.Result
+    ---@return ponko2.lint.linters.textlint.Message[]
+    local function messages_of(result)
+      return result.messages or {}
+    end
+    ---@param message ponko2.lint.linters.textlint.Message
+    ---@return vim.Diagnostic
+    local function to_diagnostic(message)
+      ---@type vim.Diagnostic
+      local diagnostic = {
+        bufnr = bufnr,
+        lnum = message.loc.start.line - 1,
+        end_lnum = message.loc['end'].line - 1,
+        col = message.loc.start.column - 1,
+        end_col = message.loc['end'].column - 1,
+        message = message.message,
+        code = message.ruleId,
+        severity = severities[message.severity],
+        source = 'textlint',
+      }
+      return diagnostic_cmd_to_vim(diagnostic, bufnr)
+    end
+    return vim.iter(data or {}):map(messages_of):flatten():map(to_diagnostic):totable()
   end,
 }

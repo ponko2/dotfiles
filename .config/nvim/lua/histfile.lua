@@ -64,8 +64,7 @@ function M.read(buf)
   local file = assert(io.open(vim.api.nvim_buf_get_name(buf), 'rb'))
   local data = file:read('*all')
   file:close()
-  local lines = vim.split(unmetafy(data):gsub('\n$', ''), '\n')
-  vim.api.nvim_buf_set_lines(buf, 0, -1, false, lines)
+  vim.api.nvim_buf_set_lines(buf, 0, -1, false, unmetafy(data))
   vim.api.nvim_set_option_value('modified', false, { buf = buf })
 end
 
