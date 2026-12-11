@@ -15,7 +15,6 @@ vim.g.skip_loading_mswin = 1
 -- Disable default plugins
 vim.g.loaded_2html_plugin = 1
 vim.g.loaded_gzip = 1
-vim.g.loaded_man = 1
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 vim.g.loaded_nvim_dir_plugin = 1
