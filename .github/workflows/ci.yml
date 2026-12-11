@@ -14,116 +14,14 @@ jobs:
     name: "Required Checks: CI"
     if: ${{ always() }}
     needs:
-      - changed-files
-      - jactionlint
       - commitlint
-      - editorconfig
-      - luacheck
-      - luals
-      - oxfmt
-      - ryl
-      - selene
-      - stylua
+      - hk
     runs-on: ubuntu-slim
     timeout-minutes: 15
     steps:
       - name: Fail if any required jobs failed or cancelled
         if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
         run: exit 1
-        shell: bash
-  changed-files:
-    name: Get changed files
-    if: ${{ github.event_name == 'pull_request' }}
-    runs-on: ubuntu-slim
-    timeout-minutes: 15
-    permissions:
-      contents: read
-    outputs:
-      # reference: https://github.com/tj-actions/changed-files#outputs-
-      jactionlint: ${{ steps.changed-files.outputs.jactionlint_any_modified == 'true' }}
-      luacheck: ${{ steps.changed-files.outputs.luacheck_any_modified == 'true' }}
-      luals: ${{ steps.changed-files.outputs.luals_any_modified == 'true' }}
-      ryl: ${{ steps.changed-files.outputs.ryl_any_modified == 'true' }}
-      selene: ${{ steps.changed-files.outputs.selene_any_modified == 'true' }}
-      stylua: ${{ steps.changed-files.outputs.stylua_any_modified == 'true' }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          fetch-depth: 50 # Assume PRs are less than 50 commits
-          persist-credentials: true
-      - name: Get relevant files changed per group
-        id: changed-files
-        uses: tj-actions/changed-files@v47.0.6
-        with:
-          files_yaml: |
-            common: &common
-              - .github/workflows/ci.yml
-              - hk.pkl
-            dependencies: &dependencies
-              - .mise/locks/**
-              - mise.lock
-              - mise.toml
-            lua: &lua
-              - "**/*.lua"
-            luau: &luau
-              - "**/*.luau"
-            jactionlint:
-              - *dependencies
-              - "**/action.{yaml,yml}"
-              - ".github/workflows/*.{yaml,yml}"
-              - .github/jactionlint.yaml
-            luacheck:
-              - *common
-              - *dependencies
-              - *lua
-              - "**/.luacheckrc"
-            luals:
-              - *common
-              - *dependencies
-              - *lua
-              - .config/nvim/lazy-lock.json
-              - "**/.luarc.json"
-            ryl:
-              - *common
-              - *dependencies
-              - "**/*.{yaml,yml}"
-              - .ryl.toml
-            selene:
-              - *common
-              - *dependencies
-              - *lua
-              - *luau
-              - "**/selene.toml"
-              - .config/nvim/nvim.yml
-              - .config/rex/rex.yml
-            stylua:
-              - *common
-              - *dependencies
-              - *lua
-              - *luau
-              - "**/.stylua.toml"
-  jactionlint:
-    name: jactionlint
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.jactionlint == 'true') }}
-    needs: changed-files
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run jactionlint
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          JACTIONLINT_ONLINE: 1
-        run: jactionlint --format=github --color --strict-exit
         shell: bash
   commitlint:
     name: commitlint
@@ -147,51 +45,8 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: commitlint --from "$BASE_SHA" --to "$HEAD_SHA" --verbose
         shell: bash
-  editorconfig:
-    name: EditorConfig
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run EditorConfig checker
-        run: editorconfig-checker
-        shell: bash
-  luacheck:
-    name: Luacheck
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.luacheck == 'true') }}
-    needs: changed-files
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Install build dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y libreadline-dev
-        shell: bash
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run Luacheck
-        run: hk check --all --step luacheck
-        shell: bash
-  luals:
-    name: LuaLS
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.luals == 'true') }}
-    needs: changed-files
+  hk:
+    name: hk
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     permissions:
@@ -211,87 +66,16 @@ jobs:
             echo "XDG_STATE_HOME=$HOME/.local/state"
           } >> "$GITHUB_ENV"
         shell: bash
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreadline-dev
+        shell: bash
       - name: Set up mise
         uses: jdx/mise-action@v5.6.0
       - name: Restore Neovim plugins
         run: nvim --headless "+Lazy! restore" +qa
         shell: bash
-      - name: Run LuaLS
-        run: hk check --all --step luals
-        shell: bash
-  oxfmt:
-    name: Oxfmt
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run Oxfmt
-        run: oxfmt --check
-        shell: bash
-  ryl:
-    name: ryl
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.ryl == 'true') }}
-    needs: changed-files
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run ryl
-        run: ryl --format=github --strict .
-        shell: bash
-      - name: Run ryl format
-        run: ryl format --check --output-format=github .
-        shell: bash
-  selene:
-    name: selene
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.selene == 'true') }}
-    needs: changed-files
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run selene
-        run: hk check --all --step selene
-        shell: bash
-  stylua:
-    name: StyLua
-    if: ${{ always() && !failure() && !cancelled() &&
-      (needs.changed-files.result == 'skipped' || needs.changed-files.outputs.stylua == 'true') }}
-    needs: changed-files
-    runs-on: ubuntu-26.04
-    timeout-minutes: 60
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7.0.1
-        with:
-          persist-credentials: false
-      - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
-      - name: Run StyLua
-        run: hk check --all --step stylua
+      - name: Run hk
+        run: hk check --all --github-annotations
         shell: bash
