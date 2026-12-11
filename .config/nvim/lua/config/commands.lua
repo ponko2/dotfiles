@@ -59,14 +59,18 @@ vim.api.nvim_create_user_command('CdGitRoot', function()
 end, {})
 
 -- grep
-vim.api.nvim_create_user_command('Grep', function(opts)
-  vim.cmd(([[silent grep! "%s"]]):format(vim.fn.escape(opts.args, '"')))
-  vim.cmd([[redraw!]])
-end, { nargs = '+' })
-vim.api.nvim_create_user_command('GrepAdd', function(opts)
-  vim.cmd(([[silent grepadd! "%s"]]):format(vim.fn.escape(opts.args, '"')))
-  vim.cmd([[redraw!]])
-end, { nargs = '+' })
+for name, cmd in pairs({ Grep = 'grep', GrepAdd = 'grepadd' }) do
+  vim.api.nvim_create_user_command(name, function(opts)
+    vim.cmd({
+      cmd = cmd,
+      args = { vim.fn.shellescape(opts.args) },
+      bang = true,
+      mods = { silent = true },
+      magic = { file = false, bar = false },
+    })
+    vim.cmd([[redraw!]])
+  end, { nargs = '+' })
+end
 
 -- Trim trailing whitespace
 vim.api.nvim_create_user_command('TrimTrailingWhitespace', function(opts)
