@@ -29,7 +29,6 @@
   "vim-ambiwidth": { "branch": "main", "commit": "4fd05792acac85d29bb0dc08f720a49093abefad" },
   "vim-asterisk": { "branch": "master", "commit": "77e97061d6691637a034258cc415d98670698459" },
   "vim-easy-align": { "branch": "master", "commit": "9815a55dbcd817784458df7a18acacc6f82b1241" },
-  "vim-gfm-syntax": { "branch": "master", "commit": "95ec295ccc803afc925c01e6efe328779e1261e9" },
   "vim-goaddtags": { "branch": "master", "commit": "18cfa47cbcd9a8da9d022f0cd2f9f4075a1a7ae0" },
   "vim-godoc": { "branch": "master", "commit": "536f3b2a8d1a49af1801cf765f6846886457fe5d" },
   "vim-goimpl": { "branch": "master", "commit": "a18ec88cf5e8c4bd3177206416bc6fbd3c126a45" },
