@@ -12,12 +12,12 @@ export PATH
 export MANPATH
 
 # -U: keep only the first occurrence of each duplicated value
-# ref. http://zsh.sourceforge.net/Doc/Release/Shell-Builtin-Commands.html#index-typeset
+# ref. https://zsh.sourceforge.io/Doc/Release/Shell-Builtin-Commands.html#index-typeset
 typeset -U PATH path MANPATH manpath FPATH fpath
 
 # ignore /etc/zprofile, /etc/zshrc, /etc/zlogin, and /etc/zlogout
-# ref. http://zsh.sourceforge.net/Doc/Release/Files.html
-# ref. http://zsh.sourceforge.net/Doc/Release/Options.html#index-GLOBALRCS
+# ref. https://zsh.sourceforge.io/Doc/Release/Files.html
+# ref. https://zsh.sourceforge.io/Doc/Release/Options.html#index-GLOBALRCS
 setopt no_global_rcs
 
 # path_helper reorders PATH each time it runs, so child shells skip the rest of this block.
