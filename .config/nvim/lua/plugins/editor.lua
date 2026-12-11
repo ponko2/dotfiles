@@ -153,7 +153,7 @@ return {
       {
         '<Leader>f.',
         '<Cmd>Yazi<CR>',
-        mode = { 'n', 'v' },
+        mode = { 'n', 'x' },
         desc = 'Open yazi at the current file',
       },
     },

@@ -13,7 +13,7 @@ return {
     },
     opts = {
       triggers = {
-        { '<Leader>', mode = { 'n', 'v' } },
+        { '<Leader>', mode = { 'n', 'x' } },
       },
     },
   },

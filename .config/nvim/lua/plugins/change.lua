@@ -12,8 +12,8 @@ return {
     'linrongbin16/gitlinker.nvim',
     cmd = 'GitLink',
     keys = {
-      { '<Leader>gy', '<Cmd>GitLink<CR>', mode = { 'n', 'v' }, desc = 'Yank git link' },
-      { '<Leader>gY', '<Cmd>GitLink!<CR>', mode = { 'n', 'v' }, desc = 'Open git link' },
+      { '<Leader>gy', '<Cmd>GitLink<CR>', mode = { 'n', 'x' }, desc = 'Yank git link' },
+      { '<Leader>gY', '<Cmd>GitLink!<CR>', mode = { 'n', 'x' }, desc = 'Open git link' },
     },
     config = true,
   },
