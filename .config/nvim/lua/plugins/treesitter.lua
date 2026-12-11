@@ -22,9 +22,12 @@ return {
           'vim',
           'vue',
         },
-        callback = function()
+        ---@param ev { buf: integer }
+        callback = function(ev)
           -- syntax highlighting, provided by Neovim
-          vim.treesitter.start()
+          if not pcall(vim.treesitter.start, ev.buf) then
+            return
+          end
           -- folds, provided by Neovim
           vim.wo[0][0].foldmethod = 'expr'
           vim.wo[0][0].foldexpr = 'v:lua.vim.treesitter.foldexpr()'
