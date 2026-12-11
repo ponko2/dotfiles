@@ -25,7 +25,7 @@ end
 local function yank(value)
   vim.cmd([[normal! "_y]])
   vim.fn.setreg('+', value)
-  notify(value:gsub('%%', '%%%%'))
+  notify(value)
 end
 
 --- Prefer the visual selection over the command range in visual mode.
