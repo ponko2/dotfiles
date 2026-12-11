@@ -16,8 +16,8 @@ OPENER='if [[ $FZF_SELECT_COUNT -eq 0 ]]; then
 INITIAL_QUERY="${*:-}"
 # shellcheck disable=SC2016
 fzf --disabled --multi --ansi --query "$INITIAL_QUERY" \
-  --bind "start:reload:$RG_PREFIX {q}" \
-  --bind "change:reload:sleep 0.1; $RG_PREFIX {q} || :" \
+  --bind "start:reload:$RG_PREFIX -- {q}" \
+  --bind "change:reload:sleep 0.1; $RG_PREFIX -- {q} || :" \
   --bind "enter:become:$OPENER" \
   --bind "ctrl-o:execute:$OPENER" \
   --bind 'alt-a:select-all,alt-d:deselect-all,ctrl-/:toggle-preview,ctrl-t:transform:[[ ! $FZF_PROMPT =~ ripgrep ]] &&
