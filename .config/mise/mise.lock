@@ -243,12 +243,9 @@ repository = "github.com/yioneko/vtsls"
 
 [[tools."npm:@vue/language-server"]]
 version = "3.4.1"
-aube = { path = "locks/npm-vue-language-server/3.4.1~cae7b9de", digest = "sha256:2d1d1f7be7ef73c990eb4b1c868eda2256de5767600181afb62384c09be2cd96" }
+aube = { path = "locks/npm-vue-language-server/3.4.1", digest = "sha256:2d1d1f7be7ef73c990eb4b1c868eda2256de5767600181afb62384c09be2cd96" }
 backend = "npm:@vue/language-server"
 specifiers = ["latest"]
-
-[tools."npm:@vue/language-server".options]
-trust_policy_excludes = '["volar-service-pug@0.0.71"]'
 
 [tools."npm:@vue/language-server".provenance]
 repository = "github.com/vuejs/language-tools"
