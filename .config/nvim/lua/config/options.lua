@@ -85,6 +85,9 @@ vim.cmd('set whichwrap& whichwrap+=b,s,h,l,<,>,~,[,]')
 vim.opt.wrap = false
 vim.opt.breakindent = true
 
+-- 折りたたみを閉じた状態でバッファを開かない
+vim.opt.foldlevelstart = 99
+
 -- コマンドライン補完
 vim.opt.wildignorecase = true
 vim.cmd([[set wildoptions& wildoptions+=fuzzy]])
