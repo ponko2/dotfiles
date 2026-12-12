@@ -182,7 +182,7 @@ use = ["*.zsh"]
 
 [plugins.local]
 inline = '''
-test -f "$XDG_CONFIG_HOME/zsh/.zshrc.local" && source "$_"
+test -f "$ZDOTDIR/.zshrc.local" && source "$_"
 '''
 
 [plugins.zsh-abbr]
