@@ -3769,6 +3769,44 @@ checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.30.0/tuicr-0.30.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/782970019"
 
+[[tools."github:sazardev/shiki"]]
+version = "0.11.1"
+backend = "github:sazardev/shiki"
+specifiers = ["latest"]
+unsupported_platforms = [
+    "linux-arm64",
+    "linux-arm64-musl",
+]
+
+[tools."github:sazardev/shiki"."platforms.linux-x64"]
+checksum = "sha256:bd382d3af75061e2cf76a3d38d741337445a5af38ac2a6552b7e3c983125902d"
+checksum_source = "mise-versions"
+url = "https://github.com/sazardev/shiki/releases/download/v0.11.1/shiki-v0.11.1-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/844055006"
+
+[tools."github:sazardev/shiki"."platforms.linux-x64-musl"]
+checksum = "sha256:bd382d3af75061e2cf76a3d38d741337445a5af38ac2a6552b7e3c983125902d"
+checksum_source = "mise-versions"
+url = "https://github.com/sazardev/shiki/releases/download/v0.11.1/shiki-v0.11.1-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/844055006"
+
+[tools."github:sazardev/shiki"."platforms.macos-arm64"]
+checksum = "sha256:eb581c37d9ca6f4151b5c174957906fba6848f4f0c75d962c8b419f371557b90"
+url = "https://github.com/sazardev/shiki/releases/download/v0.11.1/shiki-v0.11.1-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/844055007"
+
+[tools."github:sazardev/shiki"."platforms.macos-x64"]
+checksum = "sha256:9fac01011f9b036544e28a8415a51d5a550ebda16482734cd6aa565b45946293"
+checksum_source = "mise-versions"
+url = "https://github.com/sazardev/shiki/releases/download/v0.11.1/shiki-v0.11.1-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/844055015"
+
+[tools."github:sazardev/shiki"."platforms.windows-x64"]
+checksum = "sha256:7cc5e2645142811b8eff69ac9668bfee73aabfcdff0e7566ebf56c88d1913371"
+checksum_source = "mise-versions"
+url = "https://github.com/sazardev/shiki/releases/download/v0.11.1/shiki-v0.11.1-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/844055011"
+
 [[tools.hk]]
 version = "2.16.0"
 backend = "packslip:github.com/jdx/hk"
