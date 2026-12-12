@@ -30,9 +30,6 @@ setopt no_beep
 setopt no_hist_beep
 setopt no_list_beep
 
-# {a-c} を a b c に展開する機能を使えるようにする
-#setopt brace_ccl
-
 # Ignore case when glob
 setopt no_case_glob
 
@@ -96,9 +93,6 @@ setopt ignore_eof
 # コマンドラインでも # 以降をコメントと見なす
 setopt interactive_comments
 
-# 補完候補を詰めて表示
-#setopt list_packed
-
 # 補完対象ファイルの末尾に識別マークをつける
 setopt list_types
 
@@ -153,14 +147,8 @@ setopt rc_quotes
 # rm * を実行する前に10秒待つ
 setopt rm_star_wait
 
-# クォートなしの変数展開時に展開された値を空白文字で分割する
-#setopt sh_word_split
-
 # 履歴を共有する
 setopt share_history
-
-# for, repeat, select, if, function support
-#setopt short_loops
 
 # URL文字列を自動エスケープ
 autoload -Uz url-quote-magic
