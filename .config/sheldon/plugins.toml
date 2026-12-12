@@ -29,9 +29,7 @@ compinit -C -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
 
 [plugins.starship]
 inline = '''
-if command -v starship >/dev/null; then
-  eval "$(starship init zsh)"
-fi
+command -v starship >/dev/null && eval "$($_ init zsh)"
 '''
 
 [plugins.fzf]
@@ -152,9 +150,7 @@ bindkey '^Gr' fzf-git-rebase_interactive-widget
 inline = '''
 export CARGO_HOME="$XDG_DATA_HOME/cargo"
 export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
-if [[ -f "$CARGO_HOME/env" ]]; then
-  source "$CARGO_HOME/env"
-fi
+test -f "$CARGO_HOME/env" && source "$_"
 '''
 
 [plugins.go]
@@ -172,16 +168,12 @@ export RIPGREP_CONFIG_PATH=$XDG_CONFIG_HOME/ripgrep/config
 [plugins.vite-plus]
 inline = '''
 # Vite+ bin (https://viteplus.dev)
-if [[ -f "$XDG_CONFIG_HOME/vite-plus/env" ]]; then
-  source "$XDG_CONFIG_HOME/vite-plus/env"
-fi
+test -f "$XDG_CONFIG_HOME/vite-plus/env" && source "$_"
 '''
 
 [plugins.mise]
 inline = '''
-if command -v mise >/dev/null; then
-  eval "$(mise activate zsh)"
-fi
+command -v mise >/dev/null && eval "$($_ activate zsh)"
 '''
 
 [plugins.ponko2]

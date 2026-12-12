@@ -1,3 +1,1 @@
-if command -v mise >/dev/null; then
-  eval "$(mise activate zsh --shims)"
-fi
+command -v mise >/dev/null && eval "$($_ activate zsh --shims)"
