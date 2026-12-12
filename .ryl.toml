@@ -33,6 +33,7 @@ min-spaces-from-content = 1
 
 [lint.rules.document-start]
 ignore = """
+.config/eza/theme.yml
 .github/
 """
 level = "error"
