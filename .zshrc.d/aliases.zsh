@@ -6,9 +6,7 @@ elif command -v eza >/dev/null; then
 fi
 
 # diff
-if command -v colordiff >/dev/null; then
-  alias diff='colordiff'
-fi
+alias diff='diff --color=auto'
 
 # Neovim
 alias vi='nvim'
