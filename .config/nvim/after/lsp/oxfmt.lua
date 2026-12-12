@@ -15,7 +15,7 @@ return {
   root_dir = function(bufnr, on_dir)
     --- Each marker is tried depth-first (all ancestors before next marker),
     --- matching the behavior of `root_markers` in vim.lsp.start().
-    --- refs: https://github.com/neovim/neovim/blob/b877aa3/runtime/lua/vim/lsp.lua#L726-L732
+    --- refs: https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/lsp.lua#L760
     local root_markers = {
       '.oxfmtrc.json',
       '.oxfmtrc.jsonc',

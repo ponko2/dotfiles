@@ -9,7 +9,7 @@ local M = {}
 ---@param opts ponko2.lsp.buf.apply_code_action.Opts
 ---@see https://github.com/neovim/neovim/issues/25259
 ---@see https://github.com/neovim/neovim/issues/31176
----@see https://github.com/neovim/neovim/blob/v0.12.2/runtime/lua/vim/lsp/buf.lua#L1345-L1419
+---@see https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/lsp/buf.lua#L1387-L1469
 function M.apply_code_action(opts)
   vim.validate('opts', opts, 'table')
   vim.validate('opts.bufnr', opts.bufnr, 'number')
@@ -27,7 +27,7 @@ function M.apply_code_action(opts)
 
   ---@param action lsp.Command|lsp.CodeAction
   ---@param client vim.lsp.Client
-  ---@see https://github.com/neovim/neovim/blob/v0.12.2/runtime/lua/vim/lsp/buf.lua#L1247-L1260
+  ---@see https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/lsp/buf.lua#L1269-L1282
   local function apply(action, client)
     if action.edit then
       vim.lsp.util.apply_workspace_edit(action.edit, client.offset_encoding)
