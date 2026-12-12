@@ -1,2 +1,7 @@
-automatic_backups
-karabiner.json
+/*
+!/.gitignore
+!/assets/
+/assets/*
+!/assets/complex_modifications/
+/assets/complex_modifications/*
+!/assets/complex_modifications/escape_to_eisuu_plus_escape.json
