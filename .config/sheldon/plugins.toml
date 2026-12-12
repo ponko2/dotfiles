@@ -20,41 +20,6 @@ defer = "{{ hooks?.pre | nl }}{% for file in files %}zsh-defer source \"{{ file 
 [plugins.zsh-defer]
 github = "romkatv/zsh-defer"
 
-[plugins.compinit]
-inline = '''
-autoload -Uz compinit
-mkdir -p "$XDG_CACHE_HOME/zsh"
-compinit -C -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
-'''
-
-[plugins.starship]
-inline = '''
-command -v starship >/dev/null && eval "$($_ init zsh)"
-'''
-
-[plugins.fzf]
-inline = '''
-export FZF_DEFAULT_OPTS='--no-unicode --ansi'
-export FZF_CTRL_T_OPTS='--cycle'
-export FZF_CTRL_R_OPTS='--exact --cycle --reverse'
-export FZF_ALT_C_OPTS='--cycle'
-export FZF_COMPLETION_OPTS='--cycle'
-if command -v fd >/dev/null; then
-  export FZF_DEFAULT_COMMAND='fd --type f --hidden --follow --exclude ".git" --color=always'
-  export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
-  _fzf_compgen_path() {
-    fd --hidden --follow --exclude ".git" --color=always . "$1"
-  }
-  _fzf_compgen_dir() {
-    fd --type d --hidden --follow --exclude ".git" --color=always . "$1"
-  }
-fi
-if command -v fzf >/dev/null; then
-  source <(fzf --zsh)
-  bindkey "^S" fzf-history-widget
-fi
-'''
-
 [plugins.fzf-git]
 github = "junegunn/fzf-git.sh"
 
@@ -144,50 +109,6 @@ function fzf-git-rebase_interactive-widget() {
 }
 zle -N fzf-git-rebase_interactive-widget
 bindkey '^Gr' fzf-git-rebase_interactive-widget
-'''
-
-[plugins.cargo]
-inline = '''
-export CARGO_HOME="$XDG_DATA_HOME/cargo"
-export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
-test -f "$CARGO_HOME/env" && source "$_"
-'''
-
-[plugins.go]
-inline = '''
-export GOBIN="$XDG_BIN_HOME"
-export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
-export GOPATH="$XDG_DATA_HOME/go"
-'''
-
-[plugins.ripgrep]
-inline = '''
-export RIPGREP_CONFIG_PATH=$XDG_CONFIG_HOME/ripgrep/config
-'''
-
-[plugins.vite-plus]
-inline = '''
-# Vite+ bin (https://viteplus.dev)
-test -f "$XDG_CONFIG_HOME/vite-plus/env" && source "$_"
-'''
-
-[plugins.mise]
-inline = '''
-command -v mise >/dev/null && eval "$($_ activate zsh)"
-'''
-
-[plugins.ponko2]
-local = "~/.config/zsh/conf.d"
-use = ["*.zsh"]
-
-[plugins.local]
-inline = '''
-test -f "$ZDOTDIR/.zshrc.local" && source "$_"
-'''
-
-[plugins.zoxide]
-inline = '''
-command -v zoxide >/dev/null && eval "$($_ init zsh)"
 '''
 
 [plugins.zsh-abbr]
