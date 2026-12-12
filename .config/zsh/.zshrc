@@ -1,7 +1,5 @@
 # in ~/.zshenv, executed `unsetopt GLOBAL_RCS` and ignored /etc/zshrc
-if [[ -r /etc/zshrc ]]; then
-  source /etc/zshrc
-fi
+test -r /etc/zshrc && source "$_"
 
 umask 022
 
@@ -19,6 +17,4 @@ HISTFILE="$XDG_STATE_HOME/zsh/history"
 # Use emacs key bindings
 bindkey -e
 
-if command -v sheldon >/dev/null; then
-  eval "$(sheldon source)"
-fi
+command -v sheldon >/dev/null && eval "$($_ source)"
