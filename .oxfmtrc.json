@@ -1,5 +1,6 @@
 {
   "ignorePatterns": [
+    ".config/eza/theme.yml",
     ".config/mise/config.toml",
     ".config/mise/locks/**",
     ".config/nvim/lazy-lock.json",

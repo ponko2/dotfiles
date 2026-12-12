@@ -118,7 +118,6 @@ git-lfs = "latest"
 httpie = "latest"
 imagemagick = "latest"
 jq = "latest"
-lsd = "latest"
 nkf = "latest"
 p7zip = "latest"
 ripgrep = "latest"
@@ -158,6 +157,7 @@ login_shell = "zsh"
 
 [dotfiles]
 "~/.config/bat" = {}
+"~/.config/eza" = {}
 "~/.config/ghostty" = {}
 "~/.config/git" = {}
 "~/.config/homebrew" = {}
