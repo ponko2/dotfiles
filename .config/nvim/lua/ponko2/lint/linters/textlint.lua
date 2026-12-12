@@ -17,7 +17,7 @@ local fs = require('ponko2.fs')
 ---@param diagnostic vim.Diagnostic
 ---@param bufnr integer
 ---@return vim.Diagnostic
----@see https://github.com/neovim/neovim/blob/v0.12.2/runtime/lua/vim/lsp/diagnostic.lua#L88-L131
+---@see https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/lsp/diagnostic.lua#L100-L142
 local function diagnostic_cmd_to_vim(diagnostic, bufnr)
   local position_encoding = 'utf-16'
   local lines = vim.api.nvim_buf_get_lines(bufnr, diagnostic.lnum, diagnostic.end_lnum + 1, false)
