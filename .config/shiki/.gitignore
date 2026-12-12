@@ -1,4 +1,4 @@
 /*
-!.gitignore
-!config.toml
-!templates/
+!/.gitignore
+!/config.toml
+!/templates/
