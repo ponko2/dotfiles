@@ -164,6 +164,9 @@ login_shell = "zsh"
 "~/.zshrc" = {}
 "~/.zshrc.d" = {}
 
+[env]
+EDITOR = "nvim"
+
 [settings.github]
 use_git_credentials = true
 

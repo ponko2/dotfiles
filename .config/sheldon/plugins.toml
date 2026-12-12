@@ -164,13 +164,6 @@ export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
 export GOPATH="$XDG_DATA_HOME/go"
 '''
 
-[plugins.neovim]
-inline = '''
-if command -v nvim >/dev/null; then
-  export EDITOR="nvim"
-fi
-'''
-
 [plugins.ripgrep]
 inline = '''
 export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
