@@ -151,18 +151,16 @@ login_shell = "zsh"
 "~/.config/omniwm" = {}
 "~/.config/process-compose" = {}
 "~/.config/rex" = {}
+"~/.config/ripgrep" = {}
 "~/.config/sheldon" = {}
 "~/.config/starship.toml" = {}
 "~/.config/tuicr" = {}
 "~/.config/yazi" = {}
 "~/.config/zed" = {}
+"~/.config/zsh" = {}
 "~/.config/zsh-abbr" = {}
 "~/.local/bin/update-system" = {}
-"~/.ripgreprc" = {}
-"~/.zprofile" = {}
 "~/.zshenv" = {}
-"~/.zshrc" = {}
-"~/.zshrc.d" = {}
 
 [env]
 EDITOR = "nvim"
