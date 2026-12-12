@@ -185,6 +185,11 @@ inline = '''
 test -f "$ZDOTDIR/.zshrc.local" && source "$_"
 '''
 
+[plugins.zoxide]
+inline = '''
+command -v zoxide >/dev/null && eval "$($_ init zsh)"
+'''
+
 [plugins.zsh-abbr]
 github = "olets/zsh-abbr"
 apply = ["defer"]
@@ -192,13 +197,6 @@ apply = ["defer"]
 [plugins.F-Sy-H]
 github = "z-shell/F-Sy-H"
 apply = ["defer"]
-
-[plugins.zoxide]
-inline = '''
-if command -v zoxide >/dev/null; then
-  zsh-defer -c 'eval "$(zoxide init zsh)"'
-fi
-'''
 
 [plugins.cd-gitroot]
 github = "ponko2/cd-gitroot"
