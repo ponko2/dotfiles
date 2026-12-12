@@ -220,3 +220,13 @@ tree-sitter = "latest"
 ty = "latest"
 yazi = "latest"
 zoxide = "latest"
+
+[wrappers.ls]
+command = "eza"
+args = ["--time-style=long-iso"]
+
+[wrappers.vi]
+command = "nvim"
+
+[wrappers.vim]
+command = "nvim"
