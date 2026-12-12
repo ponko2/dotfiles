@@ -105,7 +105,6 @@ run_at_load = true
 [bootstrap.packages]
 # Command
 bat = "latest"
-colordiff = "latest"
 curl = "latest"
 dos2unix = "latest"
 exiftool = "latest"
