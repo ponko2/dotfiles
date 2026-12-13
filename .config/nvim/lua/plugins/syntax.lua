@@ -13,14 +13,4 @@ return {
       vim.cmd.colorscheme('gruvbox-material')
     end,
   },
-  {
-    'uga-rosa/ccc.nvim',
-    event = { 'BufReadPost', 'BufNewFile', 'BufWritePre' },
-    opts = {
-      highlighter = {
-        auto_enable = true,
-        lsp = true,
-      },
-    },
-  },
 }
