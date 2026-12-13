@@ -18,8 +18,6 @@ post-defaults = "killall Dock Finder SystemUIServer 2> /dev/null || true"
   show-recents = false,
 }
 "com.apple.finder" = {
-  # すべてのファイル名拡張子を表示
-  AppleShowAllExtensions = true,
   # 検索範囲を現在のフォルダに変更
   FXDefaultSearchScope = "SCcf",
   # 拡張子を変更する際の警告を無効化
