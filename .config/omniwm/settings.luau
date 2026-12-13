@@ -102,8 +102,10 @@ local settings: OmniWMSettings = {
     },
     appearance = {
         tabRailAppIcons = false,
+        tabRailMode = "reserved",
     },
     borders = {
+        aboveWindows = false,
         color = {
             alpha = 1,
             blue = 0.979300037944676,
@@ -111,6 +113,11 @@ local settings: OmniWMSettings = {
             red = 0.08458520228437894,
         },
         enabled = true,
+        inactiveWindowDimming = {
+            direction = "dark",
+            enabled = false,
+            strength = 0.05,
+        },
         width = 2.5,
         gradient = {
             direction = "topLeftToBottomRight",
@@ -183,6 +190,8 @@ local settings: OmniWMSettings = {
         animationSpeed = 1,
         animationsEnabled = true,
         defaultLayoutType = "niri",
+        focusBorderFadeIn = false,
+        focusBorderFadeInDuration = 0.12,
         hotkeysEnabled = true,
         hyperKeyModifiers = "Control+Option+Shift+Command",
         ipcEnabled = false,
@@ -200,6 +209,7 @@ local settings: OmniWMSettings = {
         dwindleGroupDragAcrossDisplays = "group",
         fingerCount = 3,
         invertDirection = true,
+        mouseResizeModifier = "off",
         mouseWheelSensitivity = 1,
         overviewGestureEnabled = false,
         overviewGestureFingerCount = 4,
@@ -222,6 +232,7 @@ local settings: OmniWMSettings = {
     hiddenBar = {
         enabled = true,
         hiddenBundleIDs = {},
+        nativeMenuBundleIDs = {},
         rehideIntervalSeconds = 5,
     },
     hotkeys = {
@@ -515,7 +526,15 @@ local settings: OmniWMSettings = {
         },
         {
             binding = "Unassigned",
-            id = "centerColumn",
+            id = "alignColumn.left",
+        },
+        {
+            binding = "Unassigned",
+            id = "alignColumn.center",
+        },
+        {
+            binding = "Unassigned",
+            id = "alignColumn.right",
         },
         {
             binding = "Unassigned",
@@ -1174,8 +1193,12 @@ local settings: OmniWMSettings = {
             id = "openMenuAnywhere",
         },
         {
-            binding = "Hyper+Comma",
+            binding = "Unassigned",
             id = "openSettings",
+        },
+        {
+            binding = "Unassigned",
+            id = "openCommunity",
         },
         {
             binding = "Unassigned",
@@ -1184,6 +1207,10 @@ local settings: OmniWMSettings = {
         {
             binding = "Unassigned",
             id = "removeWindowMark",
+        },
+        {
+            binding = "Unassigned",
+            id = "toggleInactiveDimming",
         },
         {
             binding = "Unassigned",
@@ -1223,6 +1250,7 @@ local settings: OmniWMSettings = {
         terminal = "terminal",
     },
     monitorBarOverrides = {},
+    monitorBorderOverrides = {},
     monitorDwindleOverrides = {},
     monitorGapOverrides = {},
     monitorNiriOverrides = {},
@@ -1255,6 +1283,7 @@ local settings: OmniWMSettings = {
         moveWindowStacksIntoColumn = true,
         overscrollVisibleStripPercent = 5,
         resizeStepPercent = 5,
+        showSharedEdgePreviews = false,
         shrinkToFit = false,
         singleWindowFit = "fill",
         visibleContainerCount = 2,
@@ -1313,6 +1342,7 @@ local settings: OmniWMSettings = {
         labels = {},
     },
     shellPermissions = {
+        links = {},
         programs = {},
         services = {
             lyrics = true,
