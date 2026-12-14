@@ -59,9 +59,6 @@ export GOBIN="$XDG_BIN_HOME"
 export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
 export GOPATH="$XDG_DATA_HOME/go"
 
-# ripgrep
-export RIPGREP_CONFIG_PATH=$XDG_CONFIG_HOME/ripgrep/config
-
 # Vite+ bin (https://viteplus.dev)
 test -f "$XDG_CONFIG_HOME/vite-plus/env" && source "$_"
 
