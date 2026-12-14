@@ -173,6 +173,12 @@ auto = true
 [settings.shims]
 untrusted_config = "skip"
 
+[shell_alias]
+diff = "diff --color=auto"
+ls = "eza --time-style=long-iso"
+vi = "nvim"
+vim = "nvim"
+
 [tasks.bootstrap]
 depends = ["bootstrap:**"]
 
@@ -219,13 +225,3 @@ tree-sitter = "latest"
 ty = "latest"
 yazi = "latest"
 zoxide = "latest"
-
-[wrappers.ls]
-command = "eza"
-args = ["--time-style=long-iso"]
-
-[wrappers.vi]
-command = "nvim"
-
-[wrappers.vim]
-command = "nvim"
