@@ -2,7 +2,6 @@
 zstyle ':completion:*:default' menu select=2
 
 # Completing Grouping
-zstyle ':completion:*:options' description 'yes'
 zstyle ':completion:*:descriptions' format '%F{yellow}Completing %B%d%b%f'
 zstyle ':completion:*' group-name ''
 
