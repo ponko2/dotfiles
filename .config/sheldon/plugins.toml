@@ -101,7 +101,7 @@ function fzf-git-rebase_interactive-widget() {
     zle redisplay
     return 0
   fi
-  BUFFER="git rebase --interactive $sha^"
+  BUFFER="git rebase --interactive $sha\^"
   zle accept-line
   local ret=$?
   zle reset-prompt

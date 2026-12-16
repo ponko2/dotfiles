@@ -18,7 +18,7 @@ ya pkg upgrade
 # Zsh
 sheldon lock --update
 rm -rf "${XDG_CACHE_HOME:-$HOME/.cache}/zsh" && mkdir -p "$_"
-zsh -c 'autoload -Uz compinit; compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"'
+zsh -c 'autoload -Uz compinit; compinit -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION" && zcompile "$_"'
 
 # Neovim
 nvim --headless "+Lazy! update" +qa

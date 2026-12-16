@@ -1,29 +1,11 @@
-# カーソル位置は保持したまま完候補補を順次その場で表示
-setopt always_last_prompt
-
 # ディレクトリ名でcd
 setopt auto_cd
-
-# 補完キー連打で順に補完候補を自動で補完
-setopt auto_menu
-
-# カッコの対応などを自動的に補完
-setopt auto_param_keys
-
-# ディレクトリ名の補完で末尾の / を自動的に付加し、次の補完に備える
-setopt auto_param_slash
 
 #普通のcdでもスタックに入れる
 setopt auto_pushd
 
-# 最後のスラッシュを自動的に削除
-setopt auto_remove_slash
-
 # サスペンド中のプロセスと同じコマンド名を実行した場合はリジュームする
 setopt auto_resume
-
-# !を使ったヒストリ展開を行う
-setopt bang_hist
 
 # no beep
 setopt no_beep
@@ -39,20 +21,8 @@ setopt no_clobber
 # OSX濁点半濁点
 setopt combining_chars
 
-# エイリアスも補完対象に設定
-setopt no_complete_aliases
-
 # 語の途中でもカーソル位置で補完
 setopt complete_in_word
-
-# コマンドのスペル訂正を使用しない
-setopt no_correct
-
-# コマンドの引数訂正を使用しない
-setopt no_correct_all
-
-# =command を command のパス名に展開する
-setopt equals
 
 # 拡張パターンマッチングを使用
 setopt extended_glob
@@ -72,7 +42,7 @@ setopt hist_find_no_dups
 # 同じコマンドが history に存在する場合は古い履歴を削除
 setopt hist_ignore_all_dups
 
-# 余分な空白は詰めて履歴に残す
+# 先頭が空白のコマンドは履歴に残さない
 setopt hist_ignore_space
 
 # 関数定義を履歴に残さない
@@ -93,9 +63,6 @@ setopt ignore_eof
 # コマンドラインでも # 以降をコメントと見なす
 setopt interactive_comments
 
-# 補完対象ファイルの末尾に識別マークをつける
-setopt list_types
-
 # jobsにプロセスIDを表示
 setopt long_list_jobs
 
@@ -108,14 +75,8 @@ setopt mail_warning
 # ファイル名の展開でディレクトリにマッチした場合末尾に / を付加する
 setopt mark_dirs
 
-# 複数のリダイレクトやパイプに対応
-setopt multios
-
 # globを展開できなかったときのエラーを無効化
 setopt no_nomatch
-
-# ジョブの状態をただちに知らせる
-setopt notify
 
 # ファイル名の展開で辞書順ではなく数値的にソート
 setopt numeric_glob_sort
@@ -128,9 +89,6 @@ setopt print_eight_bit
 
 # 戻り値が 0 以外の場合終了コードを表示する
 setopt print_exit_value
-
-# 出力の文字列末尾に改行コードが無い場合でも表示
-setopt no_prompt_cr
 
 # 同じディレクトリを pushd しない
 setopt pushd_ignore_dups
@@ -150,6 +108,6 @@ setopt rm_star_wait
 # 履歴を共有する
 setopt share_history
 
-# URL文字列を自動エスケープ
-autoload -Uz url-quote-magic
-zle -N self-insert url-quote-magic
+# 直前のコマンドから最後の単語を挿入
+autoload -Uz smart-insert-last-word
+zle -N insert-last-word smart-insert-last-word
