@@ -90,9 +90,6 @@ setopt print_eight_bit
 # 戻り値が 0 以外の場合終了コードを表示する
 setopt print_exit_value
 
-# 出力の文字列末尾に改行コードが無い場合でも表示
-setopt no_prompt_cr
-
 # 同じディレクトリを pushd しない
 setopt pushd_ignore_dups
 
