@@ -72,7 +72,7 @@ function M.read(buf)
   vim.bo[buf].undolevels = -1
   vim.api.nvim_buf_set_lines(buf, 0, -1, false, unmetafy(data))
   vim.bo[buf].undolevels = undolevels
-  vim.api.nvim_set_option_value('modified', false, { buf = buf })
+  vim.bo[buf].modified = false
 end
 
 ---@param buf integer
@@ -84,7 +84,7 @@ function M.write(buf, path)
   file:write(data)
   file:close()
   if vim.fn.resolve(path) == vim.fn.resolve(vim.api.nvim_buf_get_name(buf)) then
-    vim.api.nvim_set_option_value('modified', false, { buf = buf })
+    vim.bo[buf].modified = false
   end
 end
 
