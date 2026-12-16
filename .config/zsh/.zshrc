@@ -3,10 +3,6 @@ test -r /etc/zshrc && source "$_"
 
 umask 022
 
-if [[ "$TERM" != 'dumb' ]]; then
-  stty -ixon -ixoff
-fi
-
 # History
 HISTSIZE=10000
 SAVEHIST=10000
