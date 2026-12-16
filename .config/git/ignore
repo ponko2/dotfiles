@@ -62,6 +62,9 @@ Temporary Items
 *.~vsd*
 
 ### mise ###
+.mise.local.toml
+.miserc.local.toml
+mise.*.local.toml
 mise.local.toml
 
 ### Neovim ###

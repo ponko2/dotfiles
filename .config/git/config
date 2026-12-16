@@ -1,9 +1,9 @@
 [user]
 	name = Takahito Nakano
 	email = kano@ponko2.jp
-	signingKey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIM1vRbMLXd3C3xhcfdbRtrazLjbJUJbPrQGIIr5FdSHo
+	signingKey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIM1vRbMLXd3C3xhcfdbRtrazLjbJUJbPrQGIIr5FdSHo
 [core]
-	editor = nvim --clean -c 'set enc=utf-8 cb+=unnamed'
+	editor = nvim --clean -c 'set cb+=unnamed'
 	precomposeUnicode = true
 	quotePath = false
 [branch]
