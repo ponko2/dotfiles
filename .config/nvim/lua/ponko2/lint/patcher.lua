@@ -26,13 +26,15 @@ function M.apply_for_venv(linter)
     if cmd == linter.cmd then
       return linter
     end
+    local cwd = vim.fs.root(cmd, '.venv')
     if vim.fn.executable('uv') == 1 then
       return vim.tbl_extend('force', linter, {
         cmd = 'uv',
         args = vim.list_extend({ 'run', '-m', '--no-sync', linter.cmd }, linter.args or {}),
+        cwd = cwd,
       })
     end
-    return vim.tbl_extend('force', linter, { cmd = cmd })
+    return vim.tbl_extend('force', linter, { cmd = cmd, cwd = cwd })
   end
 end
 
