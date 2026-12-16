@@ -81,10 +81,6 @@ function M.apply_code_action(opts)
       if action.disabled or not action.kind or not matches_requested(action.kind) then
         return
       end
-      if type(action.title) == 'string' and type(action.command) == 'string' then
-        apply(action, client)
-        return
-      end
       if (action.edit and action.command) or not client:supports_method('codeAction/resolve') then
         apply(action, client)
         return
