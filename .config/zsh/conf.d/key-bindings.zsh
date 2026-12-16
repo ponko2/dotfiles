@@ -26,10 +26,6 @@ zle -N insert-last-word smart-insert-last-word
 zstyle :insert-last-word match '*([^[:space:]][[:alpha:]/\\]|[[:alpha:]/\\][^[:space:]])*'
 bindkey '^]' insert-last-word
 
-# undo/redo
-bindkey '^[u' undo
-bindkey '^[r' redo
-
 # ghq
 function fzf-cd_ghq_list-widget() {
   setopt local_options pipefail no_aliases 2>/dev/null
