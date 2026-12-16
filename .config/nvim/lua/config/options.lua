@@ -68,15 +68,6 @@ vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '�
 -- タイトルを表示する
 vim.opt.title = true
 
--- Set statusline.
-vim.opt.statusline = "%{winnr('$') > 1 ? '[' .. winnr() .. '/' .. winnr('$')"
-  .. " .. (winnr('#') ==# winnr() ? '#' : '') .. ']' : ''} "
-  .. "%{(&previewwindow ? '[Preview] ' : '') .. expand('%:t')} "
-  .. "%=%{(winnr('$') ==# 1 || winnr('#') !=# winnr()) ? "
-  .. "'[' .. (&filetype !=# '' ? &filetype .. ',' : '')"
-  .. " .. (&fenc !=# '' ? &fenc : &enc) .. ',' .. &ff .. ']' : ''}"
-  .. "%m%{printf('%' .. (len(line('$')) + 2) .. 'd/%d', line('.'), line('$'))}"
-
 -- 折り返し表示の設定
 vim.opt.linebreak = true
 vim.opt.showbreak = '> '
