@@ -96,7 +96,7 @@ if vim.opt.verbose:get() == 0 then
   vim.opt.spelllang:append('cjk')
 end
 
--- 補完定設
+-- 補完設定
 vim.opt.autocomplete = true
 vim.opt.completeopt:remove('menu')
 vim.opt.completeopt:prepend('menu,menuone')
