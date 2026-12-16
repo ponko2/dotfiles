@@ -69,6 +69,7 @@ command -v mise >/dev/null && eval "$($_ activate zsh)"
 for file in "$ZDOTDIR"/conf.d/*.zsh(N); do
   source "$file"
 done
+unset file
 
 # local
 test -f "$ZDOTDIR/.zshrc.local" && source "$_"
