@@ -4,7 +4,9 @@ import "hk:/Builtins.pkl"
 
 steps {
   ["editorconfig_checker"] = Builtins.editorconfig_checker
-  ["jactionlint"] = Builtins.jactionlint
+  ["jactionlint"] = (Builtins.jactionlint) {
+    check { command { argv = super.argv.add("--strict-exit") } }
+  }
   ["luacheck"] = (Builtins.luacheck) {
     dir = "{{workspace}}"
     workspace_indicator = ".luacheckrc"
