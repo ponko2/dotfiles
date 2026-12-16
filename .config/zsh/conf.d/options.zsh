@@ -42,7 +42,7 @@ setopt hist_find_no_dups
 # 同じコマンドが history に存在する場合は古い履歴を削除
 setopt hist_ignore_all_dups
 
-# 余分な空白は詰めて履歴に残す
+# 先頭が空白のコマンドは履歴に残さない
 setopt hist_ignore_space
 
 # 関数定義を履歴に残さない
