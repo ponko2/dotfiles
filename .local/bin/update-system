@@ -9,7 +9,7 @@ mise -C ~/.dotfiles lock --global --bump
 mise prune --yes
 
 # Homebrew
-brew update --auto-update
+brew update
 brew upgrade --fetch-HEAD
 
 # Yazi
