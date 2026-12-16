@@ -6,9 +6,6 @@ vim.diagnostic.handlers.loclist = {
   ---@param bufnr integer
   ---@param opts { loclist: vim.diagnostic.setloclist.Opts }
   show = function(_, bufnr, _, opts)
-    if vim.bo.buftype ~= '' then
-      return
-    end
     -- Generally don't want it to open on every update
     opts.loclist.open = opts.loclist.open or false
     local winid = vim.fn.win_findbuf(bufnr)[1]
