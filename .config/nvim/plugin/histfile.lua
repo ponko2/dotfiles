@@ -15,8 +15,8 @@ vim.api.nvim_create_autocmd('BufReadCmd', {
 })
 vim.api.nvim_create_autocmd('BufWriteCmd', {
   pattern = pattern,
-  ---@param ev { buf: integer }
+  ---@param ev { buf: integer, match: string }
   callback = function(ev)
-    require('histfile').write(ev.buf)
+    require('histfile').write(ev.buf, ev.match)
   end,
 })

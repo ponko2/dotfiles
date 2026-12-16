@@ -72,13 +72,16 @@ function M.read(buf)
 end
 
 ---@param buf integer
-function M.write(buf)
+---@param path string
+function M.write(buf, path)
   local lines = vim.api.nvim_buf_get_lines(buf, 0, -1, false)
   local data = metafy(table.concat(lines, '\n')) .. '\n'
-  local file = assert(io.open(vim.api.nvim_buf_get_name(buf), 'wb'))
+  local file = assert(io.open(path, 'wb'))
   file:write(data)
   file:close()
-  vim.api.nvim_set_option_value('modified', false, { buf = buf })
+  if vim.fn.resolve(path) == vim.fn.resolve(vim.api.nvim_buf_get_name(buf)) then
+    vim.api.nvim_set_option_value('modified', false, { buf = buf })
+  end
 end
 
 return M
