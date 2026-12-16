@@ -18,6 +18,22 @@ autoload -Uz compinit
 test -d "$XDG_CACHE_HOME/zsh" || mkdir -p "$_"
 compinit -C -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
 
+# Cargo
+export CARGO_HOME="$XDG_DATA_HOME/cargo"
+export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
+test -f "$CARGO_HOME/env" && source "$_"
+
+# Go
+export GOBIN="$XDG_BIN_HOME"
+export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
+export GOPATH="$XDG_DATA_HOME/go"
+
+# Vite+ bin (https://viteplus.dev)
+test -f "$XDG_CONFIG_HOME/vite-plus/env" && source "$_"
+
+# mise
+command -v mise >/dev/null && eval "$($_ activate zsh)"
+
 # Starship
 command -v starship >/dev/null && eval "$($_ init zsh)"
 
@@ -47,22 +63,6 @@ fi
 
 # Sheldon
 command -v sheldon >/dev/null && eval "$($_ source)"
-
-# Cargo
-export CARGO_HOME="$XDG_DATA_HOME/cargo"
-export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
-test -f "$CARGO_HOME/env" && source "$_"
-
-# Go
-export GOBIN="$XDG_BIN_HOME"
-export GOMODCACHE="$XDG_CACHE_HOME/go/mod"
-export GOPATH="$XDG_DATA_HOME/go"
-
-# Vite+ bin (https://viteplus.dev)
-test -f "$XDG_CONFIG_HOME/vite-plus/env" && source "$_"
-
-# mise
-command -v mise >/dev/null && eval "$($_ activate zsh)"
 
 # conf.d
 for file in "$ZDOTDIR"/conf.d/*.zsh(N); do
