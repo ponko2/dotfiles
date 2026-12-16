@@ -2,7 +2,7 @@ return {
   {
     'nvim-treesitter/nvim-treesitter',
     branch = 'main',
-    event = { 'BufReadPost', 'BufNewFile', 'BufWritePre', 'VeryLazy' },
+    lazy = false,
     build = ":lua require('nvim-treesitter').update():wait(300000)",
     config = function()
       -- TODO: use for all languages once nvim-treesitter indent is no longer experimental
