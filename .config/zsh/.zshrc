@@ -7,7 +7,7 @@ umask 022
 HISTSIZE=10000
 SAVEHIST=10000
 HISTORY_IGNORE='(* --help|(bat|cat|cd|chmod|chown|cp|echo|ls|man|mv|rm|which)(| *)|git (add|blame|checkout|cherry-pick|commit|diff|log|rebase|reset|revert|show|status)(| *)|{*)'
-mkdir -p "$XDG_STATE_HOME/zsh"
+test -d "$XDG_STATE_HOME/zsh" || mkdir -p "$_"
 HISTFILE="$XDG_STATE_HOME/zsh/history"
 
 # Use emacs key bindings
@@ -15,7 +15,7 @@ bindkey -e
 
 # compinit
 autoload -Uz compinit
-mkdir -p "$XDG_CACHE_HOME/zsh"
+test -d "$XDG_CACHE_HOME/zsh" || mkdir -p "$_"
 compinit -C -d "$XDG_CACHE_HOME/zsh/zcompdump-$ZSH_VERSION"
 
 # Starship
@@ -40,6 +40,9 @@ fi
 if command -v fzf >/dev/null; then
   source <(fzf --zsh)
   bindkey "^S" fzf-history-widget
+else
+  bindkey "^R" history-incremental-pattern-search-backward
+  bindkey "^S" history-incremental-pattern-search-forward
 fi
 
 # Sheldon
