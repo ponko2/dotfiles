@@ -107,7 +107,3 @@ setopt rm_star_wait
 
 # 履歴を共有する
 setopt share_history
-
-# URL文字列を自動エスケープ
-autoload -Uz url-quote-magic
-zle -N self-insert url-quote-magic
