@@ -77,5 +77,8 @@ jobs:
         run: nvim --headless "+Lazy! restore" +qa
         shell: bash
       - name: Run hk
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          JACTIONLINT_ONLINE: 1
         run: hk check --all --github-annotations
         shell: bash
