@@ -13,7 +13,7 @@ vim.opt.smartcase = true
 
 -- :grep で使われるプログラムの指定
 if vim.fn.executable('rg') == 1 then
-  vim.opt.grepprg = 'rg --vimgrep'
+  vim.opt.grepprg = 'rg --vimgrep --smart-case'
 end
 
 --------------------------------------------------------------------------------
