@@ -35,7 +35,7 @@ test -x /usr/libexec/path_helper && eval "$($_ -s)"
 path=(/opt/homebrew/bin(N-/) /home/linuxbrew/.linuxbrew/bin(N-/) $path)
 
 # Homebrew
-command -v brew >/dev/null && eval "$($_ shellenv)"
+command -v brew >/dev/null && eval "$($_ shellenv zsh)"
 
 # Prefer user-local binaries over other globally installed tools.
 path=("$XDG_BIN_HOME"(N-/) $path)
