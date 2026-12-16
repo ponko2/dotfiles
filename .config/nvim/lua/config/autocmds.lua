@@ -81,7 +81,7 @@ vim.api.nvim_create_autocmd('OptionSet', {
 
 -- Lazy
 vim.api.nvim_create_autocmd('User', {
-  pattern = 'LazyUpdatePre',
+  pattern = { 'LazyUpdatePre', 'LazyRestorePre' },
   callback = function()
     local vimdoc_ja = require('lazy.core.config').plugins['vimdoc-ja']
     if vimdoc_ja then
