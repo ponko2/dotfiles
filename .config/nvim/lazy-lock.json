@@ -31,7 +31,6 @@
   "vim-godoc": { "branch": "master", "commit": "536f3b2a8d1a49af1801cf765f6846886457fe5d" },
   "vim-goimpl": { "branch": "master", "commit": "a18ec88cf5e8c4bd3177206416bc6fbd3c126a45" },
   "vim-goimports": { "branch": "master", "commit": "66e23a2a5f76d8a18eea0258c733f23969a607a3" },
-  "vim-gomod": { "branch": "main", "commit": "d6e736037290f08cf99296cb0407f22456022f48" },
   "vim-gorename": { "branch": "master", "commit": "80cff4a1e7a2a30d5e5ac746c9078e0e6c980c1b" },
   "vim-gorun": { "branch": "master", "commit": "2b4336bec4d4fb333c7164db1c69677af3438d63" },
   "vim-indent-guides": { "branch": "master", "commit": "a1e1390c0136e63e813d051de2003bf0ee18ae30" },
