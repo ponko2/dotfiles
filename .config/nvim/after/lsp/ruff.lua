@@ -17,22 +17,14 @@ return {
     })
   end,
   root_dir = function(bufnr, on_dir)
-    --- Each marker is tried depth-first (all ancestors before next marker),
-    --- matching the behavior of `root_markers` in vim.lsp.start().
-    --- refs: https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/lsp.lua#L760
     local root_markers = {
       '.ruff.toml',
       'ruff.toml',
       fs.file_contains_any({ 'pyproject.toml' }, { 'ruff' }),
     }
-    for _, marker in ipairs(root_markers) do
-      local root = vim.fs.root(bufnr, marker)
-      if root then
-        if vim.fn.executable(resolve_cmd(root)) == 1 then
-          on_dir(root)
-        end
-        return
-      end
+    local root = vim.fs.root(bufnr, root_markers)
+    if root and vim.fn.executable(resolve_cmd(root)) == 1 then
+      on_dir(root)
     end
   end,
 }
