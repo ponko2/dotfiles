@@ -11,6 +11,11 @@ vim.opt.ignorecase = true
 -- 検索パターンが大文字を含んでいたらオプション ignorecase を無効にする
 vim.opt.smartcase = true
 
+-- :grep で使われるプログラムの指定
+if vim.fn.executable('rg') == 1 then
+  vim.opt.grepprg = 'rg --vimgrep'
+end
+
 --------------------------------------------------------------------------------
 -- Edit:
 
