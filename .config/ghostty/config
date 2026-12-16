@@ -13,7 +13,6 @@ window-padding-x = 8
 window-padding-balance = true
 window-inherit-working-directory = false
 tab-inherit-working-directory = false
-split-inherit-working-directory = true
 confirm-close-surface = false
 quit-after-last-window-closed = true
 macos-dock-drop-behavior = new-window
