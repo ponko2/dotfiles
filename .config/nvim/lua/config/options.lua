@@ -26,6 +26,10 @@ vim.opt.shiftround = true
 -- 最終行への <EOL> 追加を無効化
 vim.opt.fixendofline = false
 
+-- Disable modeline.
+vim.opt.modeline = false
+vim.opt.modelines = 0
+
 -- クリップボードレジスタを使う
 if vim.fn.has('unnamedplus') == 1 then
   vim.cmd([[set clipboard& clipboard^=unnamedplus]])
