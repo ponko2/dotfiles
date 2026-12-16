@@ -1,4 +1,6 @@
 return {
+  -- NOTE: .pkl を開くたびに nvim-treesitter の全パーサーの更新が走る
+  -- refs: https://github.com/apple/pkl-neovim/pull/70
   {
     'apple/pkl-neovim',
     lazy = true,
