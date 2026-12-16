@@ -39,6 +39,8 @@ jobs:
           persist-credentials: false
       - name: Set up mise
         uses: jdx/mise-action@v5.6.0
+        with:
+          cache_save: false
       - name: Validate all commits from PR
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
@@ -73,6 +75,8 @@ jobs:
         shell: bash
       - name: Set up mise
         uses: jdx/mise-action@v5.6.0
+        with:
+          install_args: --include-lazy
       - name: Restore Neovim plugins
         run: nvim --headless "+Lazy! restore" +qa
         shell: bash
