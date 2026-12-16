@@ -62,6 +62,21 @@ return {
     priority = 1000,
     keys = {
       {
+        '<C-`>',
+        function()
+          require('snacks').terminal.toggle(nil, {
+            win = {
+              position = 'float',
+              border = 'single',
+              backdrop = false,
+              wo = { winhighlight = 'Normal:Normal,FloatBorder:Normal' },
+            },
+          })
+        end,
+        mode = { 'n', 'i', 't' },
+        desc = 'Toggle terminal',
+      },
+      {
         '<Leader>fb',
         function()
           require('snacks').picker.buffers()
