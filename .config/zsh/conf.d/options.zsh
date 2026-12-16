@@ -107,3 +107,7 @@ setopt rm_star_wait
 
 # 履歴を共有する
 setopt share_history
+
+# 直前のコマンドから最後の単語を挿入
+autoload -Uz smart-insert-last-word
+zle -N insert-last-word smart-insert-last-word

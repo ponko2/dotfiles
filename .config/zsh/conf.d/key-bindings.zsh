@@ -20,12 +20,6 @@ if [[ "$(bindkey '^S')" == *' history-incremental-search-forward' &&
   bindkey '^S' history-incremental-pattern-search-forward
 fi
 
-# 直前のコマンドの最後の単語を挿入
-autoload -Uz smart-insert-last-word
-zle -N insert-last-word smart-insert-last-word
-zstyle :insert-last-word match '*([^[:space:]][[:alpha:]/\\]|[[:alpha:]/\\][^[:space:]])*'
-bindkey '^]' insert-last-word
-
 # ghq
 function fzf-cd_ghq_list-widget() {
   setopt local_options pipefail no_aliases 2>/dev/null
