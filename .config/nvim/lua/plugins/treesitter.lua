@@ -31,13 +31,13 @@ return {
           end
           -- folds, provided by Neovim
           vim.wo[0][0].foldmethod = 'expr'
-          vim.wo[0][0].foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+          vim.wo[0][0].foldexpr = vim.treesitter.foldexpr
           -- indentation, provided by nvim-treesitter
           if
             vim.list_contains(indent_filetypes, ev.match)
             and vim.treesitter.query.get(ev.match, 'indents')
           then
-            vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+            vim.bo.indentexpr = require('nvim-treesitter').indentexpr
           end
         end,
       })
