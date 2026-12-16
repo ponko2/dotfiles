@@ -11,6 +11,11 @@ vim.opt.ignorecase = true
 -- 検索パターンが大文字を含んでいたらオプション ignorecase を無効にする
 vim.opt.smartcase = true
 
+-- :grep で使われるプログラムの指定
+if vim.fn.executable('rg') == 1 then
+  vim.opt.grepprg = 'rg --vimgrep --smart-case'
+end
+
 --------------------------------------------------------------------------------
 -- Edit:
 
@@ -25,6 +30,10 @@ vim.opt.shiftround = true
 
 -- 最終行への <EOL> 追加を無効化
 vim.opt.fixendofline = false
+
+-- Disable modeline.
+vim.opt.modeline = false
+vim.opt.modelines = 0
 
 -- クリップボードレジスタを使う
 if vim.fn.has('unnamedplus') == 1 then
@@ -58,15 +67,6 @@ vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '�
 
 -- タイトルを表示する
 vim.opt.title = true
-
--- Set statusline.
-vim.opt.statusline = "%{winnr('$') > 1 ? '[' .. winnr() .. '/' .. winnr('$')"
-  .. " .. (winnr('#') ==# winnr() ? '#' : '') .. ']' : ''} "
-  .. "%{(&previewwindow ? '[Preview] ' : '') .. expand('%:t')} "
-  .. "%=%{(winnr('$') ==# 1 || winnr('#') !=# winnr()) ? "
-  .. "'[' .. (&filetype !=# '' ? &filetype .. ',' : '')"
-  .. " .. (&fenc !=# '' ? &fenc : &enc) .. ',' .. &ff .. ']' : ''}"
-  .. "%m%{printf('%' .. (len(line('$')) + 2) .. 'd/%d', line('.'), line('$'))}"
 
 -- 折り返し表示の設定
 vim.opt.linebreak = true

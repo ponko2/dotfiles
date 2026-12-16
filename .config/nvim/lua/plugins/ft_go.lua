@@ -1,5 +1,4 @@
 return {
-  'mattn/vim-gomod',
   {
     'mattn/vim-goaddtags',
     ft = 'go',

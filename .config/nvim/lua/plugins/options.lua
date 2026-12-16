@@ -1,11 +1,5 @@
 return {
-  {
-    'ciaranm/securemodelines',
-    config = function()
-      vim.opt.modelines = 0
-      vim.opt.modeline = false
-    end,
-  },
+  'ciaranm/securemodelines',
   {
     'lewis6991/gitsigns.nvim',
     event = { 'BufReadPost', 'BufNewFile', 'BufWritePre' },

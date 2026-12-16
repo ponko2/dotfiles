@@ -1,4 +1,4 @@
-vim.opt_local.keywordprg = ':help'
+vim.opt_local.keywordprg = ':help!'
 
 vim.opt_local.expandtab = false
 

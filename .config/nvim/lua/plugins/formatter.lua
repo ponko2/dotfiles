@@ -40,7 +40,9 @@ return {
       })
     end,
     init = function()
-      vim.o.formatexpr = "v:lua.require'conform'.formatexpr()"
+      vim.o.formatexpr = function()
+        return require('conform').formatexpr()
+      end
     end,
     ---@param opts conform.setupOpts
     opts = function(_, opts)

@@ -19,10 +19,11 @@ end
 ---@type vim.lsp.Config
 return {
   cmd = function(dispatchers, config)
-    return vim.lsp.rpc.start({
-      'vue-language-server',
-      '--stdio',
-      '--tsdk=' .. resolve_tsdk(config.root_dir),
-    }, dispatchers)
+    local cmd = { 'vue-language-server', '--stdio', '--tsdk=' .. resolve_tsdk(config.root_dir) }
+    return vim.lsp.rpc.start(cmd, dispatchers, {
+      cwd = config.cmd_cwd or config.root_dir,
+      env = config.cmd_env,
+      detached = config.detached,
+    })
   end,
 }

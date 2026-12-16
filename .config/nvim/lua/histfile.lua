@@ -61,24 +61,31 @@ local M = {}
 
 ---@param buf integer
 function M.read(buf)
-  local file = assert(io.open(vim.api.nvim_buf_get_name(buf), 'rb'))
+  local name = vim.api.nvim_buf_get_name(buf)
+  if not vim.uv.fs_stat(name) then
+    return
+  end
+  local file = assert(io.open(name, 'rb'))
   local data = file:read('*all')
   file:close()
   local undolevels = vim.bo[buf].undolevels
   vim.bo[buf].undolevels = -1
   vim.api.nvim_buf_set_lines(buf, 0, -1, false, unmetafy(data))
   vim.bo[buf].undolevels = undolevels
-  vim.api.nvim_set_option_value('modified', false, { buf = buf })
+  vim.bo[buf].modified = false
 end
 
 ---@param buf integer
-function M.write(buf)
+---@param path string
+function M.write(buf, path)
   local lines = vim.api.nvim_buf_get_lines(buf, 0, -1, false)
   local data = metafy(table.concat(lines, '\n')) .. '\n'
-  local file = assert(io.open(vim.api.nvim_buf_get_name(buf), 'wb'))
+  local file = assert(io.open(path, 'wb'))
   file:write(data)
   file:close()
-  vim.api.nvim_set_option_value('modified', false, { buf = buf })
+  if vim.fn.resolve(path) == vim.fn.resolve(vim.api.nvim_buf_get_name(buf)) then
+    vim.bo[buf].modified = false
+  end
 end
 
 return M
