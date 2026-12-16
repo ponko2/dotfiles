@@ -63,7 +63,7 @@ for name, cmd in pairs({ Grep = 'grep', GrepAdd = 'grepadd' }) do
   vim.api.nvim_create_user_command(name, function(opts)
     vim.cmd({
       cmd = cmd,
-      args = { vim.fn.shellescape(opts.args) },
+      args = { '-e', vim.fn.shellescape(opts.args) },
       bang = true,
       mods = { silent = true },
       magic = { file = false, bar = false },
