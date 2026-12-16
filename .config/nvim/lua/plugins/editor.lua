@@ -109,7 +109,7 @@ return {
         sources = {
           files = {
             hidden = true,
-            ---@class snacks.picker.matcher.Config
+            ---@type snacks.picker.matcher.Config
             matcher = {
               cwd_bonus = true,
               frecency = true,
@@ -117,7 +117,7 @@ return {
           },
           grep = {
             hidden = true,
-            ---@class snacks.picker.matcher.Config
+            ---@type snacks.picker.matcher.Config
             matcher = {
               cwd_bonus = true,
               frecency = true,
