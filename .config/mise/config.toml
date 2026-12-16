@@ -160,6 +160,7 @@ login_shell = "zsh"
 
 [env]
 EDITOR = "nvim"
+EZA_CONFIG_DIR = "{{ xdg_config_home }}/eza"
 RIPGREP_CONFIG_PATH = "{{ xdg_config_home }}/ripgrep/config"
 
 [settings.github]
