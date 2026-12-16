@@ -9,6 +9,7 @@ return {
     config = function()
       vim.lsp.enable({
         'eslint',
+        'hk',
         'lua_ls',
         'mise',
         'oxfmt',
