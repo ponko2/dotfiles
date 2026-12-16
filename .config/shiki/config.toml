@@ -198,7 +198,7 @@ metadata = "M"
 # - icons: when false, every Nerd Font glyph falls back to plain text —
 #   for a terminal font that isn't Nerd-Fonts-patched. Defaults to true.
 [theme]
-name = "gruvbox-dark"
+name = "auto"
 icons = true
 auto_dark = "gruvbox-dark"
 auto_light = "gruvbox-light"
