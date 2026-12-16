@@ -61,7 +61,11 @@ local M = {}
 
 ---@param buf integer
 function M.read(buf)
-  local file = assert(io.open(vim.api.nvim_buf_get_name(buf), 'rb'))
+  local name = vim.api.nvim_buf_get_name(buf)
+  if not vim.uv.fs_stat(name) then
+    return
+  end
+  local file = assert(io.open(name, 'rb'))
   local data = file:read('*all')
   file:close()
   local undolevels = vim.bo[buf].undolevels
