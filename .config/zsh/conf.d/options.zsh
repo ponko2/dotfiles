@@ -1,29 +1,11 @@
-# カーソル位置は保持したまま完候補補を順次その場で表示
-setopt always_last_prompt
-
 # ディレクトリ名でcd
 setopt auto_cd
-
-# 補完キー連打で順に補完候補を自動で補完
-setopt auto_menu
-
-# カッコの対応などを自動的に補完
-setopt auto_param_keys
-
-# ディレクトリ名の補完で末尾の / を自動的に付加し、次の補完に備える
-setopt auto_param_slash
 
 #普通のcdでもスタックに入れる
 setopt auto_pushd
 
-# 最後のスラッシュを自動的に削除
-setopt auto_remove_slash
-
 # サスペンド中のプロセスと同じコマンド名を実行した場合はリジュームする
 setopt auto_resume
-
-# !を使ったヒストリ展開を行う
-setopt bang_hist
 
 # no beep
 setopt no_beep
@@ -39,20 +21,8 @@ setopt no_clobber
 # OSX濁点半濁点
 setopt combining_chars
 
-# エイリアスも補完対象に設定
-setopt no_complete_aliases
-
 # 語の途中でもカーソル位置で補完
 setopt complete_in_word
-
-# コマンドのスペル訂正を使用しない
-setopt no_correct
-
-# コマンドの引数訂正を使用しない
-setopt no_correct_all
-
-# =command を command のパス名に展開する
-setopt equals
 
 # 拡張パターンマッチングを使用
 setopt extended_glob
@@ -93,9 +63,6 @@ setopt ignore_eof
 # コマンドラインでも # 以降をコメントと見なす
 setopt interactive_comments
 
-# 補完対象ファイルの末尾に識別マークをつける
-setopt list_types
-
 # jobsにプロセスIDを表示
 setopt long_list_jobs
 
@@ -108,14 +75,8 @@ setopt mail_warning
 # ファイル名の展開でディレクトリにマッチした場合末尾に / を付加する
 setopt mark_dirs
 
-# 複数のリダイレクトやパイプに対応
-setopt multios
-
 # globを展開できなかったときのエラーを無効化
 setopt no_nomatch
-
-# ジョブの状態をただちに知らせる
-setopt notify
 
 # ファイル名の展開で辞書順ではなく数値的にソート
 setopt numeric_glob_sort
