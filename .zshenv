@@ -11,6 +11,7 @@ export ZDOTDIR=$XDG_CONFIG_HOME/zsh
 
 export PATH
 export MANPATH
+export FPATH
 
 # -U: keep only the first occurrence of each duplicated value
 # ref. https://zsh.sourceforge.io/Doc/Release/Shell-Builtin-Commands.html#index-typeset
@@ -20,6 +21,10 @@ typeset -U PATH path MANPATH manpath FPATH fpath
 # ref. https://zsh.sourceforge.io/Doc/Release/Files.html
 # ref. https://zsh.sourceforge.io/Doc/Release/Options.html#index-GLOBALRCS
 setopt no_global_rcs
+
+# per-user site-functions, which zsh does not search by default.
+# ref. https://github.com/zsh-users/zsh/blob/master/INSTALL
+fpath+=("$XDG_DATA_HOME/zsh/site-functions"(N-/))
 
 # path_helper reorders PATH each time it runs, so child shells skip the rest of this block.
 if [ -n "${__HOME_ZSHENV_SOURCED-}" ]; then return; fi
