@@ -21,17 +21,12 @@ return {
         group = vim.api.nvim_create_augroup('my.linter', {}),
         ---@param ev { buf: integer }
         callback = function(ev)
-          lint.try_lint(vim.tbl_filter(function(name) ---@param name string
-            local linter = lint.linters[name]
-            if not linter then
-              return false
-            end
-            if type(linter) == 'function' then
-              linter = linter()
-            end
-            local cmd = type(linter.cmd) == 'function' and linter.cmd() or linter.cmd
-            return vim.fn.executable(cmd) == 1
-          end, lint.linters_by_ft[vim.bo[ev.buf].filetype] or {}))
+          lint.try_lint(lint.linters_by_ft[vim.bo[ev.buf].filetype] or {}, {
+            filter = function(linter) ---@param linter lint.Linter
+              local cmd = type(linter.cmd) == 'function' and linter.cmd() or linter.cmd
+              return vim.fn.executable(cmd) == 1
+            end,
+          })
         end,
       })
     end,
