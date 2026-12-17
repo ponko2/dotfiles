@@ -12,6 +12,7 @@ steps {
     workspace_indicator = ".luacheckrc"
   }
   ["luals"] {
+    profiles = List("slow")
     types = List("lua")
     dir = "{{workspace}}"
     workspace_indicator = ".luarc.json"
