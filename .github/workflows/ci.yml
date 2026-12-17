@@ -84,5 +84,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           JACTIONLINT_ONLINE: 1
-        run: hk check --all --github-annotations
+        run: hk check --all --github-annotations --slow
         shell: bash
