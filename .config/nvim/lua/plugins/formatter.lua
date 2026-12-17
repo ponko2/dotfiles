@@ -34,6 +34,10 @@ return {
           end
           conform.format({
             bufnr = ev.buf,
+            -- NOTE: hk は保存済みのファイルしか整形できないため除外する
+            filter = function(client) ---@param client vim.lsp.Client
+              return client.name ~= 'hk'
+            end,
             timeout_ms = 3000,
           })
         end,
@@ -41,7 +45,12 @@ return {
     end,
     init = function()
       vim.o.formatexpr = function()
-        return require('conform').formatexpr()
+        return require('conform').formatexpr({
+          -- NOTE: hk は保存済みのファイルしか整形できないため除外する
+          filter = function(client) ---@param client vim.lsp.Client
+            return client.name ~= 'hk'
+          end,
+        })
       end
     end,
     ---@param opts conform.setupOpts
