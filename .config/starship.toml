@@ -292,6 +292,7 @@ symbol = "pulumi "
 symbol = "purs "
 
 [python]
+python_binary = ["python3"]
 symbol = "py "
 
 [quarto]
