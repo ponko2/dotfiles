@@ -3,9 +3,7 @@ amends "hk:/Config.pkl"
 import "hk:/Builtins.pkl"
 
 steps {
-  ["arbitre"] = (Builtins.arbitre) {
-    check { command { argv = super.argv.add("--strict-exit") } }
-  }
+  ["arbitre"] = Builtins.arbitre
   ["editorconfig_checker"] = Builtins.editorconfig_checker
   ["luacheck"] = (Builtins.luacheck) {
     dir = "{{workspace}}"

@@ -1,0 +1,6 @@
+profile: pedantic
+required-checks:
+  - branches: [main]
+    events: [merge_group, pull_request]
+    name: "Required Checks: CI"
+strict-exit: true
