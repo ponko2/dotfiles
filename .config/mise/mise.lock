@@ -779,7 +779,7 @@ repository = "github.com/yioneko/vtsls"
 
 [[tools."npm:@vue/language-server"]]
 version = "3.4.3"
-aube = { path = "locks/npm-vue-language-server/3.4.3", digest = "sha256:bfb6754abfb1aa196f39b92425aca28ddaa623e7677431a61ed47f448698ebf3" }
+aube = { path = "locks/npm-vue-language-server/3.4.3", digest = "sha256:cde7f6ae4e08034e600320d96e55154e0bbedd39cc7c0a5f7ae010e7a672346c" }
 backend = "npm:@vue/language-server"
 specifiers = ["latest"]
 
