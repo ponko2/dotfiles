@@ -126,6 +126,7 @@ pkl-lsp = "latest"
 "brew-cask:karabiner-elements" = "latest"
 "brew-cask:monitorcontrol" = "latest"
 "brew-cask:omniwm" = "latest"
+"brew-cask:realforce" = "latest"
 "brew-cask:rex-app" = "latest"
 "brew-cask:zed" = "latest"
 # Fonts
