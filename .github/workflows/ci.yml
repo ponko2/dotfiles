@@ -82,7 +82,7 @@ jobs:
         shell: bash
       - name: Run hk
         env:
+          ARBITRE_ONLINE: 1
           GITHUB_TOKEN: ${{ github.token }}
-          JACTIONLINT_ONLINE: 1
         run: hk check --all --github-annotations --slow
         shell: bash
