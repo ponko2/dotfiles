@@ -38,7 +38,7 @@ jobs:
           filter: blob:none
           persist-credentials: false
       - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.2
         with:
           cache_save: false
       - name: Validate all commits from PR
@@ -74,7 +74,7 @@ jobs:
           sudo apt-get install -y libreadline-dev
         shell: bash
       - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.2
         with:
           install_args: --include-lazy
       - name: Restore Neovim plugins
