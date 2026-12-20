@@ -201,14 +201,17 @@ local settings: OmniWMSettings = {
         showSecureInputExplanation = true,
         slideWorkspaceSwitches = false,
         systemHyperTrigger = "None",
+        tileSettingsWindow = false,
         updateChecksEnabled = true,
         workspaceAutoBackAndForth = false,
+        workspaceSlideDirection = "swipe",
         workspaceSwitchWrapAround = true,
     },
     gestures = {
         dwindleGroupDragAcrossDisplays = "group",
         fingerCount = 3,
         invertDirection = true,
+        mouseMoveModifier = "off",
         mouseResizeModifier = "off",
         mouseWheelSensitivity = 1,
         overviewGestureEnabled = false,
@@ -930,6 +933,18 @@ local settings: OmniWMSettings = {
         },
         {
             binding = "Unassigned",
+            id = "setCenterFocusedColumn.never",
+        },
+        {
+            binding = "Unassigned",
+            id = "setCenterFocusedColumn.always",
+        },
+        {
+            binding = "Unassigned",
+            id = "setCenterFocusedColumn.onOverflow",
+        },
+        {
+            binding = "Unassigned",
             id = "resizeGrow.horizontal",
         },
         {
@@ -1339,6 +1354,7 @@ local settings: OmniWMSettings = {
         mode = "macOS",
     },
     scratchpads = {
+        autoHide = false,
         labels = {},
     },
     shellPermissions = {
@@ -1352,9 +1368,12 @@ local settings: OmniWMSettings = {
     },
     statusBar = {
         enabled = true,
+        pillStyle = false,
+        showAllMonitors = false,
         showAppNames = false,
         showIcon = true,
         showLayout = false,
+        showStateBadges = true,
         showWorkspaceName = false,
         useWorkspaceId = false,
     },
