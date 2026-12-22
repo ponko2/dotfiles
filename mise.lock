@@ -41,48 +41,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-windows.zip"
 url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219348"
 
-[[tools."aqua:owenlamont/ryl"]]
-version = "0.30.1"
-backend = "aqua:owenlamont/ryl"
-specifiers = ["latest"]
-unsupported_platforms = ["macos-x64"]
-
-[tools."aqua:owenlamont/ryl"."platforms.linux-arm64"]
-checksum = "sha256:00411a1b11f04e26a6e2e4c8bfbd241a56f1ed414d08d548f72f19d7ab35accc"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045842"
-provenance = "github-attestations"
-
-[tools."aqua:owenlamont/ryl"."platforms.linux-arm64-musl"]
-checksum = "sha256:6482b5e0cd60c7d43ed809b9f2d1534f27fbae7bd569f23024d4937de9fddd08"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045836"
-provenance = "github-attestations"
-
-[tools."aqua:owenlamont/ryl"."platforms.linux-x64"]
-checksum = "sha256:3dc46787e1b1374d7429541c198b61445ae40d5e1e730f86a07672ede28d6bce"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045931"
-provenance = "github-attestations"
-
-[tools."aqua:owenlamont/ryl"."platforms.linux-x64-musl"]
-checksum = "sha256:039f6a6ef6c88bbf70d09f90cc23307861d1c8ac6b55ac3ec0ad75bc878f7868"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045955"
-provenance = "github-attestations"
-
-[tools."aqua:owenlamont/ryl"."platforms.macos-arm64"]
-checksum = "sha256:4967162fa22171ca1218f36f30e80524574229002678b6e61654cb9a9835542e"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045837"
-provenance = "github-attestations"
-
-[tools."aqua:owenlamont/ryl"."platforms.windows-x64"]
-checksum = "sha256:03798d44459c51fc12b0581394aea41753b9ec43dcfef0fd2b82bb65fe373d41"
-url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045926"
-provenance = "github-attestations"
-
 [[tools.arbitre]]
 version = "3.1.0"
 backend = "packslip:github.com/jdx/arbitre"
@@ -168,6 +126,48 @@ provenance = "github-attestations"
 checksum = "sha256:cbc1a782f7061f06cf58e8667c0b8e6c3e8f502760567e5b4d4198398478f5a3"
 url = "https://github.com/editorconfig-checker/editorconfig-checker/releases/download/v4.1.0/editorconfig-checker-windows-amd64.zip"
 url_api = "https://api.github.com/repos/editorconfig-checker/editorconfig-checker/releases/assets/900772084"
+provenance = "github-attestations"
+
+[[tools."github:owenlamont/ryl"]]
+version = "0.30.1"
+backend = "github:owenlamont/ryl"
+specifiers = ["latest"]
+unsupported_platforms = ["macos-x64"]
+
+[tools."github:owenlamont/ryl"."platforms.linux-arm64"]
+checksum = "sha256:00411a1b11f04e26a6e2e4c8bfbd241a56f1ed414d08d548f72f19d7ab35accc"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045842"
+provenance = "github-attestations"
+
+[tools."github:owenlamont/ryl"."platforms.linux-arm64-musl"]
+checksum = "sha256:6482b5e0cd60c7d43ed809b9f2d1534f27fbae7bd569f23024d4937de9fddd08"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045836"
+provenance = "github-attestations"
+
+[tools."github:owenlamont/ryl"."platforms.linux-x64"]
+checksum = "sha256:3dc46787e1b1374d7429541c198b61445ae40d5e1e730f86a07672ede28d6bce"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045931"
+provenance = "github-attestations"
+
+[tools."github:owenlamont/ryl"."platforms.linux-x64-musl"]
+checksum = "sha256:039f6a6ef6c88bbf70d09f90cc23307861d1c8ac6b55ac3ec0ad75bc878f7868"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045955"
+provenance = "github-attestations"
+
+[tools."github:owenlamont/ryl"."platforms.macos-arm64"]
+checksum = "sha256:4967162fa22171ca1218f36f30e80524574229002678b6e61654cb9a9835542e"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045837"
+provenance = "github-attestations"
+
+[tools."github:owenlamont/ryl"."platforms.windows-x64"]
+checksum = "sha256:03798d44459c51fc12b0581394aea41753b9ec43dcfef0fd2b82bb65fe373d41"
+url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045926"
 provenance = "github-attestations"
 
 [[tools.hk]]

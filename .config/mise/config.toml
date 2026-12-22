@@ -197,9 +197,9 @@ interactive = true
 run = '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
 
 [tools]
-"aqua:owenlamont/ryl" = "latest"
 "github:F1bonacc1/process-compose" = "latest"
 "github:agavra/tuicr" = "latest"
+"github:owenlamont/ryl" = "latest"
 "github:sazardev/shiki" = "latest"
 "npm:@vtsls/language-server" = "latest"
 "npm:@vue/language-server" = "latest"

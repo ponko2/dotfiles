@@ -6,7 +6,7 @@ luarocks = "https://github.com/ponko2/mise-luarocks"
 
 [tools]
 "aqua:Kampfkarren/selene" = "latest"
-"aqua:owenlamont/ryl" = "latest"
+"github:owenlamont/ryl" = "latest"
 "npm:@commitlint/cli" = "latest"
 arbitre = "latest"
 editorconfig-checker = "latest"
