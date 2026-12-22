@@ -6,7 +6,6 @@ set -euo pipefail
 mise -C ~/.dotfiles bootstrap --yes --skip repos --update --upgrade --self-update
 mise -C ~/.dotfiles lock
 mise -C ~/.dotfiles lock --global --bump
-mise prune --yes
 mise completion zsh --install >/dev/null
 
 # Homebrew
