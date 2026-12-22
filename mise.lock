@@ -25,6 +25,7 @@ url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/81421
 
 [tools."aqua:Kampfkarren/selene"."platforms.macos-arm64"]
 checksum = "sha256:f320eede54718c3c64239c435aedbecf26bd76fc9841cd5fd5b77622057ac37d"
+checksum_source = "mise-versions"
 url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-macos.zip"
 url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219491"
 
@@ -331,7 +332,7 @@ url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip
 
 [[tools."npm:@commitlint/cli"]]
 version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:2630f5f8705cc02b72fb14d693f2e504feebbced52c3fac6dad8d89cb6c3968e" }
+aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:762718747a20ed31b5a9bda723fe31d8c0bd26c3f0f202c1c799adb8d2641ed4" }
 backend = "npm:@commitlint/cli"
 specifiers = ["latest"]
 
@@ -375,6 +376,7 @@ url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/8255
 
 [tools.shellcheck."platforms.macos-arm64"]
 checksum = "sha256:4ea9ce683eb2a3350fb87940161b0c2c15e5d98dff3f410860401c9c9664c11a"
+checksum_source = "mise-versions"
 url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz"
 url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569010"
 
@@ -421,6 +423,7 @@ url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762022"
 
 [tools.shfmt."platforms.macos-arm64"]
 checksum = "sha256:f47c095e05b61181986ae2043ff5025b6b7232ac194a75f519ab3f8e364653a9"
+checksum_source = "mise-versions"
 url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_arm64"
 url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762072"
 
@@ -467,6 +470,7 @@ url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/875
 
 [tools.stylua."platforms.macos-arm64"]
 checksum = "sha256:34490cc709eecb943296cd4604580a723d875d456a61cf7403875bfd49e486dc"
+checksum_source = "mise-versions"
 url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-macos-aarch64.zip"
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/875066832"
 

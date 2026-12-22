@@ -33,6 +33,7 @@ url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543605"
 
 [tools.7zip."platforms.macos-arm64"]
 checksum = "sha256:b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd"
+checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543872"
 
@@ -121,6 +122,7 @@ url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803660760"
 
 [tools.bat."platforms.macos-arm64"]
 checksum = "sha256:3bd50d70e1a2c52c57b4ffaaee3113595ec970604bf1b4e2e0992e3e1752c23b"
+checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803663887"
 
@@ -158,11 +160,11 @@ checksum = "sha256:35c70c5c43c29108075e58b893234c67ef585f0b53a7eaf8e9e7d4eec9f33
 url = "https://github.com/eza-community/eza/releases/download/v0.23.5/eza_x86_64-unknown-linux-gnu.tar.gz"
 
 [tools.eza."platforms.macos-arm64"]
-checksum = "sha256:c351f9506f6e30a8efb61701afc2313986004b8813c466c0f8b947db1ae891e9"
+checksum = "sha256:15860aa0daa8f7271ca418a545f0d9f00aed234ec2568cd1e925b46eabdc126d"
 url = "https://github.com/cargo-bins/cargo-quickinstall/releases/download/eza-0.23.5/eza-0.23.5-aarch64-apple-darwin.tar.gz"
 
 [tools.eza."platforms.macos-x64"]
-checksum = "sha256:61f9ee9ffb8d491be1edece6af496675f92f024dd9ce6cd25dfc5038eb342668"
+checksum = "sha256:ffa7c98a3b45b27de5573e4ba33d00a0b6c53f18ee6ec9bca05b1ba2b06bc748"
 url = "https://github.com/cargo-bins/cargo-quickinstall/releases/download/eza-0.23.5/eza-0.23.5-x86_64-apple-darwin.tar.gz"
 
 [tools.eza."platforms.windows-x64"]
@@ -247,6 +249,7 @@ url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
 
 [tools.fzf."platforms.macos-arm64"]
 checksum = "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
+checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721172"
 
@@ -387,6 +390,7 @@ url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/66638843
 
 [tools.git-lfs."platforms.macos-arm64"]
 checksum = "sha256:0ba10e897e0496412cd86eacaed4ed554c97ddc29bc5c709d28faa5eaaa2222c"
+checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-arm64-v3.8.1.zip"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388058"
 
@@ -403,50 +407,51 @@ url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-windo
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666389255"
 
 [[tools."github:F1bonacc1/process-compose"]]
-version = "1.124.0"
+version = "1.130.0"
 backend = "github:F1bonacc1/process-compose"
 specifiers = ["latest"]
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-arm64"]
-checksum = "sha256:98e02400a05d1da74a6506a4ffb2682b1205b18f02ecfbfdea1005f9389fc52d"
+checksum = "sha256:dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc271ee"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841807"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019731"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-arm64-musl"]
-checksum = "sha256:98e02400a05d1da74a6506a4ffb2682b1205b18f02ecfbfdea1005f9389fc52d"
+checksum = "sha256:dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc271ee"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841807"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019731"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-x64"]
-checksum = "sha256:487ce011d5324b4578d3ec1860aaa1dd3a95bd4b2b433e03791f73a23d215fd3"
+checksum = "sha256:b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841813"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019729"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-x64-musl"]
-checksum = "sha256:487ce011d5324b4578d3ec1860aaa1dd3a95bd4b2b433e03791f73a23d215fd3"
+checksum = "sha256:b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841813"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019729"
 
 [tools."github:F1bonacc1/process-compose"."platforms.macos-arm64"]
-checksum = "sha256:818e29bdb75ec5c5e1fa9af64773964f513c8d0fe995c2e48328b4eaa1ea4789"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841803"
+checksum = "sha256:a25a32ef5736efe34ed6f18829b63479782654e9dadc9a11fe1fa11e7d4a2b29"
+checksum_source = "mise-versions"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019728"
 
 [tools."github:F1bonacc1/process-compose"."platforms.macos-x64"]
-checksum = "sha256:45d5234095de27b23445041a56cce5e5f3a80d6b303fccbceba94db0cd13563d"
+checksum = "sha256:da659f04011cf4a03556f487114328d9ab8d46e2a5f61a2f158d1fed968e9191"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841797"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019727"
 
 [tools."github:F1bonacc1/process-compose"."platforms.windows-x64"]
-checksum = "sha256:a77d51dcb34e3e8d2b88af372ada7ca8a62cb87f0c6af0f78834c0fd6c95e2a7"
+checksum = "sha256:295ff33e891c010c7236e45939df8a53e3acda6f46017a9e1f44ac6ccbebe34e"
 checksum_source = "mise-versions"
-url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip"
-url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841804"
+url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_amd64.zip"
+url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019732"
 
 [[tools."github:agavra/tuicr"]]
 version = "0.31.0"
@@ -518,6 +523,7 @@ url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887296
 
 [tools."github:sazardev/shiki"."platforms.macos-arm64"]
 checksum = "sha256:2ff4f3296c43d1832e7076ac6d251edc51e825a28ab3dcc2720caa3ecc204f33"
+checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887297"
 
@@ -778,8 +784,8 @@ specifiers = ["latest"]
 repository = "github.com/yioneko/vtsls"
 
 [[tools."npm:@vue/language-server"]]
-version = "3.4.3"
-aube = { path = "locks/npm-vue-language-server/3.4.3", digest = "sha256:cde7f6ae4e08034e600320d96e55154e0bbedd39cc7c0a5f7ae010e7a672346c" }
+version = "3.4.4"
+aube = { path = "locks/npm-vue-language-server/3.4.4", digest = "sha256:8eaa5f8caa19bf47be3af1712409ba5c9dd4c54d23c6c00e9747c7c0fd41ba16" }
 backend = "npm:@vue/language-server"
 specifiers = ["latest"]
 
@@ -788,7 +794,7 @@ repository = "github.com/vuejs/language-tools"
 
 [[tools."npm:@zed-industries/vscode-langservers-extracted"]]
 version = "4.10.8"
-aube = { path = "locks/npm-zed-industries-vscode-langservers-extracted/4.10.8", digest = "sha256:41e146ada8c9e13cde32e4d7fccac9113fa6a87508bcb7c3f5fc285d0972d6dd" }
+aube = { path = "locks/npm-zed-industries-vscode-langservers-extracted/4.10.8", digest = "sha256:d72944b0dbb98e1d2ac002250be4e4e79e3b41129dbc38440e864cbdd898a834" }
 backend = "npm:@zed-industries/vscode-langservers-extracted"
 specifiers = ["latest"]
 
@@ -824,6 +830,7 @@ url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409251"
 
 [tools.pkl."platforms.macos-arm64"]
 checksum = "sha256:7f9856933d5008707f784f799c9cb06cd2b7c9f154b53354b1b8a43a28dcf636"
+checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-macos-aarch64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409399"
 
@@ -928,50 +935,51 @@ checksum = "sha256:0d8f693bb4027378d2c92c285c0bb405f9825623bfbf2caad0d52acabbd49
 url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-x64.7z"
 
 [[tools.rust-analyzer]]
-version = "2026-12-14"
+version = "2026-12-21"
 backend = "aqua:rust-lang/rust-analyzer"
 specifiers = ["latest"]
 
 [tools.rust-analyzer."platforms.linux-arm64"]
-checksum = "sha256:f09f3e77c07f928b9dc8d56589fb33104f8fe0a4c2a7ea8cf3984d33f3f34058"
+checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab257d"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-aarch64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878782319"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
 
 [tools.rust-analyzer."platforms.linux-arm64-musl"]
-checksum = "sha256:f09f3e77c07f928b9dc8d56589fb33104f8fe0a4c2a7ea8cf3984d33f3f34058"
+checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab257d"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-aarch64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878782319"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
 
 [tools.rust-analyzer."platforms.linux-x64"]
-checksum = "sha256:44c2436c03cc11c5d937bcb6724f7af28ee82912bc8dfd40d93d552b4f683584"
+checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-x86_64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878784833"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
 
 [tools.rust-analyzer."platforms.linux-x64-musl"]
-checksum = "sha256:44c2436c03cc11c5d937bcb6724f7af28ee82912bc8dfd40d93d552b4f683584"
+checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-x86_64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878784833"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
 
 [tools.rust-analyzer."platforms.macos-arm64"]
-checksum = "sha256:ee92f8dc78d46b0e8929d18da8184f40f6e839c009a7bc1b64a3d4ad00ee9e4f"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-aarch64-apple-darwin.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878782076"
+checksum = "sha256:eb71f5344cb3ab3c91ebd392390388d829c82fe2629a421871cc7247534aad7d"
+checksum_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-apple-darwin.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578636"
 
 [tools.rust-analyzer."platforms.macos-x64"]
-checksum = "sha256:558f50537c3852ca9f911c08fbc9252def05aedfa45f9c0ad641e93b4eab04db"
+checksum = "sha256:fab6a5fbfcfd6acfd5367de920f25b2cc48a2be6fb20eb3e6a15afdd1db04bd1"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-x86_64-apple-darwin.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878784559"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-apple-darwin.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580360"
 
 [tools.rust-analyzer."platforms.windows-x64"]
-checksum = "sha256:257bd90f70144fd737bd05bce8a465e4935b1dbf9765bfbc451147de65f6e7e5"
+checksum = "sha256:7017954a289487bf62a7d72a95f122ad70278a24bbbb8914b30492bb73ab7138"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-14/rust-analyzer-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/878784683"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580481"
 
 [[tools.sheldon]]
 version = "0.8.6"
@@ -1005,54 +1013,56 @@ url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/81
 
 [tools.sheldon."platforms.macos-arm64"]
 checksum = "sha256:81ea2bbbebcd97418a88a1420512d145730888709c3672262a7db940ee3738f3"
+checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816182264"
 
 [[tools.starship]]
-version = "1.28.0"
+version = "1.28.1"
 backend = "aqua:starship/starship"
 specifiers = ["latest"]
 
 [tools.starship."platforms.linux-arm64"]
-checksum = "sha256:d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499"
+checksum = "sha256:d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245104"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013650"
 
 [tools.starship."platforms.linux-arm64-musl"]
-checksum = "sha256:d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499"
+checksum = "sha256:d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245104"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013650"
 
 [tools.starship."platforms.linux-x64"]
-checksum = "sha256:354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136"
+checksum = "sha256:8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245351"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013920"
 
 [tools.starship."platforms.linux-x64-musl"]
-checksum = "sha256:fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04"
+checksum = "sha256:e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245358"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013954"
 
 [tools.starship."platforms.macos-arm64"]
-checksum = "sha256:216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245030"
+checksum = "sha256:96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5"
+checksum_source = "mise-versions"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013563"
 
 [tools.starship."platforms.macos-x64"]
-checksum = "sha256:bd4eca9c15938f848002e8c87b33d5a6eb15d4126e20049482bbd1186623a55c"
+checksum = "sha256:d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245254"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013799"
 
 [tools.starship."platforms.windows-x64"]
-checksum = "sha256:072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227"
+checksum = "sha256:902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601"
 checksum_source = "mise-versions"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/starship/starship/releases/assets/841245308"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013854"
 
 [[tools.tree-sitter]]
 version = "0.27.3"
@@ -1179,6 +1189,7 @@ url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261404"
 
 [tools.yazi."platforms.macos-arm64"]
 checksum = "sha256:3921182a21cceb0a505e5dac578e1487d48104caa5f114e9f8adf40b5a7289a9"
+checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-apple-darwin.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261410"
 
@@ -1225,6 +1236,7 @@ url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/82664
 
 [tools.zoxide."platforms.macos-arm64"]
 checksum = "sha256:9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8"
+checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826643712"
 
