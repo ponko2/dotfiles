@@ -1244,7 +1244,7 @@ local settings: OmniWMSettings = {
             id = "toggleWorkspaceLayout",
         },
         {
-            binding = "Option+Shift+O",
+            binding = "Option+O",
             id = "toggleOverview",
         },
         {
