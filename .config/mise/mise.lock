@@ -12,42 +12,55 @@ checksum = "sha256:edcc408aacce77da5223728f2eceb5e9f6dc713b8a9df934ad21e2a7f7560
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543482"
+tree = "v1-sha256:bb8876fd64b501643598d4456379179563aa3bad9893f5ef680e61fd565eae27;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.linux-arm64-musl"]
 checksum = "sha256:edcc408aacce77da5223728f2eceb5e9f6dc713b8a9df934ad21e2a7f7560627"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543482"
+tree = "v1-sha256:bb8876fd64b501643598d4456379179563aa3bad9893f5ef680e61fd565eae27;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.linux-x64"]
 checksum = "sha256:2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543605"
+tree = "v1-sha256:076b1d1b8bb7d9a4994ff681291adfe1926785ac4892006338d95ac55f83cbbf;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.linux-x64-musl"]
 checksum = "sha256:2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543605"
+tree = "v1-sha256:076b1d1b8bb7d9a4994ff681291adfe1926785ac4892006338d95ac55f83cbbf;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.macos-arm64"]
 checksum = "sha256:b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543872"
+tree = "v1-sha256:b3de273de54e91074e2f1920832769fd757043afaa8868a9c74cce91d5711bd3;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.macos-x64"]
 checksum = "sha256:b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543872"
+tree = "v1-sha256:b3de273de54e91074e2f1920832769fd757043afaa8868a9c74cce91d5711bd3;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.7zip."platforms.windows-x64"]
 checksum = "sha256:396c180f12d2247c24b0b1fcd482c6fc2a2700f61211ffede1061dd971f5e104"
 checksum_source = "mise-versions"
 url = "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-extra.7z"
 url_api = "https://api.github.com/repos/ip7z/7zip/releases/assets/720543114"
+tree = "windows-v1-sha256:8e467d1ff216cb16ecfc713494735e215a0b41805521ad0dccc7259e3d9b0c7a;options=9149f511ffcc0ee5"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -59,42 +72,56 @@ checksum = "sha256:42227d776ba1ee48f7f66d666264e36fbfcb826104bea565b740a62407276
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803661087"
+tree = "v1-sha256:31c401aeb837b672974c479c23ba2bb1f17168de95aa103bdcc3799ff92f39df"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.linux-arm64-musl"]
 checksum = "sha256:4a071fc6bcf3cd6eca70981b172cf0f0e25ba8caa286daddaf4303576172f9bd"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803660755"
+tree = "v1-sha256:b5f2c1f0bef98ee853d4e88f606dec68c82aee78da4193ce4f0a29edeb5ffac7"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.linux-x64"]
 checksum = "sha256:0ac86f417ef02d5dc07ac641c84ee979d3781a6482656fa957b3803737955223"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803662118"
+tree = "v1-sha256:2c635dc074b5b56c8515a29223a4570e4d152f36ae9b23aea2ddf9bd26490bad"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.linux-x64-musl"]
 checksum = "sha256:350b244087c555d316f82c3c2ee45e3273b4dac2530890be892452eb8aa3d22c"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803660760"
+tree = "v1-sha256:b7903b3bcf665a3398c9c9253563ea944bc4c75b082006da3117f5f695ea8788"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.macos-arm64"]
 checksum = "sha256:3bd50d70e1a2c52c57b4ffaaee3113595ec970604bf1b4e2e0992e3e1752c23b"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803663887"
+tree = "v1-sha256:4bdc736426cce90c29abccba775499033478114aac5bd9301c786e31a09c42dd"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.macos-x64"]
 checksum = "sha256:29029a4aaecef1ec873aa319047bf70803026bd3eaff664011fff650f73355f9"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803676239"
+tree = "v1-sha256:95ffe48cf155c172a067d7077e04795e49d2878c684a09fbf124a40375b1f2c0"
+tree_source = "mise-versions"
 
 [tools.bat."platforms.windows-x64"]
 checksum = "sha256:3c0b0a9765bd4679de82a1f2772c522025eea5a1de5f7b97c6fa119c25721b1b"
 checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sharkdp/bat/releases/assets/803668054"
+tree = "windows-v1-sha256:b6625c923c6d7af6d78010d594dcb9b57dc8309298df810d365a2374fb60804a"
+tree_source = "mise-versions"
 
 [[tools.eza]]
 version = "0.23.5"
@@ -139,42 +166,54 @@ checksum = "sha256:4b144f38bd7352cd4c95020b58e8e575476e60edcdf1dc5e0733e3d01efba
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719978299"
 provenance = "github-attestations"
+tree = "v1-sha256:32c1779b5cd553ec6cc2461c27d4f28acd6849c48bd1f7a5adcb47be21d3528a"
+tree_source = "mise-versions"
 
 [tools.fd."platforms.linux-arm64-musl"]
 checksum = "sha256:63ea52cb31586e6d98efa2f06d73d542f16c7d0c4af0f07b579aaf9714cf907a"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719977268"
 provenance = "github-attestations"
+tree = "v1-sha256:9f74dd82d149d1555caf50082f46280852d5a904a7d0f757ca4690ca9c52949c"
+tree_source = "mise-versions"
 
 [tools.fd."platforms.linux-x64"]
 checksum = "sha256:985e24041e9ef6e9a38e9e088743405dde23d7220aa96740f091862167d9ff28"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719976301"
 provenance = "github-attestations"
+tree = "v1-sha256:2526dc9b678164176ef0667af7e93666769c61823cfa8f1440501494fa9b6a72"
+tree_source = "mise-versions"
 
 [tools.fd."platforms.linux-x64-musl"]
 checksum = "sha256:7e2d07fa2b8807642aaec67b7e2972a9fbe4db26fcb340a7372392db42b26694"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719976098"
 provenance = "github-attestations"
+tree = "v1-sha256:e9f740e58b8b4df0a45e71c8deaf8bd04b41f9a1c70bee9871afeb14fb4783bb"
 
 [tools.fd."platforms.macos-arm64"]
 checksum = "sha256:81bf98a16d3d7230e4a9123fcede243d71ea31a577113476ed43f1cdf4773162"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719971048"
 provenance = "github-attestations"
+tree = "v1-sha256:815ca56770ffa9559972d269a7e8fd8e3a67b0b86838fcfaf29af0f6520b1a31"
+tree_source = "mise-versions"
 
 [tools.fd."platforms.macos-x64"]
 checksum = "sha256:0f02e6000a8c896cd254cf4dccc7da1e604e77a32c6783609eed5e4cb07785e3"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719975101"
 provenance = "github-attestations"
+tree = "v1-sha256:9235957d1faa77387c918718c3b2b7f6106d2bf9992039e42b0398d937ab9d74"
 
 [tools.fd."platforms.windows-x64"]
 checksum = "sha256:7edac75ef96b7e9a01ebb251a21ee86ea365a09adcfb865f1ec3346a906153b6"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719974267"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:7fc29f1b54b165681089ef6266c4eb3c058e7108a50244f89d9acfbdd1a3d2e2"
+tree_source = "mise-versions"
 
 [[tools.fzf]]
 version = "0.76.0"
@@ -186,42 +225,56 @@ checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e8
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
+tree = "v1-sha256:2d2a0b08d530bca5a332bb5d8c1133b929b7f44f805210b523089c9045f0b1c8"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.linux-arm64-musl"]
 checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
+tree = "v1-sha256:2d2a0b08d530bca5a332bb5d8c1133b929b7f44f805210b523089c9045f0b1c8"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.linux-x64"]
 checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
+tree = "v1-sha256:1e259e1861b55640c9be5daf791520ce9044bb50ba313860e6192dc09a5b7055"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.linux-x64-musl"]
 checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
+tree = "v1-sha256:1e259e1861b55640c9be5daf791520ce9044bb50ba313860e6192dc09a5b7055"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.macos-arm64"]
 checksum = "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721172"
+tree = "v1-sha256:e9e03f6b103266074803161fe00309888f4b93cf21e21f6b545eed2ba9f2df60"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.macos-x64"]
 checksum = "sha256:bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721065"
+tree = "v1-sha256:882c5c253eec24ec8d34f97ae8d3342b835ddb79311dadb32e8952853208b6a1"
+tree_source = "mise-versions"
 
 [tools.fzf."platforms.windows-x64"]
 checksum = "sha256:5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42"
 checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720970"
+tree = "windows-v1-sha256:c437bcbfd2cd52264dd1a7b4f14afb856eaad52e6316a26a08efc45953da8e16"
+tree_source = "mise-versions"
 
 [[tools.gh]]
 version = "2.108.0"
@@ -233,42 +286,56 @@ checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466d
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606301"
 provenance = "github-attestations"
+tree = "v1-sha256:d459d068df791c86c5b22a56f1de6b70c6ae18d0ce6fd6173b1edd5003033aae;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.linux-arm64-musl"]
 checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606301"
 provenance = "github-attestations"
+tree = "v1-sha256:d459d068df791c86c5b22a56f1de6b70c6ae18d0ce6fd6173b1edd5003033aae;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.linux-x64"]
 checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
+tree = "v1-sha256:04c0ecaa02d1e37400e46d4eb329026d5d7bb80ad39bd50c0b056e9745ba2014;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.linux-x64-musl"]
 checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
+tree = "v1-sha256:04c0ecaa02d1e37400e46d4eb329026d5d7bb80ad39bd50c0b056e9745ba2014;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.macos-arm64"]
 checksum = "sha256:1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606479"
 provenance = "github-attestations"
+tree = "v1-sha256:5a6b081d55634f701990d66fb1145195cd5889a33415089dbbcc691e75d81e06;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.macos-x64"]
 checksum = "sha256:6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606430"
 provenance = "github-attestations"
+tree = "v1-sha256:385119c6b3da65d0135d47168950e613f236c9a6cfc5f6c5ec021bb3012313c3;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.gh."platforms.windows-x64"]
 checksum = "sha256:fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
 url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip"
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606619"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:2ac80a53c808d4ed456cd6f55164f0044e38c1600f60c8348ede2f5604455050;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [[tools.ghq]]
 version = "1.12.0"
@@ -280,42 +347,51 @@ checksum = "sha256:3108a4d8a06c968bd669897a1c3d17c6af70afe015c72b982cc8f227b9c4e
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_linux_arm64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006375"
 provenance = "github-attestations"
+tree = "v1-sha256:4fae4ded991a28d1f3b3f46c384e31698db7b2f2eb91087304e6ad33366d7272"
 
 [tools.ghq."platforms.linux-arm64-musl"]
 checksum = "sha256:3108a4d8a06c968bd669897a1c3d17c6af70afe015c72b982cc8f227b9c4e8e1"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_linux_arm64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006375"
 provenance = "github-attestations"
+tree = "v1-sha256:4fae4ded991a28d1f3b3f46c384e31698db7b2f2eb91087304e6ad33366d7272"
 
 [tools.ghq."platforms.linux-x64"]
 checksum = "sha256:160e4430014f67eceea4aa899e9dcd8c09e3944d90902ed96fd6cac916f8aad6"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_linux_amd64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006368"
 provenance = "github-attestations"
+tree = "v1-sha256:d11bf249b07465e7297383edb9b9d259f6ea335dc4e02e9b997a3de68afd5be6"
+tree_source = "mise-versions"
 
 [tools.ghq."platforms.linux-x64-musl"]
 checksum = "sha256:160e4430014f67eceea4aa899e9dcd8c09e3944d90902ed96fd6cac916f8aad6"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_linux_amd64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006368"
 provenance = "github-attestations"
+tree = "v1-sha256:d11bf249b07465e7297383edb9b9d259f6ea335dc4e02e9b997a3de68afd5be6"
+tree_source = "mise-versions"
 
 [tools.ghq."platforms.macos-arm64"]
 checksum = "sha256:c1a3d26d435c35b3fa7ca1188488a7cd81d1ee975a4a00db8ee4dbe32be56dfe"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_darwin_arm64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006438"
 provenance = "github-attestations"
+tree = "v1-sha256:c29a180b3668463815a6eb38b4e9f4d702aa47bb608fac3f70f38cccac949304"
 
 [tools.ghq."platforms.macos-x64"]
 checksum = "sha256:e5dc9f2173e32c0fddc0ffffa67f770492e0f93f734a9bd898f63a21a64cc34d"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_darwin_amd64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006440"
 provenance = "github-attestations"
+tree = "v1-sha256:378c0409f72d0dec84dd9e5de5fdbfff02795803f08c4e7e7fee2bbd4146f41e"
 
 [tools.ghq."platforms.windows-x64"]
 checksum = "sha256:1525c69728ced46ccf7ed364c8daf7ea12b25b3ee63881e6da0e8584c8ca3159"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_windows_amd64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/706006431"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:774fcd40bf166e6d7a7676068951594b666e4276d5eeb9c1c2b96c99cfac82ee"
 
 [[tools.git-lfs]]
 version = "3.8.1"
@@ -327,42 +403,56 @@ checksum = "sha256:67895dd77b63329796bc5efdd47b57f218e1f7b98717ebaf936a8238dbcae
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-arm64-v3.8.1.tar.gz"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388648"
+tree = "v1-sha256:4f3a7e1ad2c5c4d9f54302bbda3a0138ce835ccf13b7722aac92926f40bbd714;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.linux-arm64-musl"]
 checksum = "sha256:67895dd77b63329796bc5efdd47b57f218e1f7b98717ebaf936a8238dbcaec0f"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-arm64-v3.8.1.tar.gz"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388648"
+tree = "v1-sha256:4f3a7e1ad2c5c4d9f54302bbda3a0138ce835ccf13b7722aac92926f40bbd714;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.linux-x64"]
 checksum = "sha256:e72cf723a4a660438862282e8aecf3885fc8123e88bfcad534cf6b941a354b75"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-amd64-v3.8.1.tar.gz"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388433"
+tree = "v1-sha256:839e122c3b72b9a35f4191642e1f90fb12bc2a2e5c717782a61b5b01c770a61d;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.linux-x64-musl"]
 checksum = "sha256:e72cf723a4a660438862282e8aecf3885fc8123e88bfcad534cf6b941a354b75"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-amd64-v3.8.1.tar.gz"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388433"
+tree = "v1-sha256:839e122c3b72b9a35f4191642e1f90fb12bc2a2e5c717782a61b5b01c770a61d;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.macos-arm64"]
 checksum = "sha256:0ba10e897e0496412cd86eacaed4ed554c97ddc29bc5c709d28faa5eaaa2222c"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-arm64-v3.8.1.zip"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388058"
+tree = "v1-sha256:239ac28f8f94179c2ed4c4bd47b42e9208a84945d1fe1715f813fbb92299ffdb;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.macos-x64"]
 checksum = "sha256:4292b3518e717e53c20a6c2c0696e2069a21e97500ad14b80b06bd52de8f3b72"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-amd64-v3.8.1.zip"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666387957"
+tree = "v1-sha256:388ce7c8c3d5868b75d5d885c6a6c17f8ccbacc53a8ff9d5edba16402cbf349f;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [tools.git-lfs."platforms.windows-x64"]
 checksum = "sha256:5bb771c12b3dacc535e912d0270a010c209d4da2e63819c5918e3547c2defed9"
 checksum_source = "mise-versions"
 url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-windows-amd64-v3.8.1.zip"
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666389255"
+tree = "windows-v1-sha256:a6d37037785951a84131223e95033ee8c59ff1375d35d1b132bf738ac36dc09f;options=9149f511ffcc0ee5"
+tree_source = "mise-versions"
 
 [[tools."github:F1bonacc1/process-compose"]]
 version = "1.130.0"
@@ -374,42 +464,56 @@ checksum = "sha256:dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc27
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019731"
+tree = "v1-sha256:1cf1e36110d13104544c20c3dafe221efd66546d52a7682b3f35fa046d07d78d"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-arm64-musl"]
 checksum = "sha256:dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc271ee"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019731"
+tree = "v1-sha256:1cf1e36110d13104544c20c3dafe221efd66546d52a7682b3f35fa046d07d78d"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-x64"]
 checksum = "sha256:b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019729"
+tree = "v1-sha256:226d00f669305fdb24362c5d4a91f9201eafdd49eb113a24fbc7dd708c09f134"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.linux-x64-musl"]
 checksum = "sha256:b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019729"
+tree = "v1-sha256:226d00f669305fdb24362c5d4a91f9201eafdd49eb113a24fbc7dd708c09f134"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.macos-arm64"]
 checksum = "sha256:a25a32ef5736efe34ed6f18829b63479782654e9dadc9a11fe1fa11e7d4a2b29"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019728"
+tree = "v1-sha256:b48b7f335ea9b01a665891ba660baeb406a2ebaf5f4f63981496a439d04b7915"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.macos-x64"]
 checksum = "sha256:da659f04011cf4a03556f487114328d9ab8d46e2a5f61a2f158d1fed968e9191"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_amd64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019727"
+tree = "v1-sha256:07512a936ca5e71d6423511549e5c823d1d21a5f9f5a5213fd0854c43e2c7e99"
+tree_source = "mise-versions"
 
 [tools."github:F1bonacc1/process-compose"."platforms.windows-x64"]
 checksum = "sha256:295ff33e891c010c7236e45939df8a53e3acda6f46017a9e1f44ac6ccbebe34e"
 checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_amd64.zip"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/908019732"
+tree = "windows-v1-sha256:4c65d6cee265182f53cca5ca3fbe09e1243aa17c1e5eabca2f8d41491cf3f203"
+tree_source = "mise-versions"
 
 [[tools."github:agavra/tuicr"]]
 version = "0.31.0"
@@ -421,42 +525,56 @@ checksum = "sha256:214f5d51f3431347e8601398fc1611d3b68cde89c5238b06d4928c86a2d65
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870464230"
+tree = "v1-sha256:1ee4ca563af92db0702c6b62e0962c7a8509c9ad55901f1988ec3e2b77e457d6"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.linux-arm64-musl"]
 checksum = "sha256:acafb49843dfe86bb7327a5e3d086bc4b2a70ee2dbd6eab08ebd3a159247bb5a"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870470448"
+tree = "v1-sha256:06da9d0fe6f6df3940c2bb416505945efcacc2dc720a1dc2020328e88f7ac068"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.linux-x64"]
 checksum = "sha256:6f2e455c621102e9266668c67859bf79c8d1494b588d68f3c3f509f8ccd0f2b1"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870469108"
+tree = "v1-sha256:cce56c56d5b02effd203b5022c2b55ae54d54a505ac50797073d09d9700671bd"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.linux-x64-musl"]
 checksum = "sha256:8171308b47244e8a072c13922bb62c57bf9ea46149d14f11278021e923da96ae"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870473672"
+tree = "v1-sha256:69fd42717a5de1e9ebfdc13c24b9a7599d9ff75ca1686c910ac464bac9c76f58"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.macos-arm64"]
 checksum = "sha256:2957303a5d2101c93be6cfbf408e3783271820dfa671da746eaa67f6900ce53f"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870476156"
+tree = "v1-sha256:15e08ec524f1b9f6f8e8e6b34d8be8d07a5c6753a9b6840c4fe7f1bc43b0b75b"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.macos-x64"]
 checksum = "sha256:0939bf66e42b4b24a9c4767dd67dfdac553305d67de88df87bf4fa844caec2fe"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870494584"
+tree = "v1-sha256:f982957dffd2ee0d42d854a011cba1d9372a35e6b2b54ddf6615df30a1537854"
+tree_source = "mise-versions"
 
 [tools."github:agavra/tuicr"."platforms.windows-x64"]
 checksum = "sha256:45ab770607b9e28ef384bbd9a8a26f7125540554733b47812b88fc8e971cd8b2"
 checksum_source = "mise-versions"
 url = "https://github.com/agavra/tuicr/releases/download/v0.31.0/tuicr-0.31.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/agavra/tuicr/releases/assets/870479181"
+tree = "windows-v1-sha256:0202148004a935ba13d8b2db9531a7c0c5aaaf7103d0a0b65f357d2661d57615"
+tree_source = "mise-versions"
 
 [[tools."github:owenlamont/ryl"]]
 version = "0.30.1"
@@ -469,36 +587,48 @@ checksum = "sha256:00411a1b11f04e26a6e2e4c8bfbd241a56f1ed414d08d548f72f19d7ab35a
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045842"
 provenance = "github-attestations"
+tree = "v1-sha256:03430087f995443bf5ddc866f93391dc8781d5fcd3c96f9b20feea9cdd5ded51"
+tree_source = "mise-versions"
 
 [tools."github:owenlamont/ryl"."platforms.linux-arm64-musl"]
 checksum = "sha256:6482b5e0cd60c7d43ed809b9f2d1534f27fbae7bd569f23024d4937de9fddd08"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045836"
 provenance = "github-attestations"
+tree = "v1-sha256:37199c684da3421f73028fab5d1d390cd2707cdbe807df2e83a967574137ad57"
+tree_source = "mise-versions"
 
 [tools."github:owenlamont/ryl"."platforms.linux-x64"]
 checksum = "sha256:3dc46787e1b1374d7429541c198b61445ae40d5e1e730f86a07672ede28d6bce"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045931"
 provenance = "github-attestations"
+tree = "v1-sha256:cd900cd1ddccd151b1315a494480fe74aa8b578003267e8b1bfdc53796a6f9d2"
+tree_source = "mise-versions"
 
 [tools."github:owenlamont/ryl"."platforms.linux-x64-musl"]
 checksum = "sha256:039f6a6ef6c88bbf70d09f90cc23307861d1c8ac6b55ac3ec0ad75bc878f7868"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045955"
 provenance = "github-attestations"
+tree = "v1-sha256:1b3b579dc49040e4ec5ea207b95e8b2c13f923abc8bec486c54a293f9ea861d8"
+tree_source = "mise-versions"
 
 [tools."github:owenlamont/ryl"."platforms.macos-arm64"]
 checksum = "sha256:4967162fa22171ca1218f36f30e80524574229002678b6e61654cb9a9835542e"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045837"
 provenance = "github-attestations"
+tree = "v1-sha256:7115e7c6b7bf1fa39a0fed0eca784d82756b81f140ee3d86fdb3138d821a705e"
+tree_source = "mise-versions"
 
 [tools."github:owenlamont/ryl"."platforms.windows-x64"]
 checksum = "sha256:03798d44459c51fc12b0581394aea41753b9ec43dcfef0fd2b82bb65fe373d41"
 url = "https://github.com/owenlamont/ryl/releases/download/v0.30.1/ryl-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/owenlamont/ryl/releases/assets/875045926"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:a1c8c07b87c4668f759faf464b38dc4778692074bd4310e3c5ae4b26a5cc86fc"
+tree_source = "mise-versions"
 
 [[tools."github:sazardev/shiki"]]
 version = "0.11.2"
@@ -514,30 +644,40 @@ checksum = "sha256:18090502404bb30dd2af153a4f0bec1ca88bca662d0dbc1ac3ac803863e78
 checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887296"
+tree = "v1-sha256:b0f13469d95a7dd58b89ace0671c8939c51dcf0e827e892aaed3157dfe1200bf"
+tree_source = "mise-versions"
 
 [tools."github:sazardev/shiki"."platforms.linux-x64-musl"]
 checksum = "sha256:18090502404bb30dd2af153a4f0bec1ca88bca662d0dbc1ac3ac803863e78775"
 checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887296"
+tree = "v1-sha256:b0f13469d95a7dd58b89ace0671c8939c51dcf0e827e892aaed3157dfe1200bf"
+tree_source = "mise-versions"
 
 [tools."github:sazardev/shiki"."platforms.macos-arm64"]
 checksum = "sha256:2ff4f3296c43d1832e7076ac6d251edc51e825a28ab3dcc2720caa3ecc204f33"
 checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887297"
+tree = "v1-sha256:01349acb0a1076e5c129199d45107fb7b199dc845bb9afa439da488e6d1b27bc"
+tree_source = "mise-versions"
 
 [tools."github:sazardev/shiki"."platforms.macos-x64"]
 checksum = "sha256:21c082d28b2307efb6158b37e4fa967acbd275bfc2a40aa1a0c1f0e12a221346"
 checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887295"
+tree = "v1-sha256:64d6906fd60b11e5bc32d6a507846c85915e692422e3c6f4dfbe94c0a67e6c0c"
+tree_source = "mise-versions"
 
 [tools."github:sazardev/shiki"."platforms.windows-x64"]
 checksum = "sha256:6b7aaae9f29f4a05e9147fa6e6799a82c8ab73a84e788fb8e7504e1aa17c85a4"
 checksum_source = "mise-versions"
 url = "https://github.com/sazardev/shiki/releases/download/v0.11.2/shiki-v0.11.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sazardev/shiki/releases/assets/887887300"
+tree = "windows-v1-sha256:b5c8aabfa3facee745eff370d66909c8e66f3ceccc6e5f66773a2f70b6869785"
+tree_source = "mise-versions"
 
 [[tools.hk]]
 version = "2.18.0"
@@ -591,42 +731,54 @@ checksum = "sha256:8b85c817833814ddca00a144c33705546355afccf0cf39b188f3cdb48b852
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-linux-arm64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012756"
 provenance = "github-attestations"
+tree = "v1-sha256:4163fc109ade7703391b1d9cf2574b5f3103d2eb8f183ebae924b44151e4fba1"
+tree_source = "mise-versions"
 
 [tools.jq."platforms.linux-arm64-musl"]
 checksum = "sha256:8b85c817833814ddca00a144c33705546355afccf0cf39b188f3cdb48b852309"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-linux-arm64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012756"
 provenance = "github-attestations"
+tree = "v1-sha256:4163fc109ade7703391b1d9cf2574b5f3103d2eb8f183ebae924b44151e4fba1"
+tree_source = "mise-versions"
 
 [tools.jq."platforms.linux-x64"]
 checksum = "sha256:b1c22172dd303f3be49e935aa56aa48a8b7a46e0bc838b4997d3bb451495870f"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-linux-amd64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012752"
 provenance = "github-attestations"
+tree = "v1-sha256:0152bdecd101d421b33df5b90892bfd28833c6c7cd480d5b1b05605592f8c7bd"
+tree_source = "mise-versions"
 
 [tools.jq."platforms.linux-x64-musl"]
 checksum = "sha256:b1c22172dd303f3be49e935aa56aa48a8b7a46e0bc838b4997d3bb451495870f"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-linux-amd64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012752"
 provenance = "github-attestations"
+tree = "v1-sha256:0152bdecd101d421b33df5b90892bfd28833c6c7cd480d5b1b05605592f8c7bd"
+tree_source = "mise-versions"
 
 [tools.jq."platforms.macos-arm64"]
 checksum = "sha256:2d75340ba57a4b4b4c8708a21c2dc8e958a48aaa8bba13b27f77f6e4c0eca07e"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-arm64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012783"
 provenance = "github-attestations"
+tree = "v1-sha256:2c2d7c4d84e7db0fdd5147a722dbc66a50b729a3847b2803c06222be64d72d2c"
+tree_source = "mise-versions"
 
 [tools.jq."platforms.macos-x64"]
 checksum = "sha256:e94b266e3c26690550006abe63152b782280f4e14374accdf04cbde844f00bc0"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-macos-amd64"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012782"
 provenance = "github-attestations"
+tree = "v1-sha256:80ffacae09ac5aade8ca7af7fd4ee82f4f73099a855d69fdd3f29a07d21c1552"
 
 [tools.jq."platforms.windows-x64"]
 checksum = "sha256:a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c627"
 url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-amd64.exe"
 url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012788"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:8c9a236cccbd3e55813a1e3f904a74220b711d7b238e1ea07160c6acbd059cc7"
 
 [[tools.lua]]
 version = "5.1.5"
@@ -671,42 +823,56 @@ checksum = "sha256:daf2d6378fb77f33276918503e2bef365c68f5b53961e0a6a66ae22657340
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-linux-arm64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873949306"
+tree = "v1-sha256:52a7f2668045be6be41544a72f0792e758f0edf5d33ab283ddef1c21cd17e6cd"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.linux-arm64-musl"]
 checksum = "sha256:daf2d6378fb77f33276918503e2bef365c68f5b53961e0a6a66ae22657340e6d"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-linux-arm64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873949306"
+tree = "v1-sha256:52a7f2668045be6be41544a72f0792e758f0edf5d33ab283ddef1c21cd17e6cd"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.linux-x64"]
 checksum = "sha256:a43117ea088ff99c5b312e57c2d491d5fe4d31c9014550778d95aee1e356a558"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-linux-x64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873950917"
+tree = "v1-sha256:f6d9ddd9e622aa4316f6bac9ef56f93d24ce28d506bee60beee43874647658db"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.linux-x64-musl"]
 checksum = "sha256:a43117ea088ff99c5b312e57c2d491d5fe4d31c9014550778d95aee1e356a558"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-linux-x64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873950917"
+tree = "v1-sha256:f6d9ddd9e622aa4316f6bac9ef56f93d24ce28d506bee60beee43874647658db"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.macos-arm64"]
 checksum = "sha256:989887857042ee424e0685f2c75cf0081e4e939a56ffcbac4b4a393988066993"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-darwin-arm64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873947525"
+tree = "v1-sha256:0a1c96e5421ae2918ffe6668b9e7d7db92b42f6928f47068b3c34cf92487bc18"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.macos-x64"]
 checksum = "sha256:3072a274b6b912a3b5c683d908f54d25be24b09df89a2f4eef39376766087bd4"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-darwin-x64.tar.gz"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873946913"
+tree = "v1-sha256:dba4e27f8db2e4ec35ff3400ea2a019eb901062c60c625adba4a190ed23ea9cc"
+tree_source = "mise-versions"
 
 [tools.lua-language-server."platforms.windows-x64"]
 checksum = "sha256:2e4c5e5bf7c0efc88af194c16e5defe2bda684ed9c26bdcdfeb8408ca889e95c"
 checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-win32-x64.zip"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/873951861"
+tree = "windows-v1-sha256:aa54ce8e27e56c147f8b4db247866ae501b9a410989284db2c892e96aa870bb5"
+tree_source = "mise-versions"
 
 [[tools.neovim]]
 version = "0.13.0"
@@ -749,30 +915,44 @@ specifiers = ["lts"]
 [tools.node."platforms.linux-arm64"]
 checksum = "sha256:445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5"
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz"
+tree = "v1-sha256:203d89dfc163b340549a2b8b35d998b1604da004df1f73a23d6622bea640b205"
+tree_source = "mise-versions"
 
 [tools.node."platforms.linux-arm64-musl"]
 checksum = "sha256:27d40f7d5b93efedd7af56fc00ee1e4646ff0a33f6593d627c1c3b1ea6bfd28f"
 url = "https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64-musl.tar.gz"
+tree = "v1-sha256:ccbb1b7efc858d09c03e43fdfce5a4a3618bd4e6155029f5ec32487dcb478d3d"
+tree_source = "mise-versions"
 
 [tools.node."platforms.linux-x64"]
 checksum = "sha256:1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd"
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz"
+tree = "v1-sha256:9de857c02c89981c479ad04d4f28ae3ac085aec34548f5d2381fda19cebcd3eb"
+tree_source = "mise-versions"
 
 [tools.node."platforms.linux-x64-musl"]
 checksum = "sha256:efee4f064dca7445b102877948808658147747db940a8fa0b786c64c543e37a4"
 url = "https://unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz"
+tree = "v1-sha256:e9659f71c9473715c05ca0cb2a80271550699310e8363dba8c80ffabd7c3df39"
+tree_source = "mise-versions"
 
 [tools.node."platforms.macos-arm64"]
 checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515"
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
+tree = "v1-sha256:8561375dc1745dbf3819caf361cfcd094836a86a5a831991262be7a5717a3923"
+tree_source = "mise-versions"
 
 [tools.node."platforms.macos-x64"]
 checksum = "sha256:e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32"
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz"
+tree = "v1-sha256:45f134c6a41ed0f08ac01143a8144f174c19916991229733c7bc846c318b3f6e"
+tree_source = "mise-versions"
 
 [tools.node."platforms.windows-x64"]
 checksum = "sha256:d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e"
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip"
+tree = "windows-v1-sha256:562f1f7abab5048b169726eca9c2d66c0250d84eb752a77141e6fedbfd4d5923"
+tree_source = "mise-versions"
 
 [[tools."npm:@vtsls/language-server"]]
 version = "0.3.0"
@@ -809,36 +989,48 @@ checksum = "sha256:c40945073fe071d085bd17559a1d7d5ec105ef2dffff4ed0f93d2e3aa365a
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-aarch64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409255"
+tree = "v1-sha256:5ae2174ac9555bf02ac41bae9e88466965379966ab46214b423c287efb3171f8"
+tree_source = "mise-versions"
 
 [tools.pkl."platforms.linux-arm64-musl"]
 checksum = "sha256:c40945073fe071d085bd17559a1d7d5ec105ef2dffff4ed0f93d2e3aa365a932"
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-aarch64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409255"
+tree = "v1-sha256:5ae2174ac9555bf02ac41bae9e88466965379966ab46214b423c287efb3171f8"
+tree_source = "mise-versions"
 
 [tools.pkl."platforms.linux-x64"]
 checksum = "sha256:bbed52ae778a1b403a919e68587862149bdd4b6b6bbb869df4c92aa30bfb2dce"
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-amd64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409251"
+tree = "v1-sha256:556823063b429642c3b80e26cf6f125752a7ae1a707b7948edfddd03561d3313"
+tree_source = "mise-versions"
 
 [tools.pkl."platforms.linux-x64-musl"]
 checksum = "sha256:bbed52ae778a1b403a919e68587862149bdd4b6b6bbb869df4c92aa30bfb2dce"
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-linux-amd64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409251"
+tree = "v1-sha256:556823063b429642c3b80e26cf6f125752a7ae1a707b7948edfddd03561d3313"
+tree_source = "mise-versions"
 
 [tools.pkl."platforms.macos-arm64"]
 checksum = "sha256:7f9856933d5008707f784f799c9cb06cd2b7c9f154b53354b1b8a43a28dcf636"
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-macos-aarch64"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409399"
+tree = "v1-sha256:235d12c806ec38ebd0a8bf3295d8e4657cecdf5a8162f38a7298a6dc9d04b30e"
+tree_source = "mise-versions"
 
 [tools.pkl."platforms.windows-x64"]
 checksum = "sha256:42c85c346980a2646cedf14aea76c58a612432efdf371851eb9379ab06683779"
 checksum_source = "mise-versions"
 url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.exe"
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409433"
+tree = "windows-v1-sha256:2164e7c7c4b4f563e5ddda3ac598b4d866cbf02866e33315e68148379f1b2226"
+tree_source = "mise-versions"
 
 [[tools.ripgrep]]
 version = "16.0.0"
@@ -850,42 +1042,56 @@ checksum = "sha256:0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739969"
 provenance = "github-attestations"
+tree = "v1-sha256:efb939ed3829ef15078dc77b51f676ea17e92e422592343fe76ef338bae0d387"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.linux-arm64-musl"]
 checksum = "sha256:0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739969"
 provenance = "github-attestations"
+tree = "v1-sha256:efb939ed3829ef15078dc77b51f676ea17e92e422592343fe76ef338bae0d387"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.linux-x64"]
 checksum = "sha256:165451eaf35f977c0bd6cff1fb93e4fcce0ebd87e90a4b5e976507baf50f4a03"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739448"
 provenance = "github-attestations"
+tree = "v1-sha256:e2f60b3ad0e3f537a8dfc47cec885e400e6da6d0bf3fa9dd403fbc683bf75710"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.linux-x64-musl"]
 checksum = "sha256:54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780740424"
 provenance = "github-attestations"
+tree = "v1-sha256:e8bcf976c09c4cd3261ccc266bcece868e912719bb30dc657b4320850fddb7a8"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.macos-arm64"]
 checksum = "sha256:5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739338"
 provenance = "github-attestations"
+tree = "v1-sha256:0775c1a579a0a85df068c5ace40e27598027e161086e0881ceafa650fb1e9a09"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.macos-x64"]
 checksum = "sha256:aa9183b0e0bfac03c5818895ad18b75001c402d230063898abfe5a58cd413caa"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739975"
 provenance = "github-attestations"
+tree = "v1-sha256:1a7ecd8352ccb9cbfa4407bd65c9a018518c780260d8983049ec7dc7850db722"
+tree_source = "mise-versions"
 
 [tools.ripgrep."platforms.windows-x64"]
 checksum = "sha256:f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739355"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:a2b5049cce8413a1e9f86c49e529209030a854c772e3866849f1e145d9c0596a"
+tree_source = "mise-versions"
 
 [[tools.ruby]]
 version = "4.0.10"
@@ -944,42 +1150,56 @@ checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab2
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
+tree = "v1-sha256:6ae90e1ed6fe3646a01098d10b5881ce37e182cdf355c3adcf0d4b55153db3c3"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.linux-arm64-musl"]
 checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab257d"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
+tree = "v1-sha256:6ae90e1ed6fe3646a01098d10b5881ce37e182cdf355c3adcf0d4b55153db3c3"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.linux-x64"]
 checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
+tree = "v1-sha256:fa4b64a9f4aacc8b36863641974db9aa73e9c567bf0a05e17fd991321e59a296"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.linux-x64-musl"]
 checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
+tree = "v1-sha256:fa4b64a9f4aacc8b36863641974db9aa73e9c567bf0a05e17fd991321e59a296"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.macos-arm64"]
 checksum = "sha256:eb71f5344cb3ab3c91ebd392390388d829c82fe2629a421871cc7247534aad7d"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-apple-darwin.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578636"
+tree = "v1-sha256:4d3bbc9973575496ff082f098996feab2667660b724ac2ae37f55bd5448b9926"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.macos-x64"]
 checksum = "sha256:fab6a5fbfcfd6acfd5367de920f25b2cc48a2be6fb20eb3e6a15afdd1db04bd1"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-apple-darwin.gz"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580360"
+tree = "v1-sha256:26d3c310bb30d472d983e888797a470a58e7ad1930797ede107c2b44a9fbe653"
+tree_source = "mise-versions"
 
 [tools.rust-analyzer."platforms.windows-x64"]
 checksum = "sha256:7017954a289487bf62a7d72a95f122ad70278a24bbbb8914b30492bb73ab7138"
 checksum_source = "mise-versions"
 url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580481"
+tree = "windows-v1-sha256:1b8c651af0924fb3c906c8ea8cab7710f5ea8e6f44dabd73e4437aa29bb898f7"
+tree_source = "mise-versions"
 
 [[tools.sheldon]]
 version = "0.8.6"
@@ -992,30 +1212,39 @@ checksum = "sha256:166a334defa72bef306ca95a61eb2f2cf766beb55c8bb837be3188b21e401
 checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816181317"
+tree = "v1-sha256:34496a8809fe54ba39f8510d5acbe4d7e3ecc517bd706cb0bbbf121e5196905a"
+tree_source = "mise-versions"
 
 [tools.sheldon."platforms.linux-arm64-musl"]
 checksum = "sha256:166a334defa72bef306ca95a61eb2f2cf766beb55c8bb837be3188b21e401582"
 checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816181317"
+tree = "v1-sha256:34496a8809fe54ba39f8510d5acbe4d7e3ecc517bd706cb0bbbf121e5196905a"
+tree_source = "mise-versions"
 
 [tools.sheldon."platforms.linux-x64"]
 checksum = "sha256:1903adbede5fbcac3037e21c8a0cee203f71192419408a44900028136e1b96e5"
 checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816183221"
+tree = "v1-sha256:a22d05969742ca6580543114dbf6b10cd571233f4208d1266196b366587c2e71"
+tree_source = "mise-versions"
 
 [tools.sheldon."platforms.linux-x64-musl"]
 checksum = "sha256:1903adbede5fbcac3037e21c8a0cee203f71192419408a44900028136e1b96e5"
 checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816183221"
+tree = "v1-sha256:a22d05969742ca6580543114dbf6b10cd571233f4208d1266196b366587c2e71"
+tree_source = "mise-versions"
 
 [tools.sheldon."platforms.macos-arm64"]
 checksum = "sha256:81ea2bbbebcd97418a88a1420512d145730888709c3672262a7db940ee3738f3"
 checksum_source = "mise-versions"
 url = "https://github.com/rossmacarthur/sheldon/releases/download/0.8.6/sheldon-0.8.6-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/rossmacarthur/sheldon/releases/assets/816182264"
+tree = "v1-sha256:4fd0b930a8e64bfd1da4b96f7ae649680027e528cdf551bbd1e8bc2b8f9c5f3b"
 
 [[tools.starship]]
 version = "1.28.1"
@@ -1027,42 +1256,56 @@ checksum = "sha256:d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812b
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013650"
+tree = "v1-sha256:6436da2a60c68a89d9ef5acedbd2d9148a4aa5eced89b891f8d8467dd1cec3aa"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.linux-arm64-musl"]
 checksum = "sha256:d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013650"
+tree = "v1-sha256:6436da2a60c68a89d9ef5acedbd2d9148a4aa5eced89b891f8d8467dd1cec3aa"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.linux-x64"]
 checksum = "sha256:8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013920"
+tree = "v1-sha256:d015eb7443aa721134bb03d7fdfa0b24638ebd606128c9cde2882392d12e45e2"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.linux-x64-musl"]
 checksum = "sha256:e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013954"
+tree = "v1-sha256:ac7bbb18db4e292fbcc905febb6a58e6aa6707ed19aa2aed687196bbb3f2ed6a"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.macos-arm64"]
 checksum = "sha256:96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013563"
+tree = "v1-sha256:ca055e3f5abb987db245f402756f012d7c54dabed69717f54664da443c51f7da"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.macos-x64"]
 checksum = "sha256:d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013799"
+tree = "v1-sha256:fcdd7bebacd753d62ebcd448e63763360fe64f8d0b2348decd40ceddaf102d0f"
+tree_source = "mise-versions"
 
 [tools.starship."platforms.windows-x64"]
 checksum = "sha256:902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601"
 checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/907013854"
+tree = "windows-v1-sha256:96f6768ea5946695c64fb4ca6bb2fc3c8b7fbe9247c34259e5d0c11df769cb86"
+tree_source = "mise-versions"
 
 [[tools.tree-sitter]]
 version = "0.27.3"
@@ -1074,42 +1317,50 @@ checksum = "sha256:e6f441fac912f570d5acb20102207d72ed7dd45ce4f14db6396e1a72efbbb
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-arm64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102333"
 provenance = "github-attestations"
+tree = "v1-sha256:04f30bc59f6e0564aae10451b414bf27f51fa2920719f205a5e364d7690e2a42"
 
 [tools.tree-sitter."platforms.linux-arm64-musl"]
 checksum = "sha256:e6f441fac912f570d5acb20102207d72ed7dd45ce4f14db6396e1a72efbbb1e5"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-arm64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102333"
 provenance = "github-attestations"
+tree = "v1-sha256:04f30bc59f6e0564aae10451b414bf27f51fa2920719f205a5e364d7690e2a42"
 
 [tools.tree-sitter."platforms.linux-x64"]
 checksum = "sha256:7e2749220beb2aa6cfdde777b71539bd6dfbbcaf6ad5ecf5c2fe19eeeabb2c6e"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-x64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102331"
 provenance = "github-attestations"
+tree = "v1-sha256:92bbd8c8619d232c84d8f4b075bc1fc451136f2a144b2b32cfb6eccb9316337c"
 
 [tools.tree-sitter."platforms.linux-x64-musl"]
 checksum = "sha256:7e2749220beb2aa6cfdde777b71539bd6dfbbcaf6ad5ecf5c2fe19eeeabb2c6e"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-x64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102331"
 provenance = "github-attestations"
+tree = "v1-sha256:92bbd8c8619d232c84d8f4b075bc1fc451136f2a144b2b32cfb6eccb9316337c"
 
 [tools.tree-sitter."platforms.macos-arm64"]
 checksum = "sha256:81bf1414c73c7256cf30bf4c82a9f962b1aee49fa610ff540c5459d02fffba28"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-arm64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102372"
 provenance = "github-attestations"
+tree = "v1-sha256:1f58397c3fb3c1e852af9c13d410578c41d958ed138abb4bf0dcf450b3fb9ca4"
+tree_source = "mise-versions"
 
 [tools.tree-sitter."platforms.macos-x64"]
 checksum = "sha256:453ba0fee336703215130066b346b12912b15146bedb9fe16d72dbc02b2bdc10"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-x64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102377"
 provenance = "github-attestations"
+tree = "v1-sha256:fe8747d65e950d279ea276ad69d9e4064236abf75a56d2e1897847242387a32d"
 
 [tools.tree-sitter."platforms.windows-x64"]
 checksum = "sha256:a4f2bfb505eb1eb0bbf77fcc18201208f29eda3302c33d0177e19e990e2efbf6"
 url = "https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-windows-x64.gz"
 url_api = "https://api.github.com/repos/tree-sitter/tree-sitter/releases/assets/877102382"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:83a5269559832919ae2bc6a83eb0bf885b0934e94e0c7de6bd05374d08f91c0c"
 
 [[tools.ty]]
 version = "1.5.0"
@@ -1121,42 +1372,50 @@ checksum = "sha256:c36bc9968dcc9dd8788bd220eef0b3d988e9e160cb4326ef43fb2796466ed
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895251932"
 provenance = "github-attestations"
+tree = "v1-sha256:20c0d4cf68bb4a7ee6606cb49259fdda93a4ad4b66a2f4671691c7bda5972a9f"
 
 [tools.ty."platforms.linux-arm64-musl"]
 checksum = "sha256:d346323aa67b1d38c0f4479ba7d649058e3affa90287ea03a42788a93dc2e431"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895251935"
 provenance = "github-attestations"
+tree = "v1-sha256:900caf02cd9faa200caacd18d4e4fb41aa8ca1c82d686f5c50ec36491b23d868"
 
 [tools.ty."platforms.linux-x64"]
 checksum = "sha256:de0fbbcdecc1de7c6afc6f27719e342786113836ee1dc493c998b5a311e95e2e"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895252428"
 provenance = "github-attestations"
+tree = "v1-sha256:9d76f6737f99df9195347280cc4d8f3bf8ba7c07b7227f9ddc310e260062b1db"
+tree_source = "mise-versions"
 
 [tools.ty."platforms.linux-x64-musl"]
 checksum = "sha256:5e399a0d6299b2781657aa3fe1602d3ec18d47a39a262dd31f00be56be0a0023"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895252448"
 provenance = "github-attestations"
+tree = "v1-sha256:166ebd3ab20bcfc81ed4ca938d72cbd1a41f49fec0ff45271c48480e6934d0cc"
 
 [tools.ty."platforms.macos-arm64"]
 checksum = "sha256:96d7d389ffea673a1e5e2c4123a47eb59ea5726af0ffa120f9f7e3925afc2d0b"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895251829"
 provenance = "github-attestations"
+tree = "v1-sha256:ad66c091bcf78b0332a3d476dfd6ff853f1ce4b27b556cbae643bfb7b2704bde"
 
 [tools.ty."platforms.macos-x64"]
 checksum = "sha256:64919a4531c11e0af258d966fd0f87cb8e9db60d708885be50be695f2dce80ca"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895252355"
 provenance = "github-attestations"
+tree = "v1-sha256:d797e86b270a1a7a8a71f7a9b619d8cac04b1554f72cdfb8dd265aaf5d019c47"
 
 [tools.ty."platforms.windows-x64"]
 checksum = "sha256:6178f2e7631fff8021a6cdcb89a0720ea5139c73a90c765988e75d6fbba5da41"
 url = "https://github.com/astral-sh/ty/releases/download/1.5.0/ty-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895252377"
 provenance = "github-attestations"
+tree = "windows-v1-sha256:9193caad9e813c7032e35f6b2d5fa26a1ace47d33c45c440309dc7e1251d2cf8"
 
 [[tools.yazi]]
 version = "26.9.1"
@@ -1168,42 +1427,51 @@ checksum = "sha256:02807f08d6b589b65b7516a4e259d83f5995d7a23bb12b3a155141385b370
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-gnu.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261402"
+tree = "v1-sha256:7529d58e662d851fe2a2dbdab7eb7be61acf0e4ad7d719146e9d159aaec9e3f0"
 
 [tools.yazi."platforms.linux-arm64-musl"]
 checksum = "sha256:dd569daecaae914185f295634109295ccd25c1b42b02eb89a74f651970024f2e"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-musl.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261411"
+tree = "v1-sha256:1c0821e302fd38c5353aaca05198834fcaf4ba2ee7e8e50bacfb03cc9a7f9cab"
 
 [tools.yazi."platforms.linux-x64"]
 checksum = "sha256:a02fe91d3304294048c681f010f1100856872a4e98ecf6927328e888d40a6ad2"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-gnu.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261400"
+tree = "v1-sha256:07d4c208bac02bec857831c71fa758c26f006261038e3071e808fe32874f0833"
+tree_source = "mise-versions"
 
 [tools.yazi."platforms.linux-x64-musl"]
 checksum = "sha256:9b9c39decccf8cb0ff53a7d637d38f8a79d93bbd0099f4ea9c619ef6bb392f5d"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261404"
+tree = "v1-sha256:95f9a4ebd95f4b08f87175bb21bbc203d9bf1c7850904f7997a1d83cbfbe73cd"
 
 [tools.yazi."platforms.macos-arm64"]
 checksum = "sha256:3921182a21cceb0a505e5dac578e1487d48104caa5f114e9f8adf40b5a7289a9"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-apple-darwin.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261410"
+tree = "v1-sha256:20f2cb382a5665fd9dcceac1a3fb55fbff769192f3ecf0569eed53555179844e"
+tree_source = "mise-versions"
 
 [tools.yazi."platforms.macos-x64"]
 checksum = "sha256:36e09036fcc446488d876d139a5e303f2443b82cfb6ac7dfcb43892d6fe6fa20"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-apple-darwin.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261413"
+tree = "v1-sha256:e084c8e3104aac9cb0647ea8b208dffc84c76640075b829a613a7685738a0df1"
 
 [tools.yazi."platforms.windows-x64"]
 checksum = "sha256:7c033e5f2de6355fd03d865319053fc97db780275974ed17653c057f5d0f8d21"
 checksum_source = "mise-versions"
 url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261401"
+tree = "windows-v1-sha256:90624ae6f294be8cdb44b00137167468ca1b763360b717c4bf445d560492f670"
 
 [[tools.zoxide]]
 version = "0.11.0"
@@ -1215,39 +1483,46 @@ checksum = "sha256:e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826644900"
+tree = "v1-sha256:69010d72bbe6906cde331614719501bb69cb0b991750135713814cb41df9261a"
 
 [tools.zoxide."platforms.linux-arm64-musl"]
 checksum = "sha256:e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1bf5"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826644900"
+tree = "v1-sha256:69010d72bbe6906cde331614719501bb69cb0b991750135713814cb41df9261a"
 
 [tools.zoxide."platforms.linux-x64"]
 checksum = "sha256:566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826644547"
+tree = "v1-sha256:a855737c4b81795a00542c29b96ac01a975bfe1ca010f452d971f17a9b15651e"
 
 [tools.zoxide."platforms.linux-x64-musl"]
 checksum = "sha256:566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826644547"
+tree = "v1-sha256:a855737c4b81795a00542c29b96ac01a975bfe1ca010f452d971f17a9b15651e"
 
 [tools.zoxide."platforms.macos-arm64"]
 checksum = "sha256:9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826643712"
+tree = "v1-sha256:cf58c35f20e8180c4a54ada084895a57208093f8ace8f00fdb11cc3ff1f59e07"
 
 [tools.zoxide."platforms.macos-x64"]
 checksum = "sha256:e14c3f17aa93ff5b4478c96ed46fe364b3723a342c8cb2d9255c94b02f75ed76"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826643834"
+tree = "v1-sha256:556ccceadc236004db64d1f4876df88411e15b0e914398603174ae0f8cca7077"
 
 [tools.zoxide."platforms.windows-x64"]
 checksum = "sha256:cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8"
 checksum_source = "mise-versions"
 url = "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/ajeetdsouza/zoxide/releases/assets/826645465"
+tree = "windows-v1-sha256:8b78839eb861488aee3790addcf1b3547c29b5bb471ed080129b6e6ac04cbefa"
