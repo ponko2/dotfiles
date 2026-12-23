@@ -15,6 +15,24 @@ vim.diagnostic.handlers.loclist = {
       end)
     end
   end,
+  ---@param bufnr integer
+  hide = function(_, bufnr)
+    local winid = vim.fn.win_findbuf(bufnr)[1]
+    if not winid then
+      return
+    end
+    local opts = vim.diagnostic.config() --[[@as { loclist: true|vim.diagnostic.setloclist.Opts }]]
+    -- NOTE: Fall back to the same default title as vim.diagnostic.setloclist()
+    -- refs: https://github.com/neovim/neovim/blob/v0.13.0/runtime/lua/vim/diagnostic.lua#L813
+    local title = type(opts.loclist) == 'table' and opts.loclist.title or 'Diagnostics'
+    -- NOTE: Only refresh this buffer's diagnostics to keep lists from :lvimgrep or other buffers
+    local list = vim.fn.getloclist(winid, { title = 0, items = 0 })
+    if list.title == title and list.items[1] and list.items[1].bufnr == bufnr then
+      vim.api.nvim_win_call(winid, function()
+        vim.diagnostic.setloclist({ open = false, title = title })
+      end)
+    end
+  end,
 }
 
 vim.diagnostic.config({
