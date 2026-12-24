@@ -6,5 +6,5 @@
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ponko2/dotfiles/HEAD/install.sh | /bin/bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/ponko2/dotfiles/HEAD/install.sh)"
 ```
