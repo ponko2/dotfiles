@@ -103,6 +103,7 @@ local settings: OmniWMSettings = {
     appearance = {
         tabRailAppIcons = false,
         tabRailMode = "reserved",
+        tabRailPosition = "left",
     },
     borders = {
         aboveWindows = false,
@@ -157,6 +158,7 @@ local settings: OmniWMSettings = {
     dwindle = {
         defaultSplitRatio = 1,
         moveToRootStable = true,
+        resizeStepPercent = 5,
         singleWindowFit = "fill",
         smartSplit = false,
         splitWidthMultiplier = 1,
@@ -190,6 +192,7 @@ local settings: OmniWMSettings = {
         animationSpeed = 1,
         animationsEnabled = true,
         defaultLayoutType = "niri",
+        externalClaimsEnabled = false,
         focusBorderFadeIn = false,
         focusBorderFadeInDuration = 0.12,
         hotkeysEnabled = true,
@@ -1122,6 +1125,10 @@ local settings: OmniWMSettings = {
         {
             binding = "Default",
             id = "palette.reveal",
+        },
+        {
+            binding = "Default",
+            id = "palette.applicationActions",
         },
         {
             binding = "Default",
