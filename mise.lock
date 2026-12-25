@@ -368,12 +368,6 @@ url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-x86
 checksum = "sha256:9d740f043722c2c400d36d8ca3fd2e56b8b4438c2dc52e4070111a91194537b8"
 url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip"
 
-[[tools."npm:@commitlint/cli"]]
-version = "21.3.0"
-aube = { path = ".mise/locks/npm-commitlint-cli/21.3.0", digest = "sha256:762718747a20ed31b5a9bda723fe31d8c0bd26c3f0f202c1c799adb8d2641ed4" }
-backend = "npm:@commitlint/cli"
-specifiers = ["latest"]
-
 [[tools.oxfmt]]
 version = "0.84.0"
 aube = { path = ".mise/locks/oxfmt/0.84.0", digest = "sha256:8a833c19a096554fca4db0b7c520ce1d9127d58c1683f53d32fcdd7acfda7885" }
