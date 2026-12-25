@@ -50,8 +50,18 @@ steps {
 hooks {
   ["commit-msg"] {
     steps {
-      ["commitlint"] {
-        check = "commitlint --edit {{commit_msg_file}}"
+      ["conventional_commit"] = (Builtins.check_conventional_commit) {
+        // ProTip: Great commit summaries are 50 characters or less. Place extra information in the extended description.
+        max_header_length = 50
+        step_condition =
+          #"""
+          not exec_ok(
+            "grep -Fqx" +
+            " -e 'Signed-off-by: dependabot[bot] <support@github.com>'" +
+            " -e 'Signed-off-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>'" +
+            " -- '" + replace(commit_msg_file, "'", "'\\''") + "'"
+          )
+          """#
       }
     }
   }

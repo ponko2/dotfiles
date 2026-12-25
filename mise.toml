@@ -6,7 +6,6 @@ luarocks = "https://github.com/ponko2/mise-luarocks"
 
 [tools]
 "github:owenlamont/ryl" = "latest"
-"npm:@commitlint/cli" = "latest"
 arbitre = "latest"
 editorconfig-checker = "latest"
 hk = "latest"
