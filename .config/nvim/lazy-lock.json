@@ -7,7 +7,7 @@
   "gitlinker.nvim": { "branch": "master", "commit": "78a0d32230b964e10326dde6140f24bd258974f5" },
   "gitsigns.nvim": { "branch": "main", "commit": "af9d944f1975414b5642cc189fb80af65f04d547" },
   "gruvbox-material": { "branch": "master", "commit": "831b471aa32642bbe0ee746bb972759176ef9383" },
-  "hlchunk.nvim": { "branch": "main", "commit": "bca38dd7ff5e3ad06a8de7a3e72e0570fb23bca3" },
+  "indent-blankline.nvim": { "branch": "master", "commit": "241f445e6b6e71880a5c535d450e36d9e85c9f61" },
   "lazy.nvim": { "branch": "main", "commit": "bd97f99410c0297f142a22fed82620876ac78a49" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "nvim-bqf": { "branch": "main", "commit": "fe83fafb9ed0d2144285aa2586a2674ec340aef9" },
@@ -26,7 +26,6 @@
   "vim-ambiwidth": { "branch": "main", "commit": "a2bb1b6381895b31b469bcf5a8357ff8fc5b5ce8" },
   "vim-asterisk": { "branch": "master", "commit": "77e97061d6691637a034258cc415d98670698459" },
   "vim-easy-align": { "branch": "master", "commit": "9815a55dbcd817784458df7a18acacc6f82b1241" },
-  "vim-indent-guides": { "branch": "master", "commit": "a1e1390c0136e63e813d051de2003bf0ee18ae30" },
   "vim-sandwich": { "branch": "master", "commit": "74cf93d58ccc567d8e2310a69860f1b93af19403" },
   "vimdoc-ja": { "branch": "master", "commit": "ce6b8e31b06ece5d372e54829a70fd53500af6a0" },
   "yazi.nvim": { "branch": "main", "commit": "edd657bbfff63e2fc7f8a69db01af50e9d7d770b" }

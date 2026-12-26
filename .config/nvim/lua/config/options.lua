@@ -63,7 +63,6 @@ vim.opt.virtualedit = 'block'
 
 -- 特殊文字を可視化
 vim.opt.list = true
-vim.opt.listchars = { tab = '￫ ', multispace = '･', lead = '･', trail = '･', nbsp = '+' }
 
 -- タイトルを表示する
 vim.opt.title = true
