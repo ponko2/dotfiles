@@ -70,10 +70,15 @@ return {
     },
   },
   {
-    'nathanaelkane/vim-indent-guides',
-    init = function()
-      vim.g.indent_guides_enable_on_vim_startup = 1
-    end,
+    'lukas-reineke/indent-blankline.nvim',
+    main = 'ibl',
+    ---@module "ibl"
+    ---@type ibl.config
+    opts = {
+      indent = {
+        char = '▏',
+      },
+    },
   },
   {
     'nvim-lualine/lualine.nvim',
@@ -93,14 +98,5 @@ return {
       vim.g.ambiwidth_add_list = {}
       vim.g.ambiwidth_cica_enabled = false
     end,
-  },
-  {
-    'shellRaining/hlchunk.nvim',
-    event = { 'BufReadPre', 'BufNewFile' },
-    opts = {
-      chunk = {
-        enable = true,
-      },
-    },
   },
 }
