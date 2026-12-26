@@ -83,7 +83,6 @@ NSGlobalDomain = {
 apps = [
   "/Applications/Google Chrome.app",
   "/Applications/Rex.app",
-  "/Applications/Zed.app",
   "/Applications/DevToys.app",
   "/Applications/1Password.app",
 ]
@@ -128,7 +127,6 @@ pkl-lsp = "latest"
 "brew-cask:omniwm" = "latest"
 "brew-cask:realforce" = "latest"
 "brew-cask:rex-app" = "latest"
-"brew-cask:zed" = "latest"
 # Fonts
 "brew-cask:font-udev-gothic" = "latest"
 "brew-cask:font-udev-gothic-nf" = "latest"
@@ -153,7 +151,6 @@ login_shell = "zsh"
 "~/.config/starship.toml" = {}
 "~/.config/tuicr" = {}
 "~/.config/yazi" = {}
-"~/.config/zed" = {}
 "~/.config/zsh" = {}
 "~/.config/zsh-abbr" = {}
 "~/.local/bin/update-system" = {}
