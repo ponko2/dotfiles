@@ -216,65 +216,50 @@ tree = "windows-v1-sha256:7fc29f1b54b165681089ef6266c4eb3c058e7108a50244f89d9acf
 tree_source = "mise-versions"
 
 [[tools.fzf]]
-version = "0.76.0"
+version = "0.77.0"
 backend = "aqua:junegunn/fzf"
 specifiers = ["latest"]
 
 [tools.fzf."platforms.linux-arm64"]
-checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
+checksum = "sha256:9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
-tree = "v1-sha256:2d2a0b08d530bca5a332bb5d8c1133b929b7f44f805210b523089c9045f0b1c8"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283182"
 
 [tools.fzf."platforms.linux-arm64-musl"]
-checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
+checksum = "sha256:9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
-tree = "v1-sha256:2d2a0b08d530bca5a332bb5d8c1133b929b7f44f805210b523089c9045f0b1c8"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283182"
 
 [tools.fzf."platforms.linux-x64"]
-checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
+checksum = "sha256:20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
-tree = "v1-sha256:1e259e1861b55640c9be5daf791520ce9044bb50ba313860e6192dc09a5b7055"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283448"
 
 [tools.fzf."platforms.linux-x64-musl"]
-checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
+checksum = "sha256:20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
-tree = "v1-sha256:1e259e1861b55640c9be5daf791520ce9044bb50ba313860e6192dc09a5b7055"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283448"
 
 [tools.fzf."platforms.macos-arm64"]
-checksum = "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
-checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721172"
-tree = "v1-sha256:e9e03f6b103266074803161fe00309888f4b93cf21e21f6b545eed2ba9f2df60"
-tree_source = "mise-versions"
+checksum = "sha256:f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947282813"
 
 [tools.fzf."platforms.macos-x64"]
-checksum = "sha256:bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba"
+checksum = "sha256:92b032c369b1170cb11bb6794b22587c5b5f9526b199d61c03f64738cf393a46"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721065"
-tree = "v1-sha256:882c5c253eec24ec8d34f97ae8d3342b835ddb79311dadb32e8952853208b6a1"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283414"
 
 [tools.fzf."platforms.windows-x64"]
-checksum = "sha256:5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42"
+checksum = "sha256:1b2336e0bc52dad38772a1139f6fdd902cf8bd660f2fd0a955e4c504029b4dfc"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720970"
-tree = "windows-v1-sha256:c437bcbfd2cd52264dd1a7b4f14afb856eaad52e6316a26a08efc45953da8e16"
-tree_source = "mise-versions"
+url = "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-windows_amd64.zip"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/947283047"
 
 [[tools.gh]]
 version = "2.108.0"
@@ -953,7 +938,7 @@ repository = "github.com/yioneko/vtsls"
 
 [[tools."npm:@vue/language-server"]]
 version = "3.4.5"
-aube = { path = "locks/npm-vue-language-server/3.4.5", digest = "sha256:e185bf1ff06f023bd8736cf6967e76b459c1f39a3eae251ba091a2b60e3670cd" }
+aube = { path = "locks/npm-vue-language-server/3.4.5", digest = "sha256:e9037c63ba5c6f790b6272a5c5a53f8a92854b655c12490fc316fc7b7d620e19" }
 backend = "npm:@vue/language-server"
 specifiers = ["latest"]
 
@@ -1129,65 +1114,50 @@ checksum = "sha256:dca0bfe073ac61a40d53db6a4ef00b6b452149bbd915e87b3e5f842cd43d6
 url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.1.0-1/rubyinstaller-4.1.0-1-x64.7z"
 
 [[tools.rust-analyzer]]
-version = "2026-12-21"
+version = "2026-12-28"
 backend = "aqua:rust-lang/rust-analyzer"
 specifiers = ["latest"]
 
 [tools.rust-analyzer."platforms.linux-arm64"]
-checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab257d"
+checksum = "sha256:8c44f363581353a47fe8d8f200548ee98526015c9e0d9e40480ef83a434c4a77"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
-tree = "v1-sha256:6ae90e1ed6fe3646a01098d10b5881ce37e182cdf355c3adcf0d4b55153db3c3"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-aarch64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957041804"
 
 [tools.rust-analyzer."platforms.linux-arm64-musl"]
-checksum = "sha256:4f541d0f7a0d2960bceb84429d4bf572ae50bc5aca9dc05034cb5529e3ab257d"
+checksum = "sha256:8c44f363581353a47fe8d8f200548ee98526015c9e0d9e40480ef83a434c4a77"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578939"
-tree = "v1-sha256:6ae90e1ed6fe3646a01098d10b5881ce37e182cdf355c3adcf0d4b55153db3c3"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-aarch64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957041804"
 
 [tools.rust-analyzer."platforms.linux-x64"]
-checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
+checksum = "sha256:2611c78a21cddfc3f7e8755783b1d984b81f4cf23f5cfec70a4f3a0378429578"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
-tree = "v1-sha256:fa4b64a9f4aacc8b36863641974db9aa73e9c567bf0a05e17fd991321e59a296"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-x86_64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957046334"
 
 [tools.rust-analyzer."platforms.linux-x64-musl"]
-checksum = "sha256:bd94a6cf8f3487179a19b5d3f398670ea21054b0e27c75ca69fae6f2dbd6c84c"
+checksum = "sha256:2611c78a21cddfc3f7e8755783b1d984b81f4cf23f5cfec70a4f3a0378429578"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580639"
-tree = "v1-sha256:fa4b64a9f4aacc8b36863641974db9aa73e9c567bf0a05e17fd991321e59a296"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-x86_64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957046334"
 
 [tools.rust-analyzer."platforms.macos-arm64"]
-checksum = "sha256:eb71f5344cb3ab3c91ebd392390388d829c82fe2629a421871cc7247534aad7d"
-checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-aarch64-apple-darwin.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914578636"
-tree = "v1-sha256:4d3bbc9973575496ff082f098996feab2667660b724ac2ae37f55bd5448b9926"
-tree_source = "mise-versions"
+checksum = "sha256:556215a084e400e6deb987b8709af36ccc06813c48188e417806e617a211eb44"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-aarch64-apple-darwin.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957040931"
 
 [tools.rust-analyzer."platforms.macos-x64"]
-checksum = "sha256:fab6a5fbfcfd6acfd5367de920f25b2cc48a2be6fb20eb3e6a15afdd1db04bd1"
+checksum = "sha256:5111c8b7c93dffe7e0f6243c8b20ce2991bca8eefd3f2991750be56729fb0444"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-apple-darwin.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580360"
-tree = "v1-sha256:26d3c310bb30d472d983e888797a470a58e7ad1930797ede107c2b44a9fbe653"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-x86_64-apple-darwin.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957044599"
 
 [tools.rust-analyzer."platforms.windows-x64"]
-checksum = "sha256:7017954a289487bf62a7d72a95f122ad70278a24bbbb8914b30492bb73ab7138"
+checksum = "sha256:905b2203b3160fa88dcac0e10e69d9eb08b5827596bdd15d907f8740769c2849"
 checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-21/rust-analyzer-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/914580481"
-tree = "windows-v1-sha256:1b8c651af0924fb3c906c8ea8cab7710f5ea8e6f44dabd73e4437aa29bb898f7"
-tree_source = "mise-versions"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-28/rust-analyzer-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/957045548"
 
 [[tools.sheldon]]
 version = "0.8.6"
