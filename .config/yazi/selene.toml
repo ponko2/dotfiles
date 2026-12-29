@@ -1,2 +1,2 @@
-std = 'lua51'
-exclude = ['plugins/**']
+std = "lua51"
+exclude = ["plugins/**"]
