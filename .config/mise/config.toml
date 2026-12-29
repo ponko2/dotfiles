@@ -194,7 +194,6 @@ interactive = true
 run = '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
 
 [tools]
-"github:F1bonacc1/process-compose" = "latest"
 "github:agavra/tuicr" = "latest"
 "github:owenlamont/ryl" = "latest"
 "github:sazardev/shiki" = "latest"
@@ -225,3 +224,7 @@ tree-sitter = "latest"
 ty = "latest"
 yazi = "latest"
 zoxide = "latest"
+
+[tools."github:F1bonacc1/process-compose"]
+version = "latest"
+filter_bins = "process-compose"
