@@ -4,9 +4,6 @@ setopt auto_cd
 # 普通のcdでもスタックに入れる
 setopt auto_pushd
 
-# サスペンド中のプロセスと同じコマンド名を実行した場合はリジュームする
-setopt auto_resume
-
 # no beep
 setopt no_beep
 setopt no_hist_beep
@@ -69,9 +66,6 @@ setopt long_list_jobs
 # --prefix=/usr などの = 以降も補完
 setopt magic_equal_subst
 
-# メールファイルにアクセスがあったときに警告
-setopt mail_warning
-
 # ファイル名の展開でディレクトリにマッチした場合末尾に / を付加する
 setopt mark_dirs
 
@@ -83,9 +77,6 @@ setopt numeric_glob_sort
 
 # コマンドに / が含まれているとき PATH 中のサブディレクトリを探す
 setopt path_dirs
-
-# 8bit Japanese File support
-setopt print_eight_bit
 
 # 戻り値が 0 以外の場合終了コードを表示する
 setopt print_exit_value
