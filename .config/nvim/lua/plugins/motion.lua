@@ -15,13 +15,6 @@ return {
     config = true,
   },
   {
-    'machakann/vim-sandwich',
-    event = 'VeryLazy',
-    init = function()
-      vim.g.operator_sandwich_no_default_key_mappings = 1
-    end,
-  },
-  {
     'nvim-treesitter/nvim-treesitter-textobjects',
     branch = 'main',
     dependencies = {
