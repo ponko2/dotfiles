@@ -8,6 +8,20 @@
 -- Better x
 vim.keymap.set('n', 'x', [["_x]])
 
+-- Accelerated j/k (display lines)
+vim.keymap.set(
+  { 'n', 'x' },
+  'j',
+  '<Plug>(accelerated_jk_gj)',
+  { remap = true, desc = 'Down by display line (accelerated)' }
+)
+vim.keymap.set(
+  { 'n', 'x' },
+  'k',
+  '<Plug>(accelerated_jk_gk)',
+  { remap = true, desc = 'Up by display line (accelerated)' }
+)
+
 -- grep
 vim.keymap.set('n', '<Leader>/', [[:<C-u>Grep<Space>]], { desc = 'Grep' })
 
