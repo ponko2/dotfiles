@@ -1,3 +1,6 @@
+[completions]
+arbitre = "arbitre --completion {shell}"
+
 [env]
 VIMRUNTIME = { value = "{{ tools.neovim.path }}/share/nvim/runtime", tools = true }
 
