@@ -134,6 +134,24 @@ pkl-lsp = "latest"
 [bootstrap.user]
 login_shell = "zsh"
 
+[completions]
+process-compose = "process-compose completion {shell}"
+ryl = "ryl --generate-completions {shell}"
+sheldon = "sheldon completions --shell {shell}"
+
+[completions.ghq.files]
+bash = "misc/bash/_ghq"
+zsh = "misc/zsh/_ghq"
+
+[completions.git-lfs]
+run = "git-lfs completion {shell}"
+shells = ["bash", "fish", "zsh"]
+
+[completions.npm]
+run = "npm completion"
+shells = ["bash", "zsh"]
+env = { npm_config_update_notifier = "false", npm_config_logs_max = "0" }
+
 [dotfiles]
 "~/.config/bat" = {}
 "~/.config/eza" = {}
@@ -160,6 +178,9 @@ login_shell = "zsh"
 EDITOR = "nvim"
 EZA_CONFIG_DIR = "{{ xdg_config_home }}/eza"
 RIPGREP_CONFIG_PATH = "{{ xdg_config_home }}/ripgrep/config"
+
+[settings]
+experimental = true
 
 [settings.github]
 use_git_credentials = true
