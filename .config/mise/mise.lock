@@ -1437,6 +1437,67 @@ url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895252377"
 provenance = "github-attestations"
 tree = "windows-v1-sha256:9193caad9e813c7032e35f6b2d5fa26a1ace47d33c45c440309dc7e1251d2cf8"
 
+[[tools.worktrunk]]
+version = "0.86.0"
+backend = "packslip:github.com/max-sixty/worktrunk"
+specifiers = ["latest"]
+
+[tools.worktrunk."platforms.linux-arm64"]
+checksum = "sha256:143575ff24b92fed3b77b2be5ff15e78f407331d219df5abf66e13b02f783f23"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-unknown-linux-musl.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:31326279492708809050ab797414ff0c6e65315a95aa238407f4c8210b756b77;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.linux-arm64-musl"]
+checksum = "sha256:143575ff24b92fed3b77b2be5ff15e78f407331d219df5abf66e13b02f783f23"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-unknown-linux-musl.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:31326279492708809050ab797414ff0c6e65315a95aa238407f4c8210b756b77;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.linux-x64"]
+checksum = "sha256:e04548e77d62be50afccf9117acbac1daf51f0f882e1b2718b5bf9def84488a2"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:048ee29d67a3cc57d16c3a6cc714fc7381e04e8ea652d5584d95204f6c84ca58;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.linux-x64-musl"]
+checksum = "sha256:e04548e77d62be50afccf9117acbac1daf51f0f882e1b2718b5bf9def84488a2"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-unknown-linux-musl.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:048ee29d67a3cc57d16c3a6cc714fc7381e04e8ea652d5584d95204f6c84ca58;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.macos-arm64"]
+checksum = "sha256:9b61e91fc8258e7128e3a16a78d97e5c4563ef27cd3b53e3724939c0b637847e"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-apple-darwin.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:228075ad8badb10b8171377ef4f9e41d21bdc94a97a7d7e81232391a22b2660c;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.macos-x64"]
+checksum = "sha256:285df2f8e4a3455b7787dee45cff99ffef722cbcd92a1bcd9a2a506606d72327"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-apple-darwin.tar.xz"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "v1-sha256:b79982fabb5e15872de268e36bf275a2728b88001eecd66a6bbc3097850a6e8c;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
+[tools.worktrunk."platforms.windows-x64"]
+checksum = "sha256:4bf8be329a6d61b73f2b35c90f13d0fee8628772293d9ffd64203d25e992799d"
+url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-pc-windows-msvc.zip"
+signer = "sigstore-oidc:https://github.com/max-sixty/worktrunk/.github/workflows/release.yaml"
+tree = "windows-v1-sha256:54e9991e60494035a7c12d554a1bfdbfbcc0875400f6a82185742ed4ed9c213a;options=e2904dcdc3b53772"
+tree_source = "mise-versions"
+repository_ids = { repository = "1078528927" }
+
 [[tools.yazi]]
 version = "26.9.1"
 backend = "aqua:sxyazi/yazi"

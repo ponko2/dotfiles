@@ -37,6 +37,9 @@ command -v mise >/dev/null && eval "$($_ activate zsh)"
 # Starship
 command -v starship >/dev/null && eval "$($_ init zsh)"
 
+# Worktrunk
+command -v wt >/dev/null && eval "$(wt config shell init zsh)"
+
 # fzf
 export FZF_DEFAULT_OPTS='--no-unicode --ansi'
 export FZF_CTRL_T_OPTS='--cycle'
