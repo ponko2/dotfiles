@@ -195,11 +195,42 @@ auto = true
 [settings.shims]
 untrusted_config = "skip"
 
+[settings.skills]
+global_dirs = [".agents/skills"]
+
 [shell_alias]
 diff = "diff --color=auto"
 ls = "eza --time-style=long-iso"
 vi = "nvim"
 vim = "nvim"
+
+[skills.gh]
+source = "github:cli/cli"
+version = "latest"
+
+[skills.gh-actions-lock]
+source = "github:github/gh-actions-lock"
+version = "latest"
+
+[skills.gh-stack]
+source = "github:github/gh-stack"
+version = "latest"
+
+[skills.modern-web-guidance]
+source = "github:GoogleChrome/modern-web-guidance"
+version = "latest"
+
+[skills.ryl]
+source = "github:owenlamont/ryl"
+version = "latest"
+
+[skills.tuicr]
+source = "github:agavra/tuicr"
+version = "latest"
+
+[skills.yomiyasu]
+source = "github:nanaism/yomiyasu"
+version = "latest"
 
 [tasks.bootstrap]
 depends = ["bootstrap:**"]

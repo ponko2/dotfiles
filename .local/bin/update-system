@@ -4,6 +4,7 @@ set -euo pipefail
 
 # mise
 mise -C ~/.dotfiles bootstrap --yes --skip repos --update --upgrade --self-update
+mise -C ~/.dotfiles skills sync --global --prune
 mise -C ~/.dotfiles lock
 mise -C ~/.dotfiles lock --global --bump
 mise completion zsh --install >/dev/null
