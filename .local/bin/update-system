@@ -13,6 +13,9 @@ mise completion zsh --install >/dev/null
 brew update
 brew upgrade --fetch-HEAD
 
+# Docker
+command -v docker >/dev/null && docker completion zsh >"${XDG_DATA_HOME:-$HOME/.local/share}/zsh/site-functions/_docker"
+
 # Yazi
 ya pkg upgrade
 
