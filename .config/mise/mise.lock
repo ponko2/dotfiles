@@ -395,6 +395,121 @@ provenance = "github-attestations"
 tree = "windows-v1-sha256:2ac80a53c808d4ed456cd6f55164f0044e38c1600f60c8348ede2f5604455050;options=9149f511ffcc0ee5"
 tree_source = "mise-versions"
 
+[[tools.gh-actions-lock]]
+version = "0.5.1"
+backend = "aqua:github/gh-actions-lock"
+specifiers = ["latest"]
+
+[tools.gh-actions-lock."platforms.linux-arm64"]
+checksum = "sha256:b51f0ba96784950bf945272c7e0d3f9fb4c53d378b37070f8eb6cdbe71b190a8"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-arm64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769472040"
+provenance = "github-attestations"
+tree = "v1-sha256:885cf7527f43b0b7b59b3c012c52a783183b5dd63f2b90bdd518b985d5feb358"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.linux-arm64-musl"]
+checksum = "sha256:b51f0ba96784950bf945272c7e0d3f9fb4c53d378b37070f8eb6cdbe71b190a8"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-arm64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769472040"
+provenance = "github-attestations"
+tree = "v1-sha256:885cf7527f43b0b7b59b3c012c52a783183b5dd63f2b90bdd518b985d5feb358"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.linux-x64"]
+checksum = "sha256:94009f287cfcc046ff371824824c203a8a44c981ca2dac344052744897c29c3a"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-amd64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769472046"
+provenance = "github-attestations"
+tree = "v1-sha256:27d3ac9093b85e72583d7f7e4dc5f9cab1a034bbc154a22fca68d9ff8b324e17"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.linux-x64-musl"]
+checksum = "sha256:94009f287cfcc046ff371824824c203a8a44c981ca2dac344052744897c29c3a"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-amd64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769472046"
+provenance = "github-attestations"
+tree = "v1-sha256:27d3ac9093b85e72583d7f7e4dc5f9cab1a034bbc154a22fca68d9ff8b324e17"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.macos-arm64"]
+checksum = "sha256:223fa3e843a560a23964a5d0e037f500ad42b4e0c57b995f1ec99766355ae11e"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/darwin-arm64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769471972"
+provenance = "github-attestations"
+tree = "v1-sha256:a2bc0ba2d24041085b95079ee442a278b7edc802437d0d0262a1c96e437c1645"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.macos-x64"]
+checksum = "sha256:daed4b624525ca04e088e1310dd80e06a410116ece41554b9f1d582b93a2c909"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/darwin-amd64"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769471970"
+provenance = "github-attestations"
+tree = "v1-sha256:133bca944da7f27b978472d36bb896daadf626d72da62db2e1cec46f07b7509b"
+tree_source = "mise-versions"
+
+[tools.gh-actions-lock."platforms.windows-x64"]
+checksum = "sha256:24377e9ed1f53d131157649741ac003fd563f0b4d21b4a7a978881f67a412888"
+url = "https://github.com/github/gh-actions-lock/releases/download/v0.5.1/windows-amd64.exe"
+url_api = "https://api.github.com/repos/github/gh-actions-lock/releases/assets/769472087"
+provenance = "github-attestations"
+tree = "windows-v1-sha256:8fa6d91920e6e6d17cf37de101cd685ddc0f13c63c5aa5b5ed675fb1a413a1f8"
+tree_source = "mise-versions"
+
+[[tools.gh-stack]]
+version = "0.3.0"
+backend = "aqua:github/gh-stack"
+specifiers = ["latest"]
+
+[tools.gh-stack."platforms.linux-arm64"]
+checksum = "sha256:803ec91eeba9b2ac38827e299a79830fe75ca7284f0c28d60e6a2704bb34ed13"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/linux-arm64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826783"
+provenance = "github-attestations"
+tree = "v1-sha256:ef526f6f8c232416f34634e7891f52d0becd49ef66fe6b063f4bec3d66e4a380"
+
+[tools.gh-stack."platforms.linux-arm64-musl"]
+checksum = "sha256:803ec91eeba9b2ac38827e299a79830fe75ca7284f0c28d60e6a2704bb34ed13"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/linux-arm64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826783"
+provenance = "github-attestations"
+tree = "v1-sha256:ef526f6f8c232416f34634e7891f52d0becd49ef66fe6b063f4bec3d66e4a380"
+
+[tools.gh-stack."platforms.linux-x64"]
+checksum = "sha256:957e822cfa7e435cd84a297cd96c419b58e51e3ac58be249762c24bd9e45099b"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/linux-amd64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826777"
+provenance = "github-attestations"
+tree = "v1-sha256:99ee5497dab6f0bfd6768a326210ffeab4254fff1782b745836294b428ebb6ab"
+
+[tools.gh-stack."platforms.linux-x64-musl"]
+checksum = "sha256:957e822cfa7e435cd84a297cd96c419b58e51e3ac58be249762c24bd9e45099b"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/linux-amd64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826777"
+provenance = "github-attestations"
+tree = "v1-sha256:99ee5497dab6f0bfd6768a326210ffeab4254fff1782b745836294b428ebb6ab"
+
+[tools.gh-stack."platforms.macos-arm64"]
+checksum = "sha256:70c0cb11346ad5d4f97a02a5cf5242052254d1775d356dc0759f035457873850"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/darwin-arm64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826707"
+provenance = "github-attestations"
+tree = "v1-sha256:b9b5a44576521c6c803dcb62f3ab0d9074992c76bd05b1bb4de257acbf337ee7"
+
+[tools.gh-stack."platforms.macos-x64"]
+checksum = "sha256:edea1d5f3ec80fe6596f44d438604b05846fcbcac3fff0707dbe7071794bd6a9"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/darwin-amd64"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826711"
+provenance = "github-attestations"
+tree = "v1-sha256:0f5e32e62748972eb1a0cf49acb41d3f825175c971cec9cbf03f9a1505d78028"
+
+[tools.gh-stack."platforms.windows-x64"]
+checksum = "sha256:54b89068a1773d0e8d5a6a134aa152aedc3672f7f55888e50e448e6eeab9565f"
+url = "https://github.com/github/gh-stack/releases/download/v0.3.0/windows-amd64.exe"
+url_api = "https://api.github.com/repos/github/gh-stack/releases/assets/679826842"
+provenance = "github-attestations"
+tree = "windows-v1-sha256:1dd1a59e33cd5494eee8e8c47f384ebe636182ede18f389e78d741271e0e827d"
+
 [[tools.ghq]]
 version = "1.12.0"
 backend = "aqua:x-motemen/ghq"
