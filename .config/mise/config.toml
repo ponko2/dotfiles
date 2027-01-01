@@ -175,6 +175,14 @@ env = { npm_config_update_notifier = "false", npm_config_logs_max = "0" }
 "~/.local/bin/update-system" = {}
 "~/.zshenv" = {}
 
+[dotfiles."~/.local/share/gh/extensions/gh-actions-lock/gh-actions-lock"]
+source = "~/.local/share/mise/installs/gh-actions-lock/global/gh-actions-lock"
+requires_tools = true
+
+[dotfiles."~/.local/share/gh/extensions/gh-stack/gh-stack"]
+source = "~/.local/share/mise/installs/gh-stack/global/gh-stack"
+requires_tools = true
+
 [env]
 EDITOR = "nvim"
 EZA_CONFIG_DIR = "{{ xdg_config_home }}/eza"
@@ -259,6 +267,8 @@ eza = "latest"
 fd = "latest"
 fzf = "latest"
 gh = "latest"
+gh-actions-lock = "latest"
+gh-stack = "latest"
 ghq = "latest"
 git-lfs = "latest"
 hk = "latest"
