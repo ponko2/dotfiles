@@ -139,6 +139,9 @@ process-compose = "process-compose completion {shell}"
 ryl = "ryl --generate-completions {shell}"
 sheldon = "sheldon completions --shell {shell}"
 
+[completions.docker.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_docker"
+
 [completions.ghq.files]
 bash = "misc/bash/_ghq"
 zsh = "misc/zsh/_ghq"
