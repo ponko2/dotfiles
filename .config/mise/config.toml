@@ -139,12 +139,24 @@ process-compose = "process-compose completion {shell}"
 ryl = "ryl --generate-completions {shell}"
 sheldon = "sheldon completions --shell {shell}"
 
+[completions.codex.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_codex"
+
 [completions.docker.files]
 zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_docker"
+
+[completions.docker-compose.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_docker-compose"
+
+[completions.ghostty.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_ghostty"
 
 [completions.ghq.files]
 bash = "misc/bash/_ghq"
 zsh = "misc/zsh/_ghq"
+
+[completions.git.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_git"
 
 [completions.git-lfs]
 run = "git-lfs completion {shell}"
@@ -154,6 +166,15 @@ shells = ["bash", "fish", "zsh"]
 run = "npm completion"
 shells = ["bash", "zsh"]
 env = { npm_config_update_notifier = "false", npm_config_logs_max = "0" }
+
+[completions.omniwmctl.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_omniwmctl"
+
+[completions.op.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_op"
+
+[completions.rex.files]
+zsh = "{{ system_brew_prefix }}/share/zsh/site-functions/_rex"
 
 [dotfiles]
 "~/.config/bat" = {}
