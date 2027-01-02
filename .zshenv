@@ -22,10 +22,6 @@ typeset -U PATH path MANPATH manpath FPATH fpath
 # ref. https://zsh.sourceforge.io/Doc/Release/Options.html#index-GLOBALRCS
 setopt no_global_rcs
 
-# per-user site-functions, which zsh does not search by default.
-# ref. https://github.com/zsh-users/zsh/blob/master/INSTALL
-fpath+=("$XDG_DATA_HOME/zsh/site-functions"(N-/))
-
 # path_helper reorders PATH each time it runs, so child shells skip the rest of this block.
 if [ -n "${__HOME_ZSHENV_SOURCED-}" ]; then return; fi
 export __HOME_ZSHENV_SOURCED=1
